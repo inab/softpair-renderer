@@ -1,11 +1,22 @@
 # Software identity resolution — Label Studio annotation
 
-This repo builds side-by-side HTML panels from two software metadata documents (e.g. BioConda,
-bio.tools, Galaxy) so human annotators can decide, in [Label Studio](https://labelstudio-inb.bsc.es),
-whether the two records refer to the **same software**.
+## Objective
 
-Annotation happens in **rounds**: a pilot (to teach the task), then round 1, then further rounds that
-re-annotate subsets based on prior results (e.g. all pairs marked *Unclear* or where annotators disagreed).
+The Software Observatory aggregates research-software metadata from many sources (BioConda, bio.tools,
+Galaxy, and more). The same tool often appears under slightly different names or records across sources,
+and an automated de-duplication step can only go so far: it produces **conflict blocks** — groups of
+records it *suspects* are the same tool but cannot confidently resolve.
+
+This repo turns those ambiguous cases into a **human annotation task** and manages its results. It builds
+side-by-side HTML panels from two software metadata records and presents them in
+[Label Studio](https://labelstudio-inb.bsc.es), where annotators judge whether the two records refer to
+the **same software** (*Same / Different / Unclear*, with a confidence level). The resulting labels become
+the ground truth used to correct and improve identity resolution upstream.
+
+Annotation runs in **rounds**: a pilot (to teach annotators the task), then round 1 over the full set of
+pairs, then further rounds that re-annotate targeted subsets based on prior results — e.g. every pair
+marked *Unclear*, or where annotators disagreed. The repo is organized so each round is a self-contained
+unit (its input tasks, raw annotations, and analysis live together under `rounds/<round>/`).
 
 ## Pipeline
 
@@ -45,6 +56,10 @@ reproducible and offline. Run both scripts from the repo root.
 
 ## Repository layout
 
+The active pipeline code lives at the repo root; cross-round source data lives in `data/`; each
+annotation round is a self-contained folder under `rounds/`; and superseded one-off scripts are kept
+out of the way in `archive/`.
+
 ```
 build_enriched_pairs.py  generate_tasks.py     # the pipeline (run from root)
 pairing.py utils.py metadata.py database_entries.py
@@ -59,6 +74,7 @@ rounds/                                         # per-round artifacts
   round_N/ ...                                  # future rounds
 archive/                                        # superseded one-off scripts & previews
 ```
+
 
 ## Setup
 
