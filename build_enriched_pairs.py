@@ -12,6 +12,8 @@ Usage:
     python build_enriched_pairs.py \
         --conflicts data/conflicts.20260421T111602Z-8d84134d-manual_group_correction.json \
         --output data/enriched_pairs.json
+
+If --output is omitted, the file defaults to data/enriched_pairs.<timestamp>.json.
 """
 
 import argparse

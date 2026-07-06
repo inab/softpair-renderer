@@ -1,0 +1,455 @@
+task_id,conflict_id,annotation_id,annotator,label_raw,label,notes,lead_time,created_at,updated_at,result_count
+1,ntedit/cmd,4,20,Yes,Yes,,319.481,2025-11-06 15:00:03.836553+00:00,2025-11-06 15:00:03.836586+00:00,1
+1,ntedit/cmd,6,3,Yes,Yes,The current version of this metadata at bioconda is newer and the same as bio.tools,520.866,2025-11-06 15:04:16.727850+00:00,2025-11-06 15:04:16.727868+00:00,2
+1,ntedit/cmd,10,23,Yes,Yes,they link exactly the same github repository,1027.232,2025-11-06 15:09:18.201716+00:00,2025-11-06 15:09:18.201732+00:00,2
+1,ntedit/cmd,13,18,Yes,Yes,,93.293,2025-11-06 15:10:16.142634+00:00,2025-11-06 15:12:35.034336+00:00,1
+1,ntedit/cmd,16,19,Yes,Yes,,15.514,2025-11-06 15:11:55.498239+00:00,2025-11-06 15:11:55.498255+00:00,1
+1,ntedit/cmd,19,12,Yes,Yes,,8.608,2025-11-06 15:12:24.119464+00:00,2025-11-06 15:12:24.119482+00:00,1
+1,ntedit/cmd,22,13,Yes,Yes,"The second one is out-dated, but still the same software",1297.381,2025-11-06 15:12:50.226099+00:00,2025-11-06 15:12:50.226114+00:00,2
+1,ntedit/cmd,23,5,Yes,Yes,,7.925,2025-11-06 15:12:52.688471+00:00,2025-11-06 15:12:52.688487+00:00,1
+1,ntedit/cmd,24,16,Yes,Yes,,1270.886,2025-11-06 15:12:53.694181+00:00,2025-11-06 15:12:53.694197+00:00,1
+1,ntedit/cmd,27,24,Yes,Yes,They point to the same GitHub repo,28.838,2025-11-06 15:13:15.241940+00:00,2025-11-06 15:23:46.722190+00:00,2
+1,ntedit/cmd,28,15,Yes,Yes,github repositories are the same,194.208,2025-11-06 15:13:39.191451+00:00,2025-11-06 15:20:12.433370+00:00,2
+1,ntedit/cmd,29,21,Yes,Yes,Because recipe directly says so. (and we have the same logo in both),1389.023,2025-11-06 15:13:43.580784+00:00,2025-11-06 15:13:43.580799+00:00,2
+1,ntedit/cmd,30,22,Yes,Yes,,4.641,2025-11-06 15:13:44.143262+00:00,2025-11-06 15:13:44.143278+00:00,1
+1,ntedit/cmd,42,4,Yes,Yes,Same repository on github.,222.328,2025-11-06 15:15:19.359750+00:00,2025-11-06 15:15:19.359766+00:00,2
+1,ntedit/cmd,55,14,Yes,Yes,,1494.002,2025-11-06 15:17:05.708241+00:00,2025-11-06 15:17:05.708258+00:00,1
+1,ntedit/cmd,64,7,Yes,Yes,I think they are exactly the same but change a Capital Letter,259.201,2025-11-06 15:18:08.376645+00:00,2025-11-06 15:18:08.376660+00:00,2
+1,ntedit/cmd,107,11,Yes,Yes,Forth url point the same repository. Probably there was a typo (a lower or upper case letter) at some place.,41.234,2025-11-06 15:23:23.071386+00:00,2025-11-06 15:23:23.071401+00:00,2
+2,mirureader/cmd,5,3,Unsure,Unsure,,203.413,2025-11-06 15:04:11.906764+00:00,2025-11-06 15:04:11.906779+00:00,1
+2,mirureader/cmd,7,20,Unsure,Unsure,Not enough information,214.67800000000003,2025-11-06 15:06:49.929250+00:00,2025-11-06 15:10:21.853733+00:00,2
+2,mirureader/cmd,17,18,Unsure,Unsure,The description is not enough to have a clear view on this. A web link in 'B' would help :),62.903,2025-11-06 15:12:19.544874+00:00,2025-11-06 15:12:19.544889+00:00,2
+2,mirureader/cmd,18,19,Unsure,Unsure,,13.579,2025-11-06 15:12:22.593613+00:00,2025-11-06 15:12:22.593629+00:00,1
+2,mirureader/cmd,20,23,Unsure,Unsure,Not enough information,16.156,2025-11-06 15:12:24.753304+00:00,2025-11-06 15:12:24.753321+00:00,2
+2,mirureader/cmd,25,5,Unsure,Unsure,,2.655,2025-11-06 15:13:11.950004+00:00,2025-11-06 15:13:11.950021+00:00,1
+2,mirureader/cmd,33,24,Unsure,Unsure,Not enough information in B,502.719,2025-11-06 15:14:01.729115+00:00,2025-11-06 15:23:21.102208+00:00,2
+2,mirureader/cmd,34,22,Unsure,Unsure,,3.636,2025-11-06 15:14:08.394169+00:00,2025-11-06 15:14:08.394185+00:00,1
+2,mirureader/cmd,37,16,Yes,Yes,,64.926,2025-11-06 15:14:46.805320+00:00,2025-11-06 15:14:46.805336+00:00,1
+2,mirureader/cmd,38,15,Unsure,Unsure,not enough info,88.632,2025-11-06 15:14:53.407871+00:00,2025-11-06 15:20:44.194872+00:00,2
+2,mirureader/cmd,39,12,Yes,Yes,,85.318,2025-11-06 15:15:02.087778+00:00,2025-11-06 15:15:02.087795+00:00,1
+2,mirureader/cmd,49,13,Unsure,Unsure,Not enough information,192.79,2025-11-06 15:16:20.610686+00:00,2025-11-06 15:17:09.139031+00:00,2
+2,mirureader/cmd,60,4,Unsure,Unsure,Can't compare the repo,85.637,2025-11-06 15:17:34.137999+00:00,2025-11-06 15:17:34.138016+00:00,2
+2,mirureader/cmd,76,14,Yes,Yes,,120.896,2025-11-06 15:19:21.087169+00:00,2025-11-06 15:19:21.087184+00:00,1
+2,mirureader/cmd,86,7,Unsure,Unsure,Not enough information to decide,65.81,2025-11-06 15:20:28.919315+00:00,2025-11-06 15:20:28.919331+00:00,2
+2,mirureader/cmd,195,11,Yes,Yes,The second is a wrapper from the first one to use it under Galaxy.,28.939,2025-11-06 15:32:54.800653+00:00,2025-11-06 15:32:54.800669+00:00,2
+3,ngsreports/lib,8,3,No,No,One software represents an accompanying app to the other one,113.419,2025-11-06 15:06:58.802253+00:00,2025-11-06 15:06:58.802269+00:00,2
+3,ngsreports/lib,21,20,No,No,,143.944,2025-11-06 15:12:48.688863+00:00,2025-11-06 15:12:48.688878+00:00,1
+3,ngsreports/lib,40,22,No,No,,51.835,2025-11-06 15:15:10.351075+00:00,2025-11-06 15:15:10.351091+00:00,1
+3,ngsreports/lib,41,18,Unsure,Unsure,,150.518,2025-11-06 15:15:15.556514+00:00,2025-11-06 15:15:15.556531+00:00,1
+3,ngsreports/lib,44,19,No,No,,44.069,2025-11-06 15:15:24.271818+00:00,2025-11-06 15:15:24.271834+00:00,1
+3,ngsreports/lib,48,23,Yes,Yes,"is the same software but the ""B"" is the final updated app",39.651,2025-11-06 15:16:20.308674+00:00,2025-11-06 15:16:20.308694+00:00,2
+3,ngsreports/lib,59,5,No,No,,62.071,2025-11-06 15:17:30.229915+00:00,2025-11-06 15:17:30.229930+00:00,1
+3,ngsreports/lib,61,16,Yes,Yes,One software is the UI for the other software,485.669,2025-11-06 15:17:38.678259+00:00,2025-11-06 15:24:56.280099+00:00,2
+3,ngsreports/lib,81,12,Yes,Yes,Updated version,190.772,2025-11-06 15:20:10.127090+00:00,2025-11-06 15:20:10.127105+00:00,2
+3,ngsreports/lib,82,13,Yes,Yes,One is stated as the proper R package and the other the GUI for analyzing the results coming out of the first one.,436.09499999999997,2025-11-06 15:20:10.653845+00:00,2025-11-06 15:24:45.207917+00:00,2
+3,ngsreports/lib,87,24,No,No,One is the R package and the other is the shiny app (user interface) that accompanies it,216.655,2025-11-06 15:20:39.254857+00:00,2025-11-06 15:24:25.242270+00:00,2
+3,ngsreports/lib,108,4,Unsure,Unsure,Could be the A is the intitutional origin of B but the last one is updated,364.808,2025-11-06 15:23:35.297935+00:00,2025-11-06 15:24:33.275685+00:00,2
+3,ngsreports/lib,121,14,Yes,Yes,,36.898,2025-11-06 15:25:37.823899+00:00,2025-11-06 15:25:37.823916+00:00,1
+3,ngsreports/lib,150,15,No,No,"A is an app that can be used with B, but B can be used without it, so i don't consider them the same.",342.064,2025-11-06 15:28:32.635517+00:00,2025-11-06 15:28:32.635532+00:00,2
+3,ngsreports/lib,210,11,No,No,The first one is a shinny app for the second one.,14.357,2025-11-06 15:34:21.124955+00:00,2025-11-06 15:34:21.124971+00:00,2
+3,ngsreports/lib,223,7,No,No,One is for parsing from FastQC or other NGS into R. The other one doesn't mention nothing about parsing,334.721,2025-11-06 15:35:36.279475+00:00,2025-11-06 15:35:36.279492+00:00,2
+4,hops/cmd,9,3,No,No,This is the case of same name and different software,66.812,2025-11-06 15:08:26.713798+00:00,2025-11-06 15:08:26.713815+00:00,2
+4,hops/cmd,11,11,No,No,,89.334,2025-11-06 15:09:27.790540+00:00,2025-11-06 15:09:27.790556+00:00,1
+4,hops/cmd,35,19,No,No,,112.611,2025-11-06 15:14:23.564638+00:00,2025-11-06 15:14:23.564654+00:00,1
+4,hops/cmd,45,5,No,No,,2.343,2025-11-06 15:15:31.972321+00:00,2025-11-06 15:15:31.972338+00:00,1
+4,hops/cmd,46,20,No,No,,2.887,2025-11-06 15:15:44.406498+00:00,2025-11-06 15:15:44.406514+00:00,1
+4,hops/cmd,50,18,No,No,,21.484,2025-11-06 15:16:41.469118+00:00,2025-11-06 15:16:41.469149+00:00,1
+4,hops/cmd,53,22,No,No,,69.816,2025-11-06 15:16:50.784438+00:00,2025-11-06 15:16:50.784455+00:00,1
+4,hops/cmd,54,12,No,No,,5.812,2025-11-06 15:16:51.055811+00:00,2025-11-06 15:16:51.055827+00:00,1
+4,hops/cmd,56,24,No,No,I entered to both GitHubs repos and they describe different software,111.29,2025-11-06 15:17:10.562530+00:00,2025-11-06 15:17:10.562545+00:00,2
+4,hops/cmd,62,15,No,No,different functionalities by reading the readme in each repository,272.28999999999996,2025-11-06 15:17:58.789370+00:00,2025-11-06 15:22:21.481912+00:00,2
+4,hops/cmd,66,23,No,No,"same name, different tools",107.208,2025-11-06 15:18:12.985618+00:00,2025-11-06 15:18:12.985635+00:00,2
+4,hops/cmd,83,16,No,No,Different purpose and languages,158.245,2025-11-06 15:20:21.348958+00:00,2025-11-06 15:20:21.348975+00:00,2
+4,hops/cmd,106,13,No,No,"Different funtionality, authors, languages... everything!",382.668,2025-11-06 15:23:15.267451+00:00,2025-11-06 15:28:11.602307+00:00,2
+4,hops/cmd,131,4,No,No,,5.832,2025-11-06 15:26:28.972769+00:00,2025-11-06 15:26:28.972785+00:00,1
+4,hops/cmd,148,7,No,No,One refers to Horizontal Pleiotropy Score (this is why the name is HOPS). The other one is not about this feature,460.976,2025-11-06 15:28:28.289898+00:00,2025-11-06 15:28:28.289914+00:00,2
+4,hops/cmd,203,11,No,No,,41.363,2025-11-06 15:33:49.805363+00:00,2025-11-06 15:33:49.805379+00:00,1
+4,hops/cmd,248,14,No,No,,89.98,2025-11-06 15:37:56.211552+00:00,2025-11-06 15:37:56.211581+00:00,1
+5,iassembler/cmd,12,11,Unsure,Unsure,,14.956,2025-11-06 15:09:57.127646+00:00,2025-11-06 15:09:57.127662+00:00,1
+5,iassembler/cmd,31,3,Unsure,Unsure,It seems the same software but there is very little information about it in the second entry,150.06799999999998,2025-11-06 15:13:50.333332+00:00,2025-11-06 15:13:50.333347+00:00,2
+5,iassembler/cmd,47,19,Unsure,Unsure,,10.113,2025-11-06 15:15:59.740884+00:00,2025-11-06 15:15:59.740900+00:00,1
+5,iassembler/cmd,51,20,Unsure,Unsure,Not enough information,13.774,2025-11-06 15:16:45.967043+00:00,2025-11-06 15:16:45.967058+00:00,2
+5,iassembler/cmd,57,22,Unsure,Unsure,,19.657,2025-11-06 15:17:22.849019+00:00,2025-11-06 15:17:22.849035+00:00,1
+5,iassembler/cmd,58,18,Unsure,Unsure,Not enough information in 'B',17.461,2025-11-06 15:17:24.591970+00:00,2025-11-06 15:17:24.591985+00:00,2
+5,iassembler/cmd,72,23,Unsure,Unsure,not enough information,31.804,2025-11-06 15:18:51.661330+00:00,2025-11-06 15:18:51.661346+00:00,2
+5,iassembler/cmd,88,12,Unsure,Unsure,,22.111,2025-11-06 15:20:41.163457+00:00,2025-11-06 15:20:41.163472+00:00,1
+5,iassembler/cmd,93,24,Unsure,Unsure,Not enough information in B,10.39,2025-11-06 15:21:23.497237+00:00,2025-11-06 15:21:23.497253+00:00,2
+5,iassembler/cmd,99,16,Yes,Yes,"The description, name and version match",107.932,2025-11-06 15:22:13.812546+00:00,2025-11-06 15:22:13.812574+00:00,2
+5,iassembler/cmd,114,5,Unsure,Unsure,,18.412,2025-11-06 15:24:55.772801+00:00,2025-11-06 15:24:55.772818+00:00,1
+5,iassembler/cmd,115,13,Unsure,Unsure,Not enough information,96.157,2025-11-06 15:24:57.235139+00:00,2025-11-06 15:24:57.235155+00:00,2
+5,iassembler/cmd,142,4,Unsure,Unsure,B needs more info.,170.978,2025-11-06 15:27:36.970023+00:00,2025-11-06 15:30:08.534656+00:00,2
+5,iassembler/cmd,163,15,Unsure,Unsure,not enough info for B,70.883,2025-11-06 15:30:02.005817+00:00,2025-11-06 15:30:02.005832+00:00,2
+5,iassembler/cmd,245,7,Unsure,Unsure,Not enough information,47.773,2025-11-06 15:37:46.021174+00:00,2025-11-06 15:37:46.021190+00:00,2
+5,iassembler/cmd,263,14,Unsure,Unsure,Not enough information,66.619,2025-11-06 15:39:30.379482+00:00,2025-11-06 15:39:30.379499+00:00,2
+6,sbpipe/*,14,11,Yes,Yes,,61.052,2025-11-06 15:10:59.951514+00:00,2025-11-06 15:10:59.951529+00:00,1
+6,sbpipe/*,43,3,Yes,Yes,,77.213,2025-11-06 15:15:21.772665+00:00,2025-11-06 15:15:21.772680+00:00,1
+6,sbpipe/*,63,20,Yes,Yes,,2.763,2025-11-06 15:17:59.689455+00:00,2025-11-06 15:17:59.689470+00:00,1
+6,sbpipe/*,65,18,Yes,Yes,,4.725,2025-11-06 15:18:09.568045+00:00,2025-11-06 15:18:09.568061+00:00,1
+6,sbpipe/*,70,22,Yes,Yes,,62.196,2025-11-06 15:18:37.002464+00:00,2025-11-06 15:18:37.002480+00:00,1
+6,sbpipe/*,71,19,Yes,Yes,,30.945,2025-11-06 15:18:42.327384+00:00,2025-11-06 15:18:42.327400+00:00,1
+6,sbpipe/*,75,5,Yes,Yes,,3.775,2025-11-06 15:19:10.368770+00:00,2025-11-06 15:19:10.368786+00:00,1
+6,sbpipe/*,85,23,Yes,Yes,they link the same read the docs and have the same documentation,86.124,2025-11-06 15:20:27.459841+00:00,2025-11-06 15:20:27.459858+00:00,2
+6,sbpipe/*,94,12,Yes,Yes,,43.968,2025-11-06 15:21:32.107734+00:00,2025-11-06 15:21:32.107760+00:00,1
+6,sbpipe/*,119,16,Yes,Yes,They link to the same documentation and descriptions match,177.822,2025-11-06 15:25:14.039559+00:00,2025-11-06 15:25:14.039596+00:00,2
+6,sbpipe/*,127,24,Yes,Yes,They point to the same resources,72.489,2025-11-06 15:25:54.530301+00:00,2025-11-06 15:25:54.530318+00:00,2
+6,sbpipe/*,135,13,Yes,Yes,Same read.the.docs,232.388,2025-11-06 15:27:07.193912+00:00,2025-11-06 15:32:03.714422+00:00,2
+6,sbpipe/*,172,4,Yes,Yes,,162.958,2025-11-06 15:30:26.173722+00:00,2025-11-06 15:30:26.173738+00:00,1
+6,sbpipe/*,197,15,Yes,Yes,same documentation,179.058,2025-11-06 15:33:08.492386+00:00,2025-11-06 15:33:08.492402+00:00,2
+6,sbpipe/*,279,7,Yes,Yes,They have the same function but one of them includes more information. Also the website in both are the same,182.8,2025-11-06 15:40:53.302536+00:00,2025-11-06 15:40:53.302551+00:00,2
+6,sbpipe/*,405,14,Yes,Yes,,36.838,2025-11-07 08:16:01.603743+00:00,2025-11-07 08:16:01.603760+00:00,1
+7,discosnp/cmd,15,11,Yes,Yes,,45.97,2025-11-06 15:11:50.564610+00:00,2025-11-06 15:11:50.564627+00:00,1
+7,discosnp/cmd,69,3,Yes,Yes,Those are the same software although one is an much more updated version of the other one,179.196,2025-11-06 15:18:30.714537+00:00,2025-11-06 15:18:30.714556+00:00,2
+7,discosnp/cmd,79,22,Yes,Yes,,68.231,2025-11-06 15:20:08.393010+00:00,2025-11-06 15:20:08.393026+00:00,1
+7,discosnp/cmd,84,5,Yes,Yes,,53.342,2025-11-06 15:20:21.490853+00:00,2025-11-06 15:20:21.490868+00:00,1
+7,discosnp/cmd,90,19,Yes,Yes,,109.465,2025-11-06 15:21:00.224044+00:00,2025-11-06 15:21:00.224061+00:00,1
+7,discosnp/cmd,96,23,No,No,"not the same tool at all, different links, repositories and even licenses
+",79.239,2025-11-06 15:21:51.637908+00:00,2025-11-06 15:21:51.637925+00:00,2
+7,discosnp/cmd,97,18,Yes,Yes,,10.653,2025-11-06 15:21:58.681965+00:00,2025-11-06 15:21:58.681982+00:00,1
+7,discosnp/cmd,103,20,Yes,Yes,,137.586,2025-11-06 15:22:40.508247+00:00,2025-11-06 15:22:40.508262+00:00,1
+7,discosnp/cmd,109,12,Yes,Yes,,130.34,2025-11-06 15:23:47.459965+00:00,2025-11-06 15:23:47.459981+00:00,1
+7,discosnp/cmd,143,16,No,No,"Although one comes from the other, I would conclude from this sentence that they are different software: ""Regarding these modifications, and as DiscoSnp is not limited only to SNP prediction anymore, we decided to change also its name.
+Thus DiscoSnp becomes DiscoSnp++.""",162.765,2025-11-06 15:27:59.691293+00:00,2025-11-06 15:27:59.691308+00:00,2
+7,discosnp/cmd,145,24,Yes,Yes,In the webpage from A you can get to the same GitHub mentioned in B,106.171,2025-11-06 15:28:17.779805+00:00,2025-11-06 15:28:17.779821+00:00,2
+7,discosnp/cmd,164,13,Yes,Yes,One is the continuation of the other.,405.37,2025-11-06 15:30:05.400355+00:00,2025-11-06 15:39:04.501855+00:00,2
+7,discosnp/cmd,206,4,Unsure,Unsure,Cannot compare the repo,120.635,2025-11-06 15:34:06.980845+00:00,2025-11-06 15:34:06.980861+00:00,2
+7,discosnp/cmd,241,15,Yes,Yes,from the web on A you find the repository mentioned on B,126.695,2025-11-06 15:37:29.577997+00:00,2025-11-06 15:37:29.578013+00:00,2
+7,discosnp/cmd,296,14,No,No,,146.269,2025-11-06 15:42:29.472409+00:00,2025-11-06 15:42:29.472424+00:00,1
+7,discosnp/cmd,319,7,Unsure,Unsure,The main functionality is the same but I am not sure if all the software features make them be exactly the same,183.766,2025-11-06 15:44:21.555443+00:00,2025-11-06 15:44:21.555460+00:00,2
+8,telescope/*,26,11,No,No,Repos are different with different tool,133.721,2025-11-06 15:13:13.775316+00:00,2025-11-06 16:12:25.449889+00:00,2
+8,telescope/*,73,3,No,No,,4.929,2025-11-06 15:19:06.715411+00:00,2025-11-06 15:19:06.715426+00:00,1
+8,telescope/*,89,22,No,No,,39.014,2025-11-06 15:20:58.639809+00:00,2025-11-06 15:20:58.639825+00:00,1
+8,telescope/*,98,19,No,No,,50.193,2025-11-06 15:22:08.294749+00:00,2025-11-06 15:22:08.294765+00:00,1
+8,telescope/*,100,5,No,No,,12.205,2025-11-06 15:22:23.272236+00:00,2025-11-06 15:22:23.272251+00:00,1
+8,telescope/*,105,23,No,No,"different tools, different links and documentation",24.474,2025-11-06 15:23:14.782777+00:00,2025-11-06 15:23:14.782794+00:00,2
+8,telescope/*,117,18,Unsure,Unsure,,25.377,2025-11-06 15:25:04.721151+00:00,2025-11-06 15:25:04.721167+00:00,1
+8,telescope/*,118,12,No,No,,4.206,2025-11-06 15:25:11.230448+00:00,2025-11-06 15:25:11.230466+00:00,1
+8,telescope/*,122,20,No,No,,11.551,2025-11-06 15:25:39.728655+00:00,2025-11-06 15:25:39.728672+00:00,1
+8,telescope/*,156,16,No,No,Totally different functionalities,73.759,2025-11-06 15:29:16.274531+00:00,2025-11-06 15:29:16.274558+00:00,2
+8,telescope/*,160,24,No,No,GitHub repos are different,64.197,2025-11-06 15:29:29.357761+00:00,2025-11-06 15:29:29.357779+00:00,2
+8,telescope/*,180,13,No,No,,2.492,2025-11-06 15:31:18.196108+00:00,2025-11-06 15:31:18.196123+00:00,1
+8,telescope/*,239,4,No,No,Different repos and description,74.948,2025-11-06 15:37:22.402719+00:00,2025-11-06 15:37:22.402735+00:00,2
+8,telescope/*,254,15,No,No,different repositories and description,68.861,2025-11-06 15:38:47.371821+00:00,2025-11-06 15:38:47.371837+00:00,2
+8,telescope/*,328,14,No,No,,155.606,2025-11-06 15:45:32.168404+00:00,2025-11-06 15:45:32.168420+00:00,1
+8,telescope/*,342,7,No,No,One refers to jobs and the other one to RNA-seq tool,64.559,2025-11-06 15:46:56.774672+00:00,2025-11-06 15:46:56.774690+00:00,2
+9,instrain/cmd,32,11,Yes,Yes,,16.427,2025-11-06 15:13:54.888978+00:00,2025-11-06 15:13:54.888994+00:00,1
+9,instrain/cmd,78,3,Yes,Yes,,47.869,2025-11-06 15:19:58.326739+00:00,2025-11-06 15:19:58.326756+00:00,1
+9,instrain/cmd,92,22,Yes,Yes,,4.068,2025-11-06 15:21:17.758407+00:00,2025-11-06 15:21:17.758423+00:00,1
+9,instrain/cmd,104,19,Yes,Yes,,40.074,2025-11-06 15:23:08.709815+00:00,2025-11-06 15:23:08.709831+00:00,1
+9,instrain/cmd,110,23,Yes,Yes,they link the same github repository,42.467,2025-11-06 15:24:17.388535+00:00,2025-11-06 15:24:17.388551+00:00,2
+9,instrain/cmd,120,18,Yes,Yes,,2.141,2025-11-06 15:25:30.279978+00:00,2025-11-06 15:25:30.279996+00:00,1
+9,instrain/cmd,128,12,Yes,Yes,,46.904,2025-11-06 15:26:02.905478+00:00,2025-11-06 15:26:02.905496+00:00,1
+9,instrain/cmd,132,5,Unsure,Unsure,,71.456,2025-11-06 15:26:42.391078+00:00,2025-11-06 15:26:42.391094+00:00,1
+9,instrain/cmd,133,20,Yes,Yes,,62.533,2025-11-06 15:26:47.640221+00:00,2025-11-06 15:26:47.640237+00:00,1
+9,instrain/cmd,136,14,Yes,Yes,,47.188,2025-11-06 15:27:07.332096+00:00,2025-11-06 15:27:07.332111+00:00,1
+9,instrain/cmd,170,24,Yes,Yes,They point to the same GitHub repo,43.089,2025-11-06 15:30:20.991256+00:00,2025-11-06 15:30:20.991271+00:00,2
+9,instrain/cmd,183,16,Yes,Yes,They link to the same GitHub and inside the GitHub there is a link to the same readthedocs present in the metadata of one of the entries,129.255,2025-11-06 15:31:33.409833+00:00,2025-11-06 15:31:33.409849+00:00,2
+9,instrain/cmd,191,13,Yes,Yes,,69.233,2025-11-06 15:32:32.394586+00:00,2025-11-06 15:32:32.394601+00:00,1
+9,instrain/cmd,265,4,Yes,Yes,Same repo,40.31,2025-11-06 15:39:37.057447+00:00,2025-11-06 15:39:37.057463+00:00,2
+9,instrain/cmd,270,15,Yes,Yes,same repo,67.095,2025-11-06 15:40:15.124567+00:00,2025-11-06 15:40:15.124617+00:00,2
+9,instrain/cmd,357,7,Yes,Yes,Same GitHub Repository,94.043,2025-11-06 15:48:37.467249+00:00,2025-11-06 15:48:37.467264+00:00,2
+10,escher/lib,36,11,No,No,,47.129,2025-11-06 15:14:43.847305+00:00,2025-11-06 15:14:43.847322+00:00,1
+10,escher/lib,102,3,No,No,,155.901,2025-11-06 15:22:39.573432+00:00,2025-11-06 15:22:39.573446+00:00,1
+10,escher/lib,112,19,No,No,,63.321,2025-11-06 15:24:46.907449+00:00,2025-11-06 15:24:46.907465+00:00,1
+10,escher/lib,113,22,No,No,,39.174,2025-11-06 15:24:52.411027+00:00,2025-11-06 15:24:52.411042+00:00,1
+10,escher/lib,139,23,No,No,similar tool different uses,167.225,2025-11-06 15:27:11.237107+00:00,2025-11-06 15:27:11.237123+00:00,2
+10,escher/lib,140,18,No,No,,3.279,2025-11-06 15:27:28.452130+00:00,2025-11-06 15:27:28.452145+00:00,1
+10,escher/lib,146,14,Yes,Yes,,46.532,2025-11-06 15:28:25.439761+00:00,2025-11-06 15:28:25.439777+00:00,1
+10,escher/lib,149,12,No,No,Complementary: engine + viewer,142.133,2025-11-06 15:28:30.935377+00:00,2025-11-06 15:28:30.935392+00:00,2
+10,escher/lib,155,20,Unsure,Unsure,,139.526,2025-11-06 15:29:11.978376+00:00,2025-11-06 15:29:11.978392+00:00,1
+10,escher/lib,158,5,No,No,,89.021,2025-11-06 15:29:24.938785+00:00,2025-11-06 15:29:24.938803+00:00,1
+10,escher/lib,188,24,No,No,The repos are different and have different information,106.979,2025-11-06 15:32:12.547135+00:00,2025-11-06 15:32:12.547151+00:00,2
+10,escher/lib,215,13,No,No,,131.261,2025-11-06 15:34:58.522444+00:00,2025-11-06 15:34:58.522459+00:00,1
+10,escher/lib,225,16,No,No,"Different repos, documentation, programming languages and functionalities",254.771,2025-11-06 15:35:51.280753+00:00,2025-11-06 15:35:51.280770+00:00,2
+10,escher/lib,285,4,No,No,Different bioconda package,101.975,2025-11-06 15:41:18.839167+00:00,2025-11-06 15:41:57.254842+00:00,2
+10,escher/lib,304,15,No,No,different repos and functionalities,82.683,2025-11-06 15:43:06.880711+00:00,2025-11-06 15:43:06.880727+00:00,2
+10,escher/lib,384,7,Unsure,Unsure,Not enough information,298.132,2025-11-06 16:14:53.011691+00:00,2025-11-06 16:14:53.011710+00:00,2
+11,bioconductor-methylscaper/lib,52,11,Yes,Yes,The first one has a typo on the git url (https://github.com/rhondabacher/[[a] TYPO ]cmethylscaper).,122.279,2025-11-06 15:16:49.960058+00:00,2025-11-06 15:16:49.960074+00:00,2
+11,bioconductor-methylscaper/lib,123,22,Yes,Yes,,26.025,2025-11-06 15:25:41.378240+00:00,2025-11-06 15:25:41.378256+00:00,1
+11,bioconductor-methylscaper/lib,126,3,Yes,Yes,They are the same but the bio.tools entry has wrongly annoated the GitHub repository (it doesn't exist such URL),67.141,2025-11-06 15:25:49.984319+00:00,2025-11-06 15:25:49.984334+00:00,2
+11,bioconductor-methylscaper/lib,141,19,Yes,Yes,,36.601,2025-11-06 15:27:30.150191+00:00,2025-11-06 15:27:30.150206+00:00,1
+11,bioconductor-methylscaper/lib,153,23,Yes,Yes,"same group, same use, I cannot find a difference",92.65,2025-11-06 15:28:57.010438+00:00,2025-11-06 15:28:57.010453+00:00,2
+11,bioconductor-methylscaper/lib,157,14,Yes,Yes,,3.702,2025-11-06 15:29:18.022293+00:00,2025-11-06 15:29:18.022311+00:00,1
+11,bioconductor-methylscaper/lib,162,20,Yes,Yes,,36.767,2025-11-06 15:29:54.311238+00:00,2025-11-06 15:29:54.311255+00:00,1
+11,bioconductor-methylscaper/lib,167,12,No,No,,80.584,2025-11-06 15:30:15.218093+00:00,2025-11-06 15:30:15.218111+00:00,1
+11,bioconductor-methylscaper/lib,169,18,Unsure,Unsure,"They look like they are the same, but webpage in A is not working. ",139.441,2025-11-06 15:30:20.865850+00:00,2025-11-06 15:30:20.865867+00:00,2
+11,bioconductor-methylscaper/lib,179,5,Yes,Yes,,90.329,2025-11-06 15:31:17.890027+00:00,2025-11-06 15:31:17.890041+00:00,1
+11,bioconductor-methylscaper/lib,199,24,Unsure,Unsure,GitHub repo in A doesn't work,43.933,2025-11-06 15:33:33.813850+00:00,2025-11-06 15:33:33.813867+00:00,2
+11,bioconductor-methylscaper/lib,234,13,Yes,Yes,One is the official continuation of the other.,72.708,2025-11-06 15:36:50.866325+00:00,2025-11-06 15:36:50.866341+00:00,2
+11,bioconductor-methylscaper/lib,283,16,Yes,Yes,"It seems that the GitHub url has a typo, since they are almost the same urls, descriptions and names match and the author is the same",312.028,2025-11-06 15:41:09.205142+00:00,2025-11-06 15:41:09.205174+00:00,2
+11,bioconductor-methylscaper/lib,325,15,Yes,Yes,"same author, one is more updated",125.053,2025-11-06 15:45:17.560207+00:00,2025-11-06 15:45:17.560227+00:00,2
+11,bioconductor-methylscaper/lib,327,4,Unsure,Unsure,"Seems to be the same, same author but cannot be sure for the typo in A github repo",79.559,2025-11-06 15:45:27.248660+00:00,2025-11-06 15:45:27.248680+00:00,2
+11,bioconductor-methylscaper/lib,385,7,Yes,Yes,It seems they are the same but one of the repositories throws an 404 error. I think it could be due to a typing error. The author is the same person,202.378,2025-11-06 16:18:50.714087+00:00,2025-11-06 16:18:50.714106+00:00,2
+12,mapsembler2/cmd,67,11,Unsure,Unsure,Not enough information from B,81.935,2025-11-06 15:18:14.058694+00:00,2025-11-06 15:18:14.058709+00:00,2
+12,mapsembler2/cmd,130,3,Yes,Yes,,16.195,2025-11-06 15:26:27.936795+00:00,2025-11-06 15:26:27.936810+00:00,1
+12,mapsembler2/cmd,134,22,Unsure,Unsure,Does B count as a software? Without even a link to either download or gitHub?,67.789,2025-11-06 15:27:00.742690+00:00,2025-11-06 15:27:00.742719+00:00,2
+12,mapsembler2/cmd,151,19,Unsure,Unsure,,58.266,2025-11-06 15:28:38.010388+00:00,2025-11-06 15:28:38.010404+00:00,1
+12,mapsembler2/cmd,159,23,Unsure,Unsure,"not enough information, no links",10.396,2025-11-06 15:29:27.646358+00:00,2025-11-06 15:29:27.646375+00:00,2
+12,mapsembler2/cmd,166,20,Unsure,Unsure,Not enough information,8.262,2025-11-06 15:30:13.562724+00:00,2025-11-06 15:30:13.562740+00:00,2
+12,mapsembler2/cmd,174,18,Unsure,Unsure,not enough information on B,7.016,2025-11-06 15:30:46.017356+00:00,2025-11-06 15:30:46.017371+00:00,2
+12,mapsembler2/cmd,175,12,Unsure,Unsure,,5.815,2025-11-06 15:30:46.142651+00:00,2025-11-06 15:30:46.142669+00:00,1
+12,mapsembler2/cmd,176,14,Unsure,Unsure,Not enough information,53.908,2025-11-06 15:31:01.976000+00:00,2025-11-06 15:31:01.976015+00:00,2
+12,mapsembler2/cmd,196,5,Yes,Yes,,10.856,2025-11-06 15:32:59.270314+00:00,2025-11-06 15:32:59.270330+00:00,1
+12,mapsembler2/cmd,205,24,Unsure,Unsure,Not enough information in B,17.476,2025-11-06 15:33:55.094962+00:00,2025-11-06 15:33:55.094978+00:00,2
+12,mapsembler2/cmd,253,13,Unsure,Unsure,Not enough info,111.003,2025-11-06 15:38:46.302324+00:00,2025-11-06 15:38:46.302340+00:00,2
+12,mapsembler2/cmd,293,16,Yes,Yes,Same name and description,72.922,2025-11-06 15:42:25.304551+00:00,2025-11-06 15:42:25.304580+00:00,2
+12,mapsembler2/cmd,334,4,Unsure,Unsure,Not links in B to analyze. Could be.,34.925,2025-11-06 15:46:17.291393+00:00,2025-11-06 15:46:17.291408+00:00,2
+12,mapsembler2/cmd,341,15,Unsure,Unsure,"not much info in B, but its the same description",77.361,2025-11-06 15:46:51.468929+00:00,2025-11-06 15:46:51.468945+00:00,2
+12,mapsembler2/cmd,386,7,Yes,Yes,"Name, description and version are exactly the same",82.153,2025-11-06 16:20:35.254088+00:00,2025-11-06 16:20:35.254104+00:00,2
+13,drawcell/lib,74,11,Unsure,Unsure,I'll say they are the same software but one for R and the other for MATLAB but the first one was removed from BioConductor.,50.756,2025-11-06 15:19:07.676605+00:00,2025-11-06 15:19:07.676621+00:00,2
+13,drawcell/lib,138,3,No,No,,38.983,2025-11-06 15:27:10.434920+00:00,2025-11-06 15:27:10.434936+00:00,1
+13,drawcell/lib,152,22,No,No,,9.068,2025-11-06 15:28:56.185040+00:00,2025-11-06 15:28:56.185057+00:00,1
+13,drawcell/lib,173,19,No,No,,16.483,2025-11-06 15:30:42.847915+00:00,2025-11-06 15:30:42.847936+00:00,1
+13,drawcell/lib,181,23,Unsure,Unsure,links in the A option do not work,13.328,2025-11-06 15:31:21.072201+00:00,2025-11-06 15:31:21.072216+00:00,2
+13,drawcell/lib,184,12,No,No,,6.37,2025-11-06 15:31:34.897722+00:00,2025-11-06 15:31:34.897737+00:00,1
+13,drawcell/lib,185,20,Unsure,Unsure,,12.451,2025-11-06 15:31:37.531302+00:00,2025-11-06 15:31:37.531318+00:00,1
+13,drawcell/lib,186,18,No,No,,21.586,2025-11-06 15:31:41.403190+00:00,2025-11-06 15:31:41.403207+00:00,1
+13,drawcell/lib,204,5,No,No,,46.797,2025-11-06 15:33:50.503066+00:00,2025-11-06 15:33:50.503085+00:00,1
+13,drawcell/lib,214,14,No,No,,161.208,2025-11-06 15:34:51.918733+00:00,2025-11-06 15:34:51.918750+00:00,1
+13,drawcell/lib,232,24,Unsure,Unsure,Seems that one is in R and the other is in Matlab but some links don't work,153.407,2025-11-06 15:36:34.866033+00:00,2025-11-06 15:36:34.866066+00:00,2
+13,drawcell/lib,282,13,Unsure,Unsure,"Seems like no, but couldn't check with links",94.907,2025-11-06 15:41:00.483218+00:00,2025-11-06 15:41:00.483235+00:00,2
+13,drawcell/lib,339,16,No,No,"Although there is no much information for the first one (removed package), it is clear that they were written by different persons in different programming languages.",243.727,2025-11-06 15:46:31.950548+00:00,2025-11-06 15:46:31.950584+00:00,2
+13,drawcell/lib,354,4,Unsure,Unsure,"A links removed, broken",61.312,2025-11-06 15:47:56.980228+00:00,2025-11-06 15:47:56.980244+00:00,2
+13,drawcell/lib,361,15,Unsure,Unsure,"link in B does not work, but doesn't look the same",133.948,2025-11-06 15:49:13.693234+00:00,2025-11-06 15:49:13.693249+00:00,2
+13,drawcell/lib,387,7,Unsure,Unsure,Not enough information,16.759,2025-11-06 16:23:11.104062+00:00,2025-11-06 16:23:11.104080+00:00,2
+14,komb/cmd,77,11,Yes,Yes,,15.742,2025-11-06 15:19:25.926997+00:00,2025-11-06 15:19:25.927012+00:00,1
+14,komb/cmd,144,3,Yes,Yes,,42.752,2025-11-06 15:28:02.902658+00:00,2025-11-06 15:28:02.902674+00:00,1
+14,komb/cmd,171,22,Yes,Yes,,55.839,2025-11-06 15:30:22.997801+00:00,2025-11-06 15:30:22.997816+00:00,1
+14,komb/cmd,178,19,Yes,Yes,,18.884,2025-11-06 15:31:17.315823+00:00,2025-11-06 15:31:17.315838+00:00,1
+14,komb/cmd,187,20,Yes,Yes,,2.477,2025-11-06 15:31:48.750065+00:00,2025-11-06 15:31:48.750080+00:00,1
+14,komb/cmd,189,12,Yes,Yes,,20.429,2025-11-06 15:32:15.084191+00:00,2025-11-06 15:32:15.084206+00:00,1
+14,komb/cmd,190,23,Yes,Yes,same tool,8.504,2025-11-06 15:32:17.603793+00:00,2025-11-06 15:32:17.603808+00:00,2
+14,komb/cmd,194,18,Yes,Yes,,56.6,2025-11-06 15:32:52.565852+00:00,2025-11-06 15:32:52.565868+00:00,1
+14,komb/cmd,208,5,Yes,Yes,,15.848,2025-11-06 15:34:13.842796+00:00,2025-11-06 15:34:13.842811+00:00,1
+14,komb/cmd,240,24,Yes,Yes,Same repos,32.72,2025-11-06 15:37:24.724439+00:00,2025-11-06 15:37:24.724454+00:00,2
+14,komb/cmd,288,13,Yes,Yes,,3.791,2025-11-06 15:41:39.360342+00:00,2025-11-06 15:41:39.360357+00:00,1
+14,komb/cmd,345,16,Yes,Yes,Same repository and description,39.454,2025-11-06 15:47:16.817331+00:00,2025-11-06 15:47:16.817346+00:00,2
+14,komb/cmd,364,4,Yes,Yes,Same repo,45.393,2025-11-06 15:49:17.117991+00:00,2025-11-06 15:49:17.118008+00:00,2
+14,komb/cmd,369,15,Yes,Yes,same repo,28.382,2025-11-06 15:50:04.426906+00:00,2025-11-06 15:50:04.426921+00:00,2
+14,komb/cmd,388,7,Yes,Yes,Same GitLab Repository,17.763,2025-11-06 16:24:01.820392+00:00,2025-11-06 16:24:01.820408+00:00,2
+14,komb/cmd,406,14,Yes,Yes,,87.783,2025-11-07 08:17:51.253827+00:00,2025-11-07 08:17:51.253845+00:00,1
+15,rmap/cmd,91,11,Yes,Yes,Same citation. One is the already deployed web version while the second is the jar for local deployment.,46.358,2025-11-06 15:21:08.218100+00:00,2025-11-06 15:21:08.218116+00:00,2
+15,rmap/cmd,192,12,No,No,,20.72,2025-11-06 15:32:43.715403+00:00,2025-11-06 15:32:43.715420+00:00,1
+15,rmap/cmd,193,3,No,No,,75.799,2025-11-06 15:32:49.724536+00:00,2025-11-06 15:32:49.724552+00:00,1
+15,rmap/cmd,200,22,No,No,,7.699,2025-11-06 15:33:38.323551+00:00,2025-11-06 15:33:38.323583+00:00,1
+15,rmap/cmd,209,18,Unsure,Unsure,"They do not seem to be the same, but not 100% sure",75.588,2025-11-06 15:34:18.336313+00:00,2025-11-06 15:34:18.336328+00:00,2
+15,rmap/cmd,213,20,No,No,,60.272,2025-11-06 15:34:41.376984+00:00,2025-11-06 15:34:41.377001+00:00,1
+15,rmap/cmd,217,19,No,No,,2.394,2025-11-06 15:35:08.798808+00:00,2025-11-06 15:35:08.798822+00:00,1
+15,rmap/cmd,222,5,Unsure,Unsure,,43.298,2025-11-06 15:35:36.036348+00:00,2025-11-06 15:35:36.036364+00:00,1
+15,rmap/cmd,231,23,Unsure,Unsure,"not enough information in the first links, it seems the same lab, but I not see the repo linked",49.506,2025-11-06 15:36:28.355394+00:00,2025-11-06 15:36:28.355410+00:00,2
+15,rmap/cmd,264,24,Unsure,Unsure,They seem the same as they are cited with the same people but not sure,200.92700000000002,2025-11-06 15:39:35.670063+00:00,2025-11-06 16:16:42.410262+00:00,2
+15,rmap/cmd,307,13,Yes,Yes,"Same lab, so possible evolutions.",89.95,2025-11-06 15:43:17.687160+00:00,2025-11-06 15:43:17.687176+00:00,2
+15,rmap/cmd,378,6,No,No,,16.855,2025-11-06 16:00:20.930125+00:00,2025-11-06 16:00:20.930145+00:00,1
+15,rmap/cmd,394,7,No,No,One assembles and the other one reads,27.716,2025-11-06 16:35:31.603142+00:00,2025-11-06 16:35:31.603157+00:00,2
+15,rmap/cmd,404,14,Unsure,Unsure,,255.454,2025-11-07 08:14:32.663077+00:00,2025-11-07 08:14:32.663096+00:00,1
+15,rmap/cmd,416,16,Yes,Yes,"Because of what is stated in the GitHub of software B: RMAP was originally developed by Andrew D Smith and Zhenyu Xuan at Cold Spring Harbor Laboratory (in the lab of Michael Q Zhang). The current (second) version was written by Andrew D Smith (presently Assistant Professor in the Molecular and Computational Biology Section, Department of Biological Sciences at University of Southern California).  ",987.389,2025-11-10 10:46:40.827342+00:00,2025-11-10 10:46:40.827362+00:00,2
+15,rmap/cmd,434,15,No,No,"the citations for both are related to the same people, so probably B is the new version of A",738.639,2025-11-11 09:47:03.289079+00:00,2025-11-11 09:47:03.289097+00:00,2
+15,rmap/cmd,442,4,Unsure,Unsure,"Seems not related, no same origin both reads ",161.942,2025-11-11 14:40:39.631875+00:00,2025-11-11 14:40:39.631893+00:00,2
+16,uropa/cmd,95,11,Yes,Yes,,21.208,2025-11-06 15:21:35.141968+00:00,2025-11-06 15:21:35.141984+00:00,1
+16,uropa/cmd,198,12,Yes,Yes,,28.248,2025-11-06 15:33:18.440007+00:00,2025-11-06 15:33:18.440022+00:00,1
+16,uropa/cmd,202,3,Yes,Yes,,2.746,2025-11-06 15:33:46.966364+00:00,2025-11-06 15:33:46.966380+00:00,1
+16,uropa/cmd,211,22,Yes,Yes,,31.551,2025-11-06 15:34:25.350392+00:00,2025-11-06 15:34:25.350407+00:00,1
+16,uropa/cmd,216,18,Yes,Yes,,1.84,2025-11-06 15:35:03.184427+00:00,2025-11-06 15:35:03.184444+00:00,1
+16,uropa/cmd,219,19,Yes,Yes,,9.14,2025-11-06 15:35:27.051930+00:00,2025-11-06 15:35:27.051945+00:00,1
+16,uropa/cmd,226,20,Yes,Yes,,52.777,2025-11-06 15:35:52.938756+00:00,2025-11-06 15:35:52.938772+00:00,1
+16,uropa/cmd,243,5,Yes,Yes,,82.213,2025-11-06 15:37:33.767782+00:00,2025-11-06 15:37:33.767798+00:00,1
+16,uropa/cmd,257,23,Yes,Yes,they link the same github repository,22.444,2025-11-06 15:39:04.977190+00:00,2025-11-06 15:39:04.977205+00:00,2
+16,uropa/cmd,274,24,Yes,Yes,Same links,45.989,2025-11-06 15:40:26.829817+00:00,2025-11-06 15:40:26.829834+00:00,2
+16,uropa/cmd,316,13,Yes,Yes,,36.138,2025-11-06 15:44:06.607712+00:00,2025-11-06 15:44:06.607728+00:00,1
+16,uropa/cmd,373,6,Yes,Yes,,3.565,2025-11-06 15:53:04.520634+00:00,2025-11-06 15:53:04.520652+00:00,1
+16,uropa/cmd,395,7,Yes,Yes,Same manual website,15.898,2025-11-06 16:36:57.375348+00:00,2025-11-06 16:36:57.375363+00:00,2
+16,uropa/cmd,411,14,Yes,Yes,,27.121,2025-11-07 08:24:11.871682+00:00,2025-11-07 08:24:11.871697+00:00,1
+16,uropa/cmd,417,16,Yes,Yes,,9.879,2025-11-10 10:48:01.039832+00:00,2025-11-10 10:48:01.039849+00:00,1
+16,uropa/cmd,435,15,Yes,Yes,same links,482.158,2025-11-11 09:55:15.469973+00:00,2025-11-11 09:55:15.469989+00:00,2
+16,uropa/cmd,443,4,Yes,Yes,Same link manual ,85.751,2025-11-11 14:43:18.558135+00:00,2025-11-11 14:43:18.558152+00:00,2
+17,recount/cmd,101,11,Unsure,Unsure,Not enough information. Probably the second is the wrapper of the first to galaxy.,45.237,2025-11-06 15:22:26.769623+00:00,2025-11-06 15:22:26.769640+00:00,2
+17,recount/cmd,201,12,Unsure,Unsure,,22.742,2025-11-06 15:33:45.937219+00:00,2025-11-06 15:33:45.937235+00:00,1
+17,recount/cmd,207,3,No,No,,4.184,2025-11-06 15:34:09.276274+00:00,2025-11-06 15:34:09.276290+00:00,1
+17,recount/cmd,220,22,Unsure,Unsure,,22.396,2025-11-06 15:35:29.339014+00:00,2025-11-06 15:35:29.339030+00:00,1
+17,recount/cmd,224,19,Unsure,Unsure,,9.274,2025-11-06 15:35:50.426837+00:00,2025-11-06 15:35:50.426855+00:00,1
+17,recount/cmd,228,20,Unsure,Unsure,Not enough information,12.893,2025-11-06 15:36:15.703836+00:00,2025-11-06 15:36:15.703850+00:00,2
+17,recount/cmd,230,18,Unsure,Unsure,Not enough information in B,66.312,2025-11-06 15:36:22.488937+00:00,2025-11-06 15:36:22.488954+00:00,2
+17,recount/cmd,259,5,Unsure,Unsure,,23.985,2025-11-06 15:39:18.227800+00:00,2025-11-06 15:39:18.227817+00:00,1
+17,recount/cmd,268,23,Unsure,Unsure,not enough information,7.961,2025-11-06 15:40:04.227904+00:00,2025-11-06 15:40:04.227920+00:00,2
+17,recount/cmd,286,24,Unsure,Unsure,Not enough information in B,41.202,2025-11-06 15:41:20.019752+00:00,2025-11-06 15:41:20.019768+00:00,2
+17,recount/cmd,322,13,Unsure,Unsure,Not enough information.,21.422,2025-11-06 15:44:33.018369+00:00,2025-11-06 15:44:33.018386+00:00,2
+17,recount/cmd,366,6,Unsure,Unsure,Not enought information in B,10.13,2025-11-06 15:49:52.325917+00:00,2025-11-06 15:49:52.325931+00:00,2
+17,recount/cmd,371,4,Unsure,Unsure,No b links,13.634,2025-11-06 15:51:05.118770+00:00,2025-11-06 15:51:05.118785+00:00,2
+17,recount/cmd,377,15,Unsure,Unsure,not enough info about b,125.459,2025-11-06 15:59:56.441454+00:00,2025-11-06 15:59:56.441469+00:00,2
+17,recount/cmd,389,7,Unsure,Unsure,Not enough information,11.716,2025-11-06 16:26:08.286172+00:00,2025-11-06 16:26:08.286190+00:00,2
+17,recount/cmd,410,14,Unsure,Unsure,,59.21,2025-11-07 08:23:25.823907+00:00,2025-11-07 08:23:25.823923+00:00,1
+17,recount/cmd,412,16,No,No,Software A is written mostly in C++ and wrapped in Python while software B is an R package,153.246,2025-11-10 10:21:28.911648+00:00,2025-11-10 10:21:28.911671+00:00,2
+18,ifeature/*,111,11,Unsure,Unsure,Not enough information from B.,42.436,2025-11-06 15:24:23.237256+00:00,2025-11-06 15:24:23.237271+00:00,2
+18,ifeature/*,212,12,Unsure,Unsure,,47.65,2025-11-06 15:34:38.006757+00:00,2025-11-06 15:34:38.006774+00:00,1
+18,ifeature/*,227,3,Yes,Yes,,91.574,2025-11-06 15:36:05.803723+00:00,2025-11-06 15:36:05.803740+00:00,1
+18,ifeature/*,235,22,No,No,Different author,88.442,2025-11-06 15:37:09.494414+00:00,2025-11-06 15:37:09.494431+00:00,2
+18,ifeature/*,249,20,No,No,,50.491,2025-11-06 15:38:01.208852+00:00,2025-11-06 15:38:01.208868+00:00,1
+18,ifeature/*,252,18,Unsure,Unsure,Links in B do not work,98.901,2025-11-06 15:38:44.880490+00:00,2025-11-06 15:38:44.880505+00:00,2
+18,ifeature/*,272,5,Unsure,Unsure,,20.878,2025-11-06 15:40:19.924767+00:00,2025-11-06 15:40:19.924782+00:00,1
+18,ifeature/*,281,19,Unsure,Unsure,,5.34,2025-11-06 15:40:57.752472+00:00,2025-11-06 15:40:57.752487+00:00,1
+18,ifeature/*,298,23,Unsure,Unsure,"not enough information, links do not work in B",25.185,2025-11-06 15:42:41.435526+00:00,2025-11-06 15:42:41.435543+00:00,2
+18,ifeature/*,300,24,Unsure,Unsure,Links in B doesn't work,93.648,2025-11-06 15:42:58.100647+00:00,2025-11-06 15:42:58.100663+00:00,2
+18,ifeature/*,333,13,Unsure,Unsure,"Not enough info, links unaccessible",12.796,2025-11-06 15:46:09.913008+00:00,2025-11-06 15:46:09.913023+00:00,2
+18,ifeature/*,362,6,Unsure,Unsure,"Not enough information in B
+Broken link in B",46.489,2025-11-06 15:49:13.966201+00:00,2025-11-06 15:49:13.966216+00:00,2
+18,ifeature/*,372,4,Unsure,Unsure,Can be but links in b are broken,78.139,2025-11-06 15:52:43.173102+00:00,2025-11-06 15:52:43.173118+00:00,2
+18,ifeature/*,390,7,Unsure,Unsure,Not enough information. Both work with proteins and peptide sequences but not sure if they have different functionalities. It seems that they are different but I am not sure,96.17,2025-11-06 16:28:52.698734+00:00,2025-11-06 16:28:52.698751+00:00,2
+18,ifeature/*,407,14,Unsure,Unsure,,103.862,2025-11-07 08:20:17.041951+00:00,2025-11-07 08:20:17.041968+00:00,1
+18,ifeature/*,413,16,Unsure,Unsure,"Name and description are almost the same, but links on software B don't work so it's hard to say",192.054,2025-11-10 10:24:46.599637+00:00,2025-11-10 10:24:46.599654+00:00,2
+18,ifeature/*,430,15,Unsure,Unsure,"description is similar, but links on B don't work",116.171,2025-11-11 09:29:37.282826+00:00,2025-11-11 09:29:37.282844+00:00,2
+19,mapper/cmd,116,11,Unsure,Unsure,Not enough information. Probably B is the wrapper for A to be used under Galaxy.,33.276,2025-11-06 15:24:58.059862+00:00,2025-11-06 15:24:58.059877+00:00,2
+19,mapper/cmd,218,12,Unsure,Unsure,,7.397,2025-11-06 15:35:25.603208+00:00,2025-11-06 15:35:25.603225+00:00,1
+19,mapper/cmd,233,3,Unsure,Unsure,,3.203,2025-11-06 15:36:38.169252+00:00,2025-11-06 15:36:38.169268+00:00,1
+19,mapper/cmd,242,22,Unsure,Unsure,,4.847,2025-11-06 15:37:30.296898+00:00,2025-11-06 15:37:30.296913+00:00,1
+19,mapper/cmd,251,20,Unsure,Unsure,,2.461,2025-11-06 15:38:09.124103+00:00,2025-11-06 15:38:09.124119+00:00,1
+19,mapper/cmd,258,18,Unsure,Unsure,Not enough information on B,7.122,2025-11-06 15:39:09.297000+00:00,2025-11-06 15:39:09.297015+00:00,2
+19,mapper/cmd,294,19,Unsure,Unsure,,6.484,2025-11-06 15:42:28.103872+00:00,2025-11-06 15:42:28.103888+00:00,1
+19,mapper/cmd,295,5,Unsure,Unsure,,47.282,2025-11-06 15:42:28.524818+00:00,2025-11-06 15:42:28.524834+00:00,1
+19,mapper/cmd,305,23,Unsure,Unsure,not enough information,9.936,2025-11-06 15:43:07.893077+00:00,2025-11-06 15:43:07.893091+00:00,2
+19,mapper/cmd,306,24,Unsure,Unsure,Not enough information in B,12.642,2025-11-06 15:43:15.374230+00:00,2025-11-06 15:43:15.374246+00:00,2
+19,mapper/cmd,337,13,Unsure,Unsure,Not enough info,7.141,2025-11-06 15:46:27.963362+00:00,2025-11-06 15:46:27.963377+00:00,2
+19,mapper/cmd,343,6,Unsure,Unsure,"I would say no, but there is too little information",18.061,2025-11-06 15:47:02.219341+00:00,2025-11-06 15:47:02.219357+00:00,2
+19,mapper/cmd,374,4,Unsure,Unsure,No link to search in b,27.344,2025-11-06 15:55:32.810725+00:00,2025-11-06 15:55:32.810741+00:00,2
+19,mapper/cmd,391,7,Unsure,Unsure,Not enough information,22.539,2025-11-06 16:29:40.256014+00:00,2025-11-06 16:29:40.256030+00:00,2
+19,mapper/cmd,408,14,Unsure,Unsure,,3.621,2025-11-07 08:20:50.170198+00:00,2025-11-07 08:20:50.170214+00:00,1
+19,mapper/cmd,414,16,No,No,Sofware A works with gene expression networks while software B is for DNA reads mapping,182.28,2025-11-10 10:28:01.520460+00:00,2025-11-10 10:28:01.520478+00:00,2
+19,mapper/cmd,431,15,Unsure,Unsure,very little info for B,61.218,2025-11-11 09:30:47.647143+00:00,2025-11-11 09:30:47.647160+00:00,2
+20,metacoag/cmd,124,11,Yes,Yes,"GitHub resolves ""https://github.com/Vini2/MetaCoAG"" as ""https://github.com/metagentools/MetaCoAG"" wich means is the same tool.",46.595,2025-11-06 15:25:47.041235+00:00,2025-11-06 15:25:47.041251+00:00,2
+20,metacoag/cmd,237,3,Yes,Yes,,2.535,2025-11-06 15:37:10.940455+00:00,2025-11-06 15:37:10.940471+00:00,1
+20,metacoag/cmd,238,12,Yes,Yes,,101.015,2025-11-06 15:37:11.066172+00:00,2025-11-06 15:37:11.066188+00:00,1
+20,metacoag/cmd,246,22,Yes,Yes,,5.63,2025-11-06 15:37:49.803163+00:00,2025-11-06 15:37:49.803178+00:00,1
+20,metacoag/cmd,255,20,Yes,Yes,,5.553,2025-11-06 15:38:54.019652+00:00,2025-11-06 15:38:54.019669+00:00,1
+20,metacoag/cmd,269,18,Yes,Yes,,25.608,2025-11-06 15:40:08.477836+00:00,2025-11-06 15:40:08.477852+00:00,1
+20,metacoag/cmd,302,19,Yes,Yes,,21.012,2025-11-06 15:42:59.948659+00:00,2025-11-06 15:42:59.948676+00:00,1
+20,metacoag/cmd,311,23,Yes,Yes,,3.142,2025-11-06 15:43:34.510316+00:00,2025-11-06 15:43:34.510332+00:00,1
+20,metacoag/cmd,318,5,Unsure,Unsure,,84.289,2025-11-06 15:44:14.219248+00:00,2025-11-06 15:44:14.219269+00:00,1
+20,metacoag/cmd,330,6,Yes,Yes,Same repo,8.652,2025-11-06 15:45:46.957432+00:00,2025-11-06 15:45:46.957448+00:00,2
+20,metacoag/cmd,340,24,Yes,Yes,Both GitHub links go the same repo,194.188,2025-11-06 15:46:34.144861+00:00,2025-11-06 15:46:34.144876+00:00,2
+20,metacoag/cmd,349,13,Yes,Yes,Same GitHub reference,12.845,2025-11-06 15:47:38.576106+00:00,2025-11-06 15:47:38.576122+00:00,2
+20,metacoag/cmd,376,4,Yes,Yes,Same repo link,182.498,2025-11-06 15:58:42.110348+00:00,2025-11-06 15:58:42.110364+00:00,2
+20,metacoag/cmd,392,7,Yes,Yes,Same GitHub Repository,17.131,2025-11-06 16:30:30.043327+00:00,2025-11-06 16:30:30.043345+00:00,2
+20,metacoag/cmd,409,14,Yes,Yes,,6.033,2025-11-07 08:22:08.557545+00:00,2025-11-07 08:22:08.557579+00:00,1
+20,metacoag/cmd,415,16,Yes,Yes,"The only difference is the GitHub URL but the one from sofware A redirects to software B, probably because there was a change on the repository used",121.241,2025-11-10 10:30:10.092041+00:00,2025-11-10 10:30:10.092060+00:00,2
+20,metacoag/cmd,432,15,Yes,Yes,"A link redirects to B repository, so very probable its the same",165.701,2025-11-11 09:33:40.357226+00:00,2025-11-11 09:33:40.357243+00:00,2
+21,stoatydive/*,129,11,Yes,Yes,Same repository ,18.9,2025-11-06 15:26:08.167288+00:00,2025-11-06 15:26:08.167304+00:00,2
+21,stoatydive/*,244,12,Yes,Yes,,12.15,2025-11-06 15:37:34.296861+00:00,2025-11-06 15:37:34.296876+00:00,1
+21,stoatydive/*,247,3,Yes,Yes,,35.356,2025-11-06 15:37:50.417407+00:00,2025-11-06 15:37:50.417424+00:00,1
+21,stoatydive/*,250,22,Yes,Yes,,4.335,2025-11-06 15:38:05.052362+00:00,2025-11-06 15:38:05.052378+00:00,1
+21,stoatydive/*,260,20,Yes,Yes,,2.865,2025-11-06 15:39:19.936681+00:00,2025-11-06 15:39:19.936697+00:00,1
+21,stoatydive/*,276,18,Yes,Yes,,2.678,2025-11-06 15:40:46.238640+00:00,2025-11-06 15:40:46.238656+00:00,1
+21,stoatydive/*,308,19,Yes,Yes,,10.508,2025-11-06 15:43:18.230144+00:00,2025-11-06 15:43:18.230161+00:00,1
+21,stoatydive/*,317,6,Yes,Yes,Same repo,64.333,2025-11-06 15:44:06.915782+00:00,2025-11-06 15:44:06.915799+00:00,2
+21,stoatydive/*,321,23,Yes,Yes,they link the same github,11.18,2025-11-06 15:44:31.478734+00:00,2025-11-06 15:44:31.478751+00:00,2
+21,stoatydive/*,326,5,Yes,Yes,,55.367,2025-11-06 15:45:23.341803+00:00,2025-11-06 15:45:23.341819+00:00,1
+21,stoatydive/*,344,24,Yes,Yes,Point to the same repo,36.25,2025-11-06 15:47:15.367052+00:00,2025-11-06 15:47:15.367072+00:00,2
+21,stoatydive/*,356,13,Yes,Yes,,46.747,2025-11-06 15:48:30.787189+00:00,2025-11-06 15:48:30.787206+00:00,1
+21,stoatydive/*,396,7,Yes,Yes,Same GitHub Repository,22.445,2025-11-06 16:37:48.023899+00:00,2025-11-06 16:37:48.023915+00:00,2
+21,stoatydive/*,403,14,Yes,Yes,,7.596,2025-11-07 08:09:32.716706+00:00,2025-11-07 08:09:32.716722+00:00,1
+21,stoatydive/*,418,16,Yes,Yes,,38.041,2025-11-10 10:48:42.021432+00:00,2025-11-10 10:48:42.021450+00:00,1
+21,stoatydive/*,436,15,Yes,Yes,A web links to B repo,23.258,2025-11-11 11:32:35.914166+00:00,2025-11-11 11:32:35.914183+00:00,2
+21,stoatydive/*,444,4,Yes,Yes,"Same github, label, license",82.239,2025-11-11 14:45:31.092597+00:00,2025-11-11 14:45:31.092612+00:00,2
+22,esco/lib,137,11,Yes,Yes,"Same software but A makes reference to the BioCondcutor page (already down, the package was removed) and B makes reference to the original source code respoistory.",57.416,2025-11-06 15:27:07.661217+00:00,2025-11-06 15:27:07.661232+00:00,2
+22,esco/lib,256,22,No,No,,8.125,2025-11-06 15:38:56.353768+00:00,2025-11-06 15:38:56.353784+00:00,1
+22,esco/lib,261,3,Unsure,Unsure,,63.587,2025-11-06 15:39:27.536595+00:00,2025-11-06 15:39:27.536611+00:00,1
+22,esco/lib,266,12,Unsure,Unsure,,6.004,2025-11-06 15:39:54.876847+00:00,2025-11-06 15:39:54.876866+00:00,1
+22,esco/lib,278,20,Unsure,Unsure,,25.962,2025-11-06 15:40:49.631430+00:00,2025-11-06 15:40:49.631447+00:00,1
+22,esco/lib,284,18,Unsure,Unsure,,17.543,2025-11-06 15:41:15.270917+00:00,2025-11-06 15:41:15.270935+00:00,1
+22,esco/lib,292,6,Yes,Yes,,3.568,2025-11-06 15:42:13.621773+00:00,2025-11-06 15:42:13.621789+00:00,1
+22,esco/lib,313,19,Unsure,Unsure,,20.613,2025-11-06 15:43:53.086145+00:00,2025-11-06 15:43:53.086162+00:00,1
+22,esco/lib,331,23,Unsure,Unsure,"not enough information, links do not work in A",22.701,2025-11-06 15:45:47.518945+00:00,2025-11-06 15:45:47.518963+00:00,2
+22,esco/lib,332,5,Yes,Yes,,33.154,2025-11-06 15:46:05.157073+00:00,2025-11-06 15:46:05.157089+00:00,1
+22,esco/lib,359,24,Unsure,Unsure,Seems that one is the evolution of the other but packages are not in bioconductor anymore,267.058,2025-11-06 15:48:42.558258+00:00,2025-11-06 16:20:55.715066+00:00,2
+22,esco/lib,367,13,Unsure,Unsure,"Have same author on both GitHub, but couldn't tell if it is an evolution version or not.",83.283,2025-11-06 15:49:58.463978+00:00,2025-11-06 15:49:58.463996+00:00,2
+22,esco/lib,397,7,Unsure,Unsure,Not enough information,56.915,2025-11-06 16:39:05.155781+00:00,2025-11-06 16:39:05.155797+00:00,2
+22,esco/lib,402,14,Unsure,Unsure,,13.686,2025-11-07 08:08:51.917026+00:00,2025-11-07 08:08:51.917042+00:00,1
+22,esco/lib,419,16,Yes,Yes,The only difference are the authors and they are both in the tool paper,173.812,2025-11-10 10:51:10.694196+00:00,2025-11-10 10:51:46.608774+00:00,2
+22,esco/lib,437,15,Yes,Yes,"A doesn't exist anymore, but the author is cited in B paper, so probably B is the current version ",167.279,2025-11-11 11:37:16.565023+00:00,2025-11-11 11:37:16.565039+00:00,2
+22,esco/lib,445,4,Unsure,Unsure,"Same label, same origin of the author. Unable to compare the github.",109.108,2025-11-11 14:47:27.888273+00:00,2025-11-11 14:47:27.888294+00:00,2
+23,spine/*,147,11,No,No,Same name but different goals and even different programming language.,56.969,2025-11-06 15:28:27.653448+00:00,2025-11-06 15:28:27.653463+00:00,2
+23,spine/*,236,6,No,No,,85.46,2025-11-06 15:37:10.821994+00:00,2025-11-06 15:37:10.822010+00:00,1
+23,spine/*,262,22,No,No,,22.179,2025-11-06 15:39:28.995989+00:00,2025-11-06 15:39:28.996006+00:00,1
+23,spine/*,267,3,No,No,,2.472,2025-11-06 15:39:55.724744+00:00,2025-11-06 15:39:55.724760+00:00,1
+23,spine/*,271,12,No,No,,3.977,2025-11-06 15:40:18.016089+00:00,2025-11-06 15:40:18.016105+00:00,1
+23,spine/*,291,20,No,No,,10.702,2025-11-06 15:42:06.492068+00:00,2025-11-06 15:42:06.492084+00:00,1
+23,spine/*,297,18,Unsure,Unsure,Not enough information on A,19.935,2025-11-06 15:42:34.895973+00:00,2025-11-06 15:42:34.895988+00:00,2
+23,spine/*,320,19,No,No,,19.627,2025-11-06 15:44:23.975699+00:00,2025-11-06 15:44:23.975717+00:00,1
+23,spine/*,336,23,No,No,information is not the same in both softwares,19.634,2025-11-06 15:46:27.688040+00:00,2025-11-06 15:46:27.688057+00:00,2
+23,spine/*,346,5,Unsure,Unsure,,11.981,2025-11-06 15:47:19.219659+00:00,2025-11-06 15:47:19.219676+00:00,1
+23,spine/*,370,14,No,No,,113.691,2025-11-06 15:50:09.225774+00:00,2025-11-06 15:50:09.225789+00:00,1
+23,spine/*,379,24,No,No,They point to two different repos with different purposes,69.411,2025-11-06 16:04:05.027975+00:00,2025-11-06 16:04:05.027992+00:00,2
+23,spine/*,398,7,No,No,One generates oligo libraries and PCR primers and the other one identifies conserved core genome of bacteria,138.223,2025-11-06 16:41:27.512431+00:00,2025-11-06 16:41:27.512446+00:00,2
+23,spine/*,421,16,No,No,Different description and progamming languages,68.651,2025-11-10 10:54:10.430652+00:00,2025-11-10 10:54:10.430693+00:00,2
+23,spine/*,425,13,No,No,,2.082,2025-11-10 11:20:07.203693+00:00,2025-11-10 11:20:07.203711+00:00,1
+23,spine/*,438,15,No,No,Different functionalities and repos,52.712,2025-11-11 11:38:30.006751+00:00,2025-11-11 11:38:30.006769+00:00,2
+23,spine/*,446,4,No,No,Different github repository,85.922,2025-11-11 14:49:03.206221+00:00,2025-11-11 14:49:03.206237+00:00,2
+24,debreak/cmd,154,11,Yes,Yes,B is a fork with a small contribution over A.,33.899,2025-11-06 15:29:04.100965+00:00,2025-11-06 15:29:04.100980+00:00,2
+24,debreak/cmd,221,6,Yes,Yes,B is a fork from A,257.334,2025-11-06 15:35:30.060237+00:00,2025-11-06 15:35:30.060254+00:00,2
+24,debreak/cmd,273,22,Yes,Yes,,38.087,2025-11-06 15:40:20.607467+00:00,2025-11-06 15:40:20.607482+00:00,1
+24,debreak/cmd,277,12,Yes,Yes,,4.498,2025-11-06 15:40:48.406168+00:00,2025-11-06 15:40:48.406184+00:00,1
+24,debreak/cmd,287,3,Yes,Yes,One is a fork from another one,65.1,2025-11-06 15:41:27.852434+00:00,2025-11-06 15:41:27.852449+00:00,2
+24,debreak/cmd,301,20,Yes,Yes,,3.468,2025-11-06 15:42:58.217921+00:00,2025-11-06 15:42:58.217936+00:00,1
+24,debreak/cmd,310,18,Yes,Yes,,24.935,2025-11-06 15:43:30.147921+00:00,2025-11-06 15:43:30.147938+00:00,1
+24,debreak/cmd,323,19,Yes,Yes,,18.372,2025-11-06 15:44:50.172108+00:00,2025-11-06 15:44:50.172123+00:00,1
+24,debreak/cmd,348,23,Yes,Yes,one is a fork of the other,14.18,2025-11-06 15:47:29.600414+00:00,2025-11-06 15:47:29.600430+00:00,2
+24,debreak/cmd,350,5,Yes,Yes,,2.101,2025-11-06 15:47:40.516833+00:00,2025-11-06 15:47:40.516849+00:00,1
+24,debreak/cmd,352,14,Yes,Yes,,6.255,2025-11-06 15:47:47.924058+00:00,2025-11-06 15:47:47.924073+00:00,1
+24,debreak/cmd,380,24,Yes,Yes,B is a fork from A,63.622,2025-11-06 16:05:13.758247+00:00,2025-11-06 16:05:13.758263+00:00,2
+24,debreak/cmd,399,7,Yes,Yes,One GitHub Repository is the fork of the other one. Same README.md,168.168,2025-11-06 16:44:46.037463+00:00,2025-11-06 16:44:46.037480+00:00,2
+24,debreak/cmd,422,16,Yes,Yes,Software B is a fork from A woth just one commit of difference with only adds a binary file which is already a dependency of software A,185.881,2025-11-10 10:57:22.596747+00:00,2025-11-10 10:57:22.596763+00:00,2
+24,debreak/cmd,426,13,Yes,Yes,,2.251,2025-11-10 11:21:02.851514+00:00,2025-11-10 11:21:02.851536+00:00,1
+24,debreak/cmd,439,15,Yes,Yes,"B is a fork from A, and B is only one commit ahead, so basically the same",91.843,2025-11-11 11:41:07.867405+00:00,2025-11-11 11:41:07.867425+00:00,2
+24,debreak/cmd,447,4,Yes,Yes,B is a little ahead of A. B forked A.,76.044,2025-11-11 14:50:33.301343+00:00,2025-11-11 14:50:33.301362+00:00,2
+25,pgap/cmd,161,11,Unsure,Unsure,Probably B is a wrapper for A to be used under Galaxy.,22.488,2025-11-06 15:29:38.390392+00:00,2025-11-06 15:29:38.390409+00:00,2
+25,pgap/cmd,165,6,Yes,Yes,"For the little information shared it is the same software. 
+B option has no links.
+Be careful, software 10y old with no updates or uses currently.",253.647,2025-11-06 15:30:05.588700+00:00,2025-11-06 15:30:05.588716+00:00,2
+25,pgap/cmd,182,3,Yes,Yes,,17.239,2025-11-06 15:31:27.634691+00:00,2025-11-06 15:31:27.634706+00:00,1
+25,pgap/cmd,229,19,Unsure,Unsure,,14.826,2025-11-06 15:36:19.983045+00:00,2025-11-06 15:36:19.983062+00:00,1
+25,pgap/cmd,280,22,Unsure,Unsure,,8.91,2025-11-06 15:40:55.096616+00:00,2025-11-06 15:40:55.096635+00:00,1
+25,pgap/cmd,289,12,Unsure,Unsure,,33.262,2025-11-06 15:41:46.380612+00:00,2025-11-06 15:41:46.380628+00:00,1
+25,pgap/cmd,309,20,Unsure,Unsure,,4.551,2025-11-06 15:43:26.215723+00:00,2025-11-06 15:43:26.215740+00:00,1
+25,pgap/cmd,315,18,Unsure,Unsure,Not enough information on B,19.633,2025-11-06 15:44:00.344768+00:00,2025-11-06 15:44:00.344786+00:00,2
+25,pgap/cmd,335,14,Unsure,Unsure,Not enough information,18.899,2025-11-06 15:46:24.530808+00:00,2025-11-06 15:46:24.530823+00:00,2
+25,pgap/cmd,353,23,Unsure,Unsure,not enough information,10.077,2025-11-06 15:47:52.920331+00:00,2025-11-06 15:47:52.920347+00:00,2
+25,pgap/cmd,355,5,Yes,Yes,,16.478,2025-11-06 15:48:18.446288+00:00,2025-11-06 15:48:18.446305+00:00,1
+25,pgap/cmd,365,4,Unsure,Unsure,No link in B  to check,23.951,2025-11-06 15:49:52.217029+00:00,2025-11-06 15:49:52.217045+00:00,2
+25,pgap/cmd,381,24,Unsure,Unsure,Not enough information in B,31.011,2025-11-06 16:05:49.272246+00:00,2025-11-06 16:05:49.272262+00:00,2
+25,pgap/cmd,393,7,Unsure,Unsure,Not enough information,10.86,2025-11-06 16:31:08.212958+00:00,2025-11-06 16:31:08.212974+00:00,2
+25,pgap/cmd,420,16,Yes,Yes,,65.526,2025-11-10 10:52:58.485027+00:00,2025-11-10 10:52:58.485050+00:00,1
+25,pgap/cmd,427,13,Unsure,Unsure,,17.839,2025-11-10 11:21:38.136520+00:00,2025-11-10 11:21:38.136541+00:00,1
+25,pgap/cmd,433,15,Unsure,Unsure,"same description, but not enough info to be sure",45.009,2025-11-11 09:34:37.586426+00:00,2025-11-11 09:34:37.586442+00:00,2
+26,gepard/cmd,125,6,Unsure,Unsure,"A: has minimal information, and links go to a general research center website.
+B: has a lot of information
+
+Looks like B is a newer version of A and that they have in common CUBE institution.
+Most probably the same but A information is completely outdated.",441.235,2025-11-06 15:25:47.174929+00:00,2025-11-06 15:25:47.174946+00:00,2
+26,gepard/cmd,177,11,Unsure,Unsure,Not enough info from A.,8.949,2025-11-06 15:31:16.486529+00:00,2025-11-06 15:31:16.486547+00:00,2
+26,gepard/cmd,275,19,Unsure,Unsure,,58.431,2025-11-06 15:40:43.163319+00:00,2025-11-06 15:40:43.163337+00:00,1
+26,gepard/cmd,290,22,Unsure,Unsure,,40.697,2025-11-06 15:41:49.004084+00:00,2025-11-06 15:41:49.004099+00:00,1
+26,gepard/cmd,299,12,No,No,,32.225,2025-11-06 15:42:47.803221+00:00,2025-11-06 15:42:47.803239+00:00,1
+26,gepard/cmd,303,3,Yes,Yes,,87.673,2025-11-06 15:43:03.831351+00:00,2025-11-06 15:43:03.831367+00:00,1
+26,gepard/cmd,324,20,Unsure,Unsure,,95.262,2025-11-06 15:45:15.498627+00:00,2025-11-06 15:45:15.498645+00:00,1
+26,gepard/cmd,329,18,Unsure,Unsure,"They seem to be the same, but web links in B do not work",86.283,2025-11-06 15:45:42.564726+00:00,2025-11-06 15:45:42.564742+00:00,2
+26,gepard/cmd,358,5,Unsure,Unsure,,3.078,2025-11-06 15:48:39.574993+00:00,2025-11-06 15:48:39.575009+00:00,1
+26,gepard/cmd,375,23,Unsure,Unsure,,25.051,2025-11-06 15:58:05.683973+00:00,2025-11-06 15:58:05.683990+00:00,1
+26,gepard/cmd,382,24,Unsure,Unsure,"Seems that they are the same tool but A doesn't have enough information to prove it, as the only links that include are to the main page of their institution",132.927,2025-11-06 16:08:20.323977+00:00,2025-11-06 16:08:20.323992+00:00,2
+26,gepard/cmd,400,7,Unsure,Unsure,Not enough information,25.732,2025-11-06 16:46:36.089124+00:00,2025-11-06 16:46:36.089141+00:00,2
+26,gepard/cmd,423,16,Yes,Yes,"Besides name and description, authors from software A appear in the repository of software B",107.129,2025-11-10 10:59:12.849216+00:00,2025-11-10 10:59:12.849233+00:00,2
+26,gepard/cmd,428,13,Unsure,Unsure,"not enough info, and not same authos in GitHub",15.876,2025-11-10 11:24:06.275137+00:00,2025-11-10 11:24:06.275153+00:00,2
+26,gepard/cmd,440,15,Unsure,Unsure,"A only link is to a general website and B repo cites a paper with different institutions from that one, but not sure",317.935,2025-11-11 11:46:33.110845+00:00,2025-11-11 11:46:33.110862+00:00,2
+26,gepard/cmd,448,4,Unsure,Unsure,Unable to compare the links. A has no repository.,121.392,2025-11-11 14:52:39.219399+00:00,2025-11-11 14:52:39.219420+00:00,2
+27,trim_galore/cmd,68,6,Yes,Yes,The version differs but it's the same software,466.87,2025-11-06 15:18:19.755329+00:00,2025-11-06 15:18:19.755344+00:00,2
+27,trim_galore/cmd,80,11,Unsure,Unsure,,25.377,2025-11-06 15:20:08.717937+00:00,2025-11-06 15:20:08.717953+00:00,1
+27,trim_galore/cmd,168,3,Yes,Yes,,69.465,2025-11-06 15:30:19.386503+00:00,2025-11-06 15:30:19.386520+00:00,1
+27,trim_galore/cmd,312,12,No,No,,46.204,2025-11-06 15:43:39.662680+00:00,2025-11-06 15:43:39.662697+00:00,1
+27,trim_galore/cmd,314,22,Yes,Yes,Kinda remember using both and having this discussion with a master teacher! So I'm going to go with memory!,113.691,2025-11-06 15:43:58.531551+00:00,2025-11-06 15:43:58.531568+00:00,2
+27,trim_galore/cmd,338,19,Yes,Yes,,147.124,2025-11-06 15:46:28.771125+00:00,2025-11-06 15:56:28.844113+00:00,1
+27,trim_galore/cmd,347,18,Unsure,Unsure,Not able to say with the information I have,80.833,2025-11-06 15:47:19.442513+00:00,2025-11-06 15:47:19.442527+00:00,2
+27,trim_galore/cmd,351,20,Unsure,Unsure,,2.477,2025-11-06 15:47:43.548682+00:00,2025-11-06 15:47:43.548698+00:00,1
+27,trim_galore/cmd,363,5,Unsure,Unsure,,26.274,2025-11-06 15:49:15.359313+00:00,2025-11-06 15:49:15.359329+00:00,1
+27,trim_galore/cmd,368,23,,,,0.258,2025-11-06 15:50:00.571476+00:00,2025-11-06 15:50:00.571491+00:00,0
+27,trim_galore/cmd,383,24,Yes,Yes,If you follow the links in Galaxy you get to the same place as in A,91.783,2025-11-06 16:10:02.640107+00:00,2025-11-06 16:10:02.640122+00:00,2
+27,trim_galore/cmd,401,7,Unsure,Unsure,Not enough information,28.788,2025-11-06 16:47:50.699429+00:00,2025-11-06 16:47:50.699446+00:00,2
+27,trim_galore/cmd,424,16,Yes,Yes,A link inside the link to Galaxy of software B points to the website of sotware A,106.473,2025-11-10 11:01:02.802124+00:00,2025-11-10 11:01:02.802153+00:00,2
+27,trim_galore/cmd,429,13,Yes,Yes,,2.062,2025-11-10 11:27:33.530213+00:00,2025-11-10 11:27:33.530233+00:00,1
+27,trim_galore/cmd,441,15,Yes,Yes,"B link says 'It is developed by Felix Krueger at the Babraham Institute.', which is the institution from A web. And from that web you get to the repo, which says the exact same phrase.",166.215,2025-11-11 11:49:28.079389+00:00,2025-11-11 11:49:28.079410+00:00,2
+27,trim_galore/cmd,449,4,Unsure,Unsure,Seems same by description but B has not repo attached.,183.775,2025-11-11 14:55:52.425885+00:00,2025-11-11 14:55:52.425906+00:00,2
