@@ -50,9 +50,11 @@ reproducible and offline. Run both scripts from the repo root.
    *Same / Different / Unclear* + *Confidence High/Medium/Low* + a notes box), then import the task files.
    Each task's `data.html` is displayed via a `HyperText` tag.
 
-4. **`analysis/`** — scripts that parse a Label Studio export into tidy tables/plots
-   (`parse_annotations.py`, `plots.py`, `agreement.py`). They currently target the **pilot** export;
-   see "Analysis" below.
+4. **`analysis/analyze_round.py`** *(offline)* — analyzes a completed round's annotations into
+   auditable, reproducible tables, plots, and a re-annotation set for the next round. See "Analysis" below.
+   ```bash
+   python analysis/analyze_round.py --round round_1
+   ```
 
 ## Repository layout
 
@@ -88,10 +90,29 @@ from an **external** `.env` (path hardcoded in that file) and expects an SSH tun
 
 ## Analysis
 
-The scripts in `analysis/` read a **single** Label Studio export and reproduce the pilot's CSVs/plots
-into `rounds/pilot/analysis/`. Round 1 exported **one file per annotator** (`rounds/round_1/annotations/`),
-so running these against a full round requires generalizing them to glob a round's `annotations/` directory
-— tracked as a follow-up, not yet done.
+`analysis/analyze_round.py --round <round>` reads every Label Studio export under
+`rounds/<round>/annotations/`, normalizes the labels, and writes everything to
+`rounds/<round>/analysis/`. It is deterministic (reruns produce byte-identical CSVs) and records
+provenance for auditability. Outputs:
+
+- **Tables** — `annotations_long.csv` (one row per pair×annotator), `label_distribution.csv`,
+  `confidence_distribution.csv`, `label_by_confidence.csv`, `per_annotator_summary.csv`,
+  `lead_time_by_label.csv`, `conflict_summary.csv`.
+- **Re-annotation set** — `reannotate_candidates.csv`: the pairs to carry into the next round,
+  each tagged with a `reason` (`unclear`, `low_confidence`, or both). This is the bridge between rounds.
+- **Provenance** — `run_summary.json` (input files + SHA-256, counts, distributions, git commit, UTC
+  timestamp) and a human-readable `REPORT.md`.
+- **Plots** — label/confidence distributions, per-annotator label mix, lead time by label
+  (`--no-plots` to skip).
+
+Round 1 is **single-coverage** (each pair → exactly one annotator), so inter-annotator agreement does
+not apply; the script reports coverage and only computes agreement when a pair has more than one
+annotator. Detailed agreement for multi-coverage data (Krippendorff/Gwet, confusion vs. adjudications)
+lives in `analysis/agreement.py`.
+
+The pilot used a different export schema (a single project, many annotators per task, `Yes/No/Unsure`,
+no `pair_uid`); it is analyzed by the pilot-specific `analysis/parse_annotations.py`, `plots.py`, and
+`agreement.py` (`analyze_round.py` exits with a pointer if run against it).
 
 ## Task JSON shape
 
