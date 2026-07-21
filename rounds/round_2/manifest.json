@@ -1,0 +1,3590 @@
+[
+  {
+    "pair_uid": "a1slottogelbandartogelonlinesingapore4dterpercaya/*",
+    "conflict_id": "a1slottogelbandartogelonlinesingapore4dterpercaya/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "aarnetfilesender/*",
+    "conflict_id": "aarnetfilesender/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "adapterremoval/*",
+    "conflict_id": "adapterremoval/*",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "admixture/cmd__pair_1",
+    "conflict_id": "admixture/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "admixture/cmd__pair_2",
+    "conflict_id": "admixture/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "alevin/cmd",
+    "conflict_id": "alevin/cmd",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "alignme/*",
+    "conflict_id": "alignme/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "almost/*",
+    "conflict_id": "almost/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "alphafold/*",
+    "conflict_id": "alphafold/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "amica/*",
+    "conflict_id": "amica/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "anvil/*",
+    "conflict_id": "anvil/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "atlas/*__pair_1",
+    "conflict_id": "atlas/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "automatrix/*",
+    "conflict_id": "automatrix/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "autophylo/*",
+    "conflict_id": "autophylo/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "balrog/*",
+    "conflict_id": "balrog/*",
+    "round1_annotator": "SALVADOR CAPELLA GUTIÉRREZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "bedgraphtobigwig/cmd",
+    "conflict_id": "bedgraphtobigwig/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "bedtools/*",
+    "conflict_id": "bedtools/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "biobase/*",
+    "conflict_id": "biobase/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "biocantor/*",
+    "conflict_id": "biocantor/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "biome/*",
+    "conflict_id": "biome/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "biomodels/*",
+    "conflict_id": "biomodels/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "bmge/cmd__pair_1",
+    "conflict_id": "bmge/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "bmge/cmd__pair_2",
+    "conflict_id": "bmge/cmd",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "bmtagger/cmd__pair_1",
+    "conflict_id": "bmtagger/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "bmtagger/cmd__pair_2",
+    "conflict_id": "bmtagger/cmd",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "boxshade/*",
+    "conflict_id": "boxshade/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "bridger/cmd",
+    "conflict_id": "bridger/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "cap3/cmd",
+    "conflict_id": "cap3/cmd",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "cega/*",
+    "conflict_id": "cega/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "chemsearch/*",
+    "conflict_id": "chemsearch/*",
+    "round1_annotator": "SALVADOR CAPELLA GUTIÉRREZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "chimerascan/cmd",
+    "conflict_id": "chimerascan/cmd",
+    "round1_annotator": "SALVADOR CAPELLA GUTIÉRREZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "chipcluster/*",
+    "conflict_id": "chipcluster/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "chipseq/*__pair_2",
+    "conflict_id": "chipseq/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "citeviz/*",
+    "conflict_id": "citeviz/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "clinod/*__pair_1",
+    "conflict_id": "clinod/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "clinod/*__pair_2",
+    "conflict_id": "clinod/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "clustalw/*",
+    "conflict_id": "clustalw/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "cobra/*",
+    "conflict_id": "cobra/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "compalignp/cmd",
+    "conflict_id": "compalignp/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "copyrighter/cmd",
+    "conflict_id": "copyrighter/cmd",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "covenntree/cmd",
+    "conflict_id": "covenntree/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "cpc2/*",
+    "conflict_id": "cpc2/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "crosscontaminationbarcodefilter/*",
+    "conflict_id": "crosscontaminationbarcodefilter/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "crosslink/*",
+    "conflict_id": "crosslink/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "ctatlncrna/cmd",
+    "conflict_id": "ctatlncrna/cmd",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "cudaec/*",
+    "conflict_id": "cudaec/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "cudasim/*",
+    "conflict_id": "cudasim/*",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "cutefc/*",
+    "conflict_id": "cutefc/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "cytopipeline/*",
+    "conflict_id": "cytopipeline/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "defuse/*__pair_1",
+    "conflict_id": "defuse/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "degannotate/*",
+    "conflict_id": "degannotate/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "denovogear/*",
+    "conflict_id": "denovogear/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "discovardenovo/cmd",
+    "conflict_id": "discovardenovo/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "dorado/*",
+    "conflict_id": "dorado/*",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "edgepro/cmd",
+    "conflict_id": "edgepro/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "elasticluster/*",
+    "conflict_id": "elasticluster/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "emma2/*",
+    "conflict_id": "emma2/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "epigraph/*",
+    "conflict_id": "epigraph/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "esco/lib",
+    "conflict_id": "esco/lib",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "estscan/*",
+    "conflict_id": "estscan/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "exonerate/cmd__pair_1",
+    "conflict_id": "exonerate/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "expressionview/lib",
+    "conflict_id": "expressionview/lib",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "extractseq/cmd",
+    "conflict_id": "extractseq/cmd",
+    "round1_annotator": "SALVADOR CAPELLA GUTIÉRREZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "facets/*",
+    "conflict_id": "facets/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "fast5/*",
+    "conflict_id": "fast5/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "fastqscreen/*",
+    "conflict_id": "fastqscreen/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "fastuniq/cmd",
+    "conflict_id": "fastuniq/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "ffpphylogeny/*",
+    "conflict_id": "ffpphylogeny/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "flash/cmd",
+    "conflict_id": "flash/cmd",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "flexynesis/*",
+    "conflict_id": "flexynesis/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "footprint/cmd",
+    "conflict_id": "footprint/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "fpocket/*__pair_1",
+    "conflict_id": "fpocket/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "fpocket/*__pair_2",
+    "conflict_id": "fpocket/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "fqtools/*",
+    "conflict_id": "fqtools/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "fseq/cmd__pair_2",
+    "conflict_id": "fseq/cmd",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "fur/*",
+    "conflict_id": "fur/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "gapfiller/*",
+    "conflict_id": "gapfiller/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "gedas/*",
+    "conflict_id": "gedas/*",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "gendb/*",
+    "conflict_id": "gendb/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "genedb/*",
+    "conflict_id": "genedb/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "geneontologybrowser/*",
+    "conflict_id": "geneontologybrowser/*",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "genocad/*",
+    "conflict_id": "genocad/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "genometools/*",
+    "conflict_id": "genometools/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "gepard/*",
+    "conflict_id": "gepard/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "gmdr/*__pair_2",
+    "conflict_id": "gmdr/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "gmwi2/*",
+    "conflict_id": "gmwi2/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "greylag/*",
+    "conflict_id": "greylag/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "groot/*",
+    "conflict_id": "groot/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "gsnap/cmd",
+    "conflict_id": "gsnap/cmd",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "gxformat2/*",
+    "conflict_id": "gxformat2/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "hap.py/*",
+    "conflict_id": "hap.py/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "hclust/cmd",
+    "conflict_id": "hclust/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "helixer/cmd",
+    "conflict_id": "helixer/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "hemdag/*",
+    "conflict_id": "hemdag/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "hera/*",
+    "conflict_id": "hera/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "hicgan/*",
+    "conflict_id": "hicgan/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "hmmratac/*",
+    "conflict_id": "hmmratac/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "homsi/*",
+    "conflict_id": "homsi/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "hotspot3d/*",
+    "conflict_id": "hotspot3d/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "hydra/*",
+    "conflict_id": "hydra/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "hymet/*",
+    "conflict_id": "hymet/*",
+    "round1_annotator": "SALVADOR CAPELLA GUTIÉRREZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "iadhore/cmd",
+    "conflict_id": "iadhore/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "imp/*",
+    "conflict_id": "imp/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "intact/*__pair_1",
+    "conflict_id": "intact/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "intervalstats/cmd",
+    "conflict_id": "intervalstats/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "irma/cmd",
+    "conflict_id": "irma/cmd",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "jaga/*",
+    "conflict_id": "jaga/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "jvenn/cmd",
+    "conflict_id": "jvenn/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "king/cmd",
+    "conflict_id": "king/cmd",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "kmc/*",
+    "conflict_id": "kmc/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "kmerfinder/cmd",
+    "conflict_id": "kmerfinder/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "ksnp/*",
+    "conflict_id": "ksnp/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "liftover/*",
+    "conflict_id": "liftover/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "lipidwrapper/*",
+    "conflict_id": "lipidwrapper/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "lisica/*",
+    "conflict_id": "lisica/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "ltrfinder/*",
+    "conflict_id": "ltrfinder/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "maaslin2/*",
+    "conflict_id": "maaslin2/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "magicblast/cmd",
+    "conflict_id": "magicblast/cmd",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "mapper/cmd",
+    "conflict_id": "mapper/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "mapsembler2/cmd",
+    "conflict_id": "mapsembler2/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "matchminer/*",
+    "conflict_id": "matchminer/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "maxquant/cmd",
+    "conflict_id": "maxquant/cmd",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "mea/cmd__pair_1",
+    "conflict_id": "mea/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "mea/cmd__pair_2",
+    "conflict_id": "mea/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "metabase/db",
+    "conflict_id": "metabase/db",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "metageneannotator/cmd",
+    "conflict_id": "metageneannotator/cmd",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "metapath/*",
+    "conflict_id": "metapath/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "metavar/*",
+    "conflict_id": "metavar/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "metaxa/cmd",
+    "conflict_id": "metaxa/cmd",
+    "round1_annotator": "SALVADOR CAPELLA GUTIÉRREZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "metfrag/cmd",
+    "conflict_id": "metfrag/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "mgfformatter/cmd",
+    "conflict_id": "mgfformatter/cmd",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "miamexpress/*",
+    "conflict_id": "miamexpress/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "mirureader/cmd",
+    "conflict_id": "mirureader/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "modeltest/*",
+    "conflict_id": "modeltest/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "mpa/*",
+    "conflict_id": "mpa/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "mreps/*",
+    "conflict_id": "mreps/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "msstats/cmd",
+    "conflict_id": "msstats/cmd",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "mugsy/cmd",
+    "conflict_id": "mugsy/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "multispeciesorthologousmicrosats/*",
+    "conflict_id": "multispeciesorthologousmicrosats/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "mykrobeparser/cmd",
+    "conflict_id": "mykrobeparser/cmd",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "myrimatch/cmd",
+    "conflict_id": "myrimatch/cmd",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "nastiseq/cmd",
+    "conflict_id": "nastiseq/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "nextalign/cmd",
+    "conflict_id": "nextalign/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "ngs.plot/cmd",
+    "conflict_id": "ngs.plot/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "ngsep/*",
+    "conflict_id": "ngsep/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "nucleosomeprediction/cmd",
+    "conflict_id": "nucleosomeprediction/cmd",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "ontocat/*",
+    "conflict_id": "ontocat/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "openpepxl/cmd",
+    "conflict_id": "openpepxl/cmd",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "oppl/*",
+    "conflict_id": "oppl/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "orfer/*",
+    "conflict_id": "orfer/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "orfquant/*",
+    "conflict_id": "orfquant/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "orientationpy/cmd",
+    "conflict_id": "orientationpy/cmd",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "orthomcl/*",
+    "conflict_id": "orthomcl/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "panda/*",
+    "conflict_id": "panda/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "particlestats/*",
+    "conflict_id": "particlestats/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "pash/cmd",
+    "conflict_id": "pash/cmd",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "pass/*",
+    "conflict_id": "pass/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "past/*",
+    "conflict_id": "past/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "pathema/*",
+    "conflict_id": "pathema/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "pbccs/cmd",
+    "conflict_id": "pbccs/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "pbgcpp/cmd",
+    "conflict_id": "pbgcpp/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "peptide/*",
+    "conflict_id": "peptide/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "phageterm/cmd",
+    "conflict_id": "phageterm/cmd",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "phaistos/*",
+    "conflict_id": "phaistos/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "pipet/*",
+    "conflict_id": "pipet/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "piranha/*__pair_2",
+    "conflict_id": "piranha/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "plantseg/*",
+    "conflict_id": "plantseg/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "planttribesassemblypostprocessor/cmd",
+    "conflict_id": "planttribesassemblypostprocessor/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "planttribesgenefamilyclassifier/cmd",
+    "conflict_id": "planttribesgenefamilyclassifier/cmd",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "planttribesgenefamilyintegrator/cmd",
+    "conflict_id": "planttribesgenefamilyintegrator/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "planttribesgenefamilyphylogenybuilder/cmd",
+    "conflict_id": "planttribesgenefamilyphylogenybuilder/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "planttribeskaksanalysis/cmd",
+    "conflict_id": "planttribeskaksanalysis/cmd",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "plasmidfinder/*__pair_2",
+    "conflict_id": "plasmidfinder/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "pocketdepth/*",
+    "conflict_id": "pocketdepth/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "posa/*",
+    "conflict_id": "posa/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "prada/*",
+    "conflict_id": "prada/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "predictor/*",
+    "conflict_id": "predictor/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "primalscheme/*",
+    "conflict_id": "primalscheme/*",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "prince/*",
+    "conflict_id": "prince/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "probe/*",
+    "conflict_id": "probe/*",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "progressivemauve/cmd",
+    "conflict_id": "progressivemauve/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "prompt/*",
+    "conflict_id": "prompt/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "protag/*",
+    "conflict_id": "protag/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "protege/*",
+    "conflict_id": "protege/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "proteomiqonlabeledproteinquantification/cmd",
+    "conflict_id": "proteomiqonlabeledproteinquantification/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "proteomiqonlabelfreeproteinquantification/cmd",
+    "conflict_id": "proteomiqonlabelfreeproteinquantification/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "proteomiqonmzmltomzlite/cmd",
+    "conflict_id": "proteomiqonmzmltomzlite/cmd",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "proteomiqonpeptidedb/cmd",
+    "conflict_id": "proteomiqonpeptidedb/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "proteomiqonpsmbasedquantification/cmd",
+    "conflict_id": "proteomiqonpsmbasedquantification/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "pulchra/cmd",
+    "conflict_id": "pulchra/cmd",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "pyrocleaner/cmd",
+    "conflict_id": "pyrocleaner/cmd",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "qseq2fastq/*__pair_1",
+    "conflict_id": "qseq2fastq/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "qseq2fastq/*__pair_2",
+    "conflict_id": "qseq2fastq/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "qualityfilter/*",
+    "conflict_id": "qualityfilter/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "quantwiziq/cmd",
+    "conflict_id": "quantwiziq/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "ragoo/*",
+    "conflict_id": "ragoo/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "ragout/*",
+    "conflict_id": "ragout/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "rave/*",
+    "conflict_id": "rave/*",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "rdeval/*",
+    "conflict_id": "rdeval/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "readseq/*__pair_2",
+    "conflict_id": "readseq/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "remus/*",
+    "conflict_id": "remus/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "repeatexplorer2/*",
+    "conflict_id": "repeatexplorer2/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "repeatfinder/*",
+    "conflict_id": "repeatfinder/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "repeatscout/*",
+    "conflict_id": "repeatscout/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "reveal/*",
+    "conflict_id": "reveal/*",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "rfmix/*",
+    "conflict_id": "rfmix/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "ribopicker/*__pair_1",
+    "conflict_id": "ribopicker/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "ribopicker/*__pair_2",
+    "conflict_id": "ribopicker/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "rnaplex/cmd",
+    "conflict_id": "rnaplex/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "rnaseqc/*",
+    "conflict_id": "rnaseqc/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "rnaseqr/*",
+    "conflict_id": "rnaseqr/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "rnashapes/cmd",
+    "conflict_id": "rnashapes/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "rnasnoop/cmd",
+    "conflict_id": "rnasnoop/cmd",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "rnaspace/*",
+    "conflict_id": "rnaspace/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "rodeo/cmd",
+    "conflict_id": "rodeo/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "rp2paths/cmd",
+    "conflict_id": "rp2paths/cmd",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "samba/*",
+    "conflict_id": "samba/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "sampler/*",
+    "conflict_id": "sampler/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "sbetoolbox/*",
+    "conflict_id": "sbetoolbox/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "scangrow/*",
+    "conflict_id": "scangrow/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "scclassifr/*",
+    "conflict_id": "scclassifr/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "screpertoire/*",
+    "conflict_id": "screpertoire/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "sctype/*",
+    "conflict_id": "sctype/*",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "scvis/*",
+    "conflict_id": "scvis/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "sdm/*",
+    "conflict_id": "sdm/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "seas/*",
+    "conflict_id": "seas/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "selenoprofiles/*",
+    "conflict_id": "selenoprofiles/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "seqem/cmd",
+    "conflict_id": "seqem/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "seqexpress/*",
+    "conflict_id": "seqexpress/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "seqfold/*",
+    "conflict_id": "seqfold/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "seuratintegrate/*",
+    "conflict_id": "seuratintegrate/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "sfold/*",
+    "conflict_id": "sfold/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "signal/*",
+    "conflict_id": "signal/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "sipros/cmd",
+    "conflict_id": "sipros/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "siriuscsifingerid/cmd",
+    "conflict_id": "siriuscsifingerid/cmd",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "smalt/*__pair_1",
+    "conflict_id": "smalt/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "smalt/*__pair_2",
+    "conflict_id": "smalt/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "smalt/*__pair_3",
+    "conflict_id": "smalt/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "smapdesign/cmd",
+    "conflict_id": "smapdesign/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "smina/*",
+    "conflict_id": "smina/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "sniploid/*",
+    "conflict_id": "sniploid/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "snmf/cmd",
+    "conflict_id": "snmf/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "snooper/*",
+    "conflict_id": "snooper/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "snpsandgo/*",
+    "conflict_id": "snpsandgo/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "soapsv/*",
+    "conflict_id": "soapsv/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "sparql/*",
+    "conflict_id": "sparql/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "spollineages/*",
+    "conflict_id": "spollineages/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "spotlight/*",
+    "conflict_id": "spotlight/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "spring/*",
+    "conflict_id": "spring/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "srprism/*",
+    "conflict_id": "srprism/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "sshmm/cmd",
+    "conflict_id": "sshmm/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "stream/*",
+    "conflict_id": "stream/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "subhmm/*",
+    "conflict_id": "subhmm/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "superhirn/*",
+    "conflict_id": "superhirn/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PABLO IGNACIO MARTINEZ DIAZ",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "supervisedlearning/*",
+    "conflict_id": "supervisedlearning/*",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "surf/*",
+    "conflict_id": "surf/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "sylph/*",
+    "conflict_id": "sylph/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "syzygy/*",
+    "conflict_id": "syzygy/*",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "tagdust/*__pair_1",
+    "conflict_id": "tagdust/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "DIMITRY REPCHEVSKY",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "tailor/*",
+    "conflict_id": "tailor/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "tax2tree/*",
+    "conflict_id": "tax2tree/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "tefinder/*__pair_1",
+    "conflict_id": "tefinder/*",
+    "round1_annotator": "ANDREA MORALES MATA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "tefinder/*__pair_2",
+    "conflict_id": "tefinder/*",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "ANI LISETH VALLE BANEGAS",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "telescope/*",
+    "conflict_id": "telescope/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "telogator/cmd",
+    "conflict_id": "telogator/cmd",
+    "round1_annotator": "JUAN CRISANTOS PEREZ CARRASCO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "tenet/*",
+    "conflict_id": "tenet/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "topas/*",
+    "conflict_id": "topas/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "totem/*",
+    "conflict_id": "totem/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "transomics2cytoscape/*",
+    "conflict_id": "transomics2cytoscape/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Same",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "tssv/*",
+    "conflict_id": "tssv/*",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "LAURA ANTIGA"
+    ]
+  },
+  {
+    "pair_uid": "twobitinfo/cmd",
+    "conflict_id": "twobitinfo/cmd",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "uchime/cmd",
+    "conflict_id": "uchime/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "MARIA MORALES MARTINEZ"
+    ]
+  },
+  {
+    "pair_uid": "ucscaxtchain/cmd",
+    "conflict_id": "ucscaxtchain/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "ucscchainnet/cmd",
+    "conflict_id": "ucscchainnet/cmd",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "ucscmafaddirows/cmd",
+    "conflict_id": "ucscmafaddirows/cmd",
+    "round1_annotator": "LAURA ANTIGA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "ucscmaffetch/cmd",
+    "conflict_id": "ucscmaffetch/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA PAOLA FERRI",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "ucscmaffilter/cmd",
+    "conflict_id": "ucscmaffilter/cmd",
+    "round1_annotator": "EVA MARTIN DEL PICO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "ucscnetfilter/cmd",
+    "conflict_id": "ucscnetfilter/cmd",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "ucscnettoaxt/cmd",
+    "conflict_id": "ucscnettoaxt/cmd",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "EVA MARTIN DEL PICO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "unet/*",
+    "conflict_id": "unet/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "ANDREA MORALES MATA"
+    ]
+  },
+  {
+    "pair_uid": "uniqprimer/*",
+    "conflict_id": "uniqprimer/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "unphased/*",
+    "conflict_id": "unphased/*",
+    "round1_annotator": "MARIA PAOLA FERRI",
+    "round1_label": "Unclear",
+    "round1_confidence": "Low",
+    "reason": "unclear;low_confidence",
+    "round2_annotators": [
+      "JUAN CRISANTOS PEREZ CARRASCO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "varcon/*",
+    "conflict_id": "varcon/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "ARNOLD AMUSENGERI"
+    ]
+  },
+  {
+    "pair_uid": "varlinker/*",
+    "conflict_id": "varlinker/*",
+    "round1_annotator": "ANI LISETH VALLE BANEGAS",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "EVA MARTIN DEL PICO"
+    ]
+  },
+  {
+    "pair_uid": "vespa/*",
+    "conflict_id": "vespa/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "MARIA MORALES MARTINEZ",
+      "SILVIA DI GIORGIO"
+    ]
+  },
+  {
+    "pair_uid": "viga/cmd",
+    "conflict_id": "viga/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "DIMITRY REPCHEVSKY"
+    ]
+  },
+  {
+    "pair_uid": "viguno/*",
+    "conflict_id": "viguno/*",
+    "round1_annotator": "ARNOLD AMUSENGERI",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "PAULA IBORRA DE TOLEDO",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "virannot/cmd",
+    "conflict_id": "virannot/cmd",
+    "round1_annotator": "PABLO IGNACIO MARTINEZ DIAZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "PAULA IBORRA DE TOLEDO"
+    ]
+  },
+  {
+    "pair_uid": "virgo/*",
+    "conflict_id": "virgo/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "virhunter/cmd",
+    "conflict_id": "virhunter/cmd",
+    "round1_annotator": "PAULA IBORRA DE TOLEDO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "JUAN CRISANTOS PEREZ CARRASCO"
+    ]
+  },
+  {
+    "pair_uid": "virulign/*__pair_1",
+    "conflict_id": "virulign/*",
+    "round1_annotator": "DIMITRY REPCHEVSKY",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA ANTIGA",
+      "PABLO IGNACIO MARTINEZ DIAZ"
+    ]
+  },
+  {
+    "pair_uid": "virulign/*__pair_2",
+    "conflict_id": "virulign/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "RUBÉN CORDERO",
+      "ANI LISETH VALLE BANEGAS"
+    ]
+  },
+  {
+    "pair_uid": "vplg/*",
+    "conflict_id": "vplg/*",
+    "round1_annotator": "LAURA PORTELL SILVA",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SILVIA DI GIORGIO",
+      "AINHOA DE LA TORRE MONTANA"
+    ]
+  },
+  {
+    "pair_uid": "vvv2display/*",
+    "conflict_id": "vvv2display/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "RUBÉN CORDERO"
+    ]
+  },
+  {
+    "pair_uid": "wgd/*",
+    "conflict_id": "wgd/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Different",
+    "round1_confidence": "Low",
+    "reason": "low_confidence",
+    "round2_annotators": [
+      "AINHOA DE LA TORRE MONTANA",
+      "SALVADOR CAPELLA GUTIÉRREZ"
+    ]
+  },
+  {
+    "pair_uid": "wham/*",
+    "conflict_id": "wham/*",
+    "round1_annotator": "AINHOA DE LA TORRE MONTANA",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ARNOLD AMUSENGERI",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "whatif/*__pair_1",
+    "conflict_id": "whatif/*",
+    "round1_annotator": "MARIA MORALES MARTINEZ",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "ANDREA MORALES MATA",
+      "LAURA PORTELL SILVA"
+    ]
+  },
+  {
+    "pair_uid": "whatif/*__pair_2",
+    "conflict_id": "whatif/*",
+    "round1_annotator": "SILVIA DI GIORGIO",
+    "round1_label": "Unclear",
+    "round1_confidence": "High",
+    "reason": "unclear",
+    "round2_annotators": [
+      "LAURA PORTELL SILVA",
+      "MARIA PAOLA FERRI"
+    ]
+  },
+  {
+    "pair_uid": "xenogi/*",
+    "conflict_id": "xenogi/*",
+    "round1_annotator": "RUBÉN CORDERO",
+    "round1_label": "Unclear",
+    "round1_confidence": "Medium",
+    "reason": "unclear",
+    "round2_annotators": [
+      "SALVADOR CAPELLA GUTIÉRREZ",
+      "LAURA ANTIGA"
+    ]
+  }
+]
