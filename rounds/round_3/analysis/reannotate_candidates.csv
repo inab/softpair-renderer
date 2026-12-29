@@ -1,0 +1,117 @@
+pair_uid,conflict_id,annotator,label,confidence,reason,notes
+apoc/cmd,apoc/cmd,A07,Same,Low,low_confidence,Not enough information
+balrog/*,balrog/*,A16,Same,Low,low_confidence,It looks like they are the same but a different branch and  version
+chimerascan/cmd,chimerascan/cmd,A07,Same,Low,low_confidence,Not enough information
+cleaver/*,cleaver/*,A11,Different,Low,low_confidence,
+clinod/*__pair_2,clinod/*,A06,Same,Low,low_confidence,Same purpose and name
+conifer/*__pair_2,conifer/*,A16,Different,Low,low_confidence,
+crass/*,crass/*,A03,Different,Low,low_confidence,
+crass/*,crass/*,A07,Different,Low,low_confidence,Not enough information
+cudaec/*,cudaec/*,A11,Different,Low,low_confidence,
+defuse/*__pair_1,defuse/*,A07,Different,Low,low_confidence,Not enough information
+disir/*,disir/*,A07,Different,Low,low_confidence,Not enough information
+disir/*,disir/*,A11,Different,Low,low_confidence,
+express/cmd__pair_1,express/cmd,A02,Different,Low,low_confidence,Unclear info in A very vague descriptions main source 404 to check. Seems same aim but only B has competent descriptions
+funtoonorm/lib,funtoonorm/lib,A04,Same,Low,low_confidence,
+genedb/*,genedb/*,A04,Different,Low,low_confidence,
+haphpipe/*,haphpipe/*,A03,Same,Low,low_confidence,
+hicgan/*,hicgan/*,A08,Same,Low,low_confidence,"First one looks like a continuation of the second one, but I can't be really sure that the first one used the second software since I don't see a direct mention"
+idconvert/cmd,idconvert/cmd,A16,Same,Low,low_confidence,
+jamm/*,jamm/*,A06,Same,Low,low_confidence,"Same purpose, name not related to tech"
+king/cmd,king/cmd,A02,Same,Low,low_confidence,No info in B to check better. Seems same for the description
+lisica/*,lisica/*,A06,Same,Low,low_confidence,Same description and name from that description...
+magicblast/cmd,magicblast/cmd,A02,Same,Low,low_confidence,No b info to check same description for now
+metageneannotator/cmd,metageneannotator/cmd,A06,Same,Low,low_confidence,Same description
+mitohifi/cmd,mitohifi/cmd,A06,Same,Low,low_confidence,"A repo should same version as B 3.2.2 and uses the same expression as B description. So name, mst recent version and purpose are the same."
+mlst/*,mlst/*,A06,Different,Low,low_confidence,"The name is a technique. A seems to just do the typing, while B scan against a database. No common author or institution or link."
+mulea/*,mulea/*,A16,Same,Low,low_confidence,
+omssa/cmd,omssa/cmd,A06,Same,Low,low_confidence,The name comes from the purpose.
+particlestats/*,particlestats/*,A01,Same,Low,low_confidence,"no link works in B, but based on the author and the description, they could be the same"
+pgap/cmd,pgap/cmd,A06,Same,Low,low_confidence,"Same description, but very short."
+probe/*,probe/*,A01,Different,Low,low_confidence,"no working links in A, but based on authors and description, its not the same"
+prompt/*,prompt/*,A05,Different,Low,low_confidence,
+proteus/*,proteus/*,A14,Different,Low,low_confidence,
+quicksnp/*,quicksnp/*,A09,Different,Low,low_confidence,links in A don't work
+scds/*,scds/*,A09,Same,Low,low_confidence,
+scicnv/*,scicnv/*,A07,Same,Low,low_confidence,Same author
+sequoia/*,sequoia/*,A16,Different,Low,low_confidence,
+shapeit/cmd,shapeit/cmd,A02,Different,Low,low_confidence,Seem different by description . B has few context to search
+spotlight/*,spotlight/*,A11,Different,Low,low_confidence,cannot check both references
+stream/*,stream/*,A16,Different,Low,low_confidence,No more available links in software A
+tagger/*,tagger/*,A14,Different,Low,low_confidence,
+trace/*,trace/*,A16,Different,Low,low_confidence,
+viguno/*,viguno/*,A03,Same,Low,low_confidence,Have the same links
+admixture/cmd__pair_2,admixture/cmd,A13,Unclear,Medium,unclear,
+allegro/cmd,allegro/cmd,A03,Unclear,Medium,unclear,I think are the same tool but with a different version.
+allegro/cmd,allegro/cmd,A04,Unclear,Medium,unclear,
+allegro/cmd,allegro/cmd,A09,Unclear,High,unclear,no enough info in B
+apoc/cmd,apoc/cmd,A02,Unclear,High,unclear,B has almost no info. No link to contrast
+cgv/*,cgv/*,A03,Unclear,Medium,unclear,
+clinod/*__pair_2,clinod/*,A02,Unclear,Medium,unclear,Seems same aim but B has no info to compare
+clinod/*__pair_2,clinod/*,A09,Unclear,High,unclear,not enough info in b
+corex/*,corex/*,A04,Unclear,Medium,unclear,
+cpc2/*,cpc2/*,A04,Unclear,Medium,unclear,
+defuse/*__pair_1,defuse/*,A05,Unclear,High,unclear,"First in unreachable, second just incomplete."
+drawcell/lib,drawcell/lib,A14,Unclear,Medium,unclear,
+dsk/*,dsk/*,A09,Unclear,High,unclear,
+emma2/*,emma2/*,A09,Unclear,High,unclear,
+fpocket/*__pair_1,fpocket/*,A02,Unclear,High,unclear,No B info for compare
+fpocket/*__pair_1,fpocket/*,A13,Unclear,Medium,unclear,
+fur/*,fur/*,A01,Unclear,High,unclear,not enough info about B
+fur/*,fur/*,A11,Unclear,High,unclear,
+fur/*,fur/*,A16,Unclear,High,unclear,No links for Software B
+gapfiller/*,gapfiller/*,A01,Unclear,High,unclear,A web doesn't provide anything of the tool (is a company's webpage)
+gapfiller/*,gapfiller/*,A03,Unclear,High,unclear,
+gapfiller/*,gapfiller/*,A08,Unclear,High,unclear,"Looks like different, but link on the first software does not provide useful info"
+genedb/*,genedb/*,A11,Unclear,High,unclear,
+hmcan/*,hmcan/*,A11,Unclear,High,unclear,
+hmcan/*,hmcan/*,A16,Unclear,Medium,unclear,I cannot check because the link in software b dont work
+imp/*,imp/*,A09,Unclear,High,unclear,links don't work
+kggseq/cmd,kggseq/cmd,A13,Unclear,Medium,unclear,
+king/cmd,king/cmd,A04,Unclear,Medium,unclear,
+lipidwrapper/*,lipidwrapper/*,A11,Unclear,High,unclear,cannot chekc both references
+lipidwrapper/*,lipidwrapper/*,A16,Unclear,High,unclear,No workin links in the software B
+lisica/*,lisica/*,A08,Unclear,High,unclear,"Same description, but not enough info on the second software"
+magicblast/cmd,magicblast/cmd,A13,Unclear,Medium,unclear,
+magicblast/cmd,magicblast/cmd,A16,Unclear,High,unclear,No links in software B and no description
+mapper/cmd,mapper/cmd,A02,Unclear,High,unclear,No info in B. Not even similar references in description
+mapper/cmd,mapper/cmd,A03,Unclear,Medium,unclear,"The option B, i don't found enough information"
+mitohifi/cmd,mitohifi/cmd,A02,Unclear,Medium,unclear,No B info to contrast. The A link is not working
+mitohifi/cmd,mitohifi/cmd,A09,Unclear,High,unclear,no links in b
+mlst/*,mlst/*,A09,Unclear,High,unclear,links in A don't work
+mugsy/cmd,mugsy/cmd,A05,Unclear,Medium,unclear,"could be the galaxy toolshed for some old one, but unclear..."
+opensegspim/*,opensegspim/*,A01,Unclear,High,unclear,"links in B don't work, and the ones in A don't give much info"
+opensegspim/*,opensegspim/*,A09,Unclear,High,unclear,links in b don't work
+partition/*,partition/*,A16,Unclear,Medium,unclear,No working link in A and not enough description
+pgap/cmd,pgap/cmd,A11,Unclear,High,unclear,
+pgap/cmd,pgap/cmd,A13,Unclear,Medium,unclear,
+probe/*,probe/*,A14,Unclear,Medium,unclear,
+prompt/*,prompt/*,A16,Unclear,Medium,unclear,No working links in software B
+proteus/*,proteus/*,A03,Unclear,Medium,unclear,
+qsar/*,qsar/*,A03,Unclear,High,unclear,
+quicksnp/*,quicksnp/*,A02,Unclear,Medium,unclear,The A link is not working. Seems different by the description at least slightly different aim.
+ribopicker/*__pair_1,ribopicker/*,A05,Unclear,Medium,unclear,
+ribopicker/*__pair_1,ribopicker/*,A16,Unclear,Medium,unclear,No links in software B
+seas/*,seas/*,A13,Unclear,Medium,unclear,
+snostrip/*,snostrip/*,A03,Unclear,Medium,unclear,
+snvmix/cmd,snvmix/cmd,A01,Unclear,High,unclear,not enough info in B
+snvmix/cmd,snvmix/cmd,A09,Unclear,High,unclear,no links in b
+snvmix/cmd,snvmix/cmd,A12,Unclear,High,unclear,no links on the second annotation
+spark/*__pair_2,spark/*,A03,Unclear,Medium,unclear,
+sparql/*,sparql/*,A02,Unclear,High,unclear,No info to search
+sparql/*,sparql/*,A04,Unclear,High,unclear,
+spotlight/*,spotlight/*,A14,Unclear,Medium,unclear,
+treemix/cmd,treemix/cmd,A16,Unclear,Medium,unclear,404 resource not found
+tssv/*,tssv/*,A16,Unclear,Medium,unclear,No available links in software A
+ucscmaffetch/cmd,ucscmaffetch/cmd,A03,Unclear,High,unclear,The option B don't have enough information
+ucscmaffetch/cmd,ucscmaffetch/cmd,A09,Unclear,High,unclear,not enough info in b
+ulysses/*,ulysses/*,A03,Unclear,Medium,unclear,
+virulign/*__pair_2,virulign/*,A04,Unclear,High,unclear,
+virulign/*__pair_2,virulign/*,A08,Unclear,High,unclear,Insufficient information on second software
+virulign/*__pair_2,virulign/*,A09,Unclear,High,unclear,not enough info in b
+wasp/*,wasp/*,A16,Unclear,Medium,unclear,404 not found
+defuse/*__pair_1,defuse/*,A06,Unclear,Low,unclear;low_confidence,Not enough information. The common name could be. coincidence given both work with fusion transcripts.
+hicgan/*,hicgan/*,A16,Unclear,Low,unclear;low_confidence,I am not sure. I think they both started from the same branch but then they diverged
+sparql/*,sparql/*,A06,Unclear,Low,unclear;low_confidence,Almost no info
+vespa/*,vespa/*,A11,Unclear,Low,unclear;low_confidence,cannot check both references
+wattos/*,wattos/*,A16,Unclear,Low,unclear;low_confidence,Not enough information

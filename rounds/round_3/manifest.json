@@ -1,0 +1,2314 @@
+[
+  {
+    "pair_uid": "a5/cmd",
+    "conflict_id": "a5/cmd",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A06",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "acid/*",
+    "conflict_id": "acid/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A11",
+      "A15",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "admixture/cmd__pair_2",
+    "conflict_id": "admixture/cmd",
+    "prior_annotators": [
+      "A01",
+      "A05",
+      "A08"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A14",
+      "A15",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "affy/*",
+    "conflict_id": "affy/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A06",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "allegro/cmd",
+    "conflict_id": "allegro/cmd",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A09",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "apoc/cmd",
+    "conflict_id": "apoc/cmd",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A07",
+      "A11",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "aroma.affymetrix/*",
+    "conflict_id": "aroma.affymetrix/*",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A04",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "atlas/*__pair_1",
+    "conflict_id": "atlas/*",
+    "prior_annotators": [
+      "A02",
+      "A11",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A12",
+      "A13",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "atlasdb/*",
+    "conflict_id": "atlasdb/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A08",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "axiome/*",
+    "conflict_id": "axiome/*",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A09",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "balrog/*",
+    "conflict_id": "balrog/*",
+    "prior_annotators": [
+      "A01",
+      "A05",
+      "A15"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A12",
+      "A06",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "banner/*",
+    "conflict_id": "banner/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A15",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "biomartr/*",
+    "conflict_id": "biomartr/*",
+    "prior_annotators": [
+      "A13"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A15",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "bioschemas/*",
+    "conflict_id": "bioschemas/*",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A14",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "biovizconnect/web",
+    "conflict_id": "biovizconnect/web",
+    "prior_annotators": [
+      "A12"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A03",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "burrito/*",
+    "conflict_id": "burrito/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A16",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "canet/*",
+    "conflict_id": "canet/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A02",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "canopy/*__pair_2",
+    "conflict_id": "canopy/*",
+    "prior_annotators": [
+      "A16"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A04",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "ccpn/*",
+    "conflict_id": "ccpn/*",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A05",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "cdi/*",
+    "conflict_id": "cdi/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A11",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "cellmap/*",
+    "conflict_id": "cellmap/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A08",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "cellppdmod/*",
+    "conflict_id": "cellppdmod/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A06",
+      "A03",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "cgatools/*",
+    "conflict_id": "cgatools/*",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A12",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "cgv/*",
+    "conflict_id": "cgv/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A10",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "chemsearch/*",
+    "conflict_id": "chemsearch/*",
+    "prior_annotators": [
+      "A04",
+      "A07",
+      "A15"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A08",
+      "A11",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "chimerascan/cmd",
+    "conflict_id": "chimerascan/cmd",
+    "prior_annotators": [
+      "A01",
+      "A13",
+      "A15"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A10",
+      "A07",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "cleaver/*",
+    "conflict_id": "cleaver/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A08",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "clinod/*__pair_2",
+    "conflict_id": "clinod/*",
+    "prior_annotators": [
+      "A04",
+      "A05",
+      "A07"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A09",
+      "A02",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "comparems2/*",
+    "conflict_id": "comparems2/*",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A11",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "conifer/*__pair_2",
+    "conflict_id": "conifer/*",
+    "prior_annotators": [
+      "A13"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A11",
+      "A16",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "corex/*",
+    "conflict_id": "corex/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A12",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "cosap/*",
+    "conflict_id": "cosap/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A06",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "cpc2/*",
+    "conflict_id": "cpc2/*",
+    "prior_annotators": [
+      "A05",
+      "A08",
+      "A10"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A04",
+      "A07",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "crass/*",
+    "conflict_id": "crass/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A07",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "cruxtoolkit/*",
+    "conflict_id": "cruxtoolkit/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A11",
+      "A03",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "cudaec/*",
+    "conflict_id": "cudaec/*",
+    "prior_annotators": [
+      "A03",
+      "A12",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A11",
+      "A10",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "cutadapt/*",
+    "conflict_id": "cutadapt/*",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A05",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "dapcy/*",
+    "conflict_id": "dapcy/*",
+    "prior_annotators": [
+      "A06"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A12",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "deconstructsigs/*",
+    "conflict_id": "deconstructsigs/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A07",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "deeptools/*",
+    "conflict_id": "deeptools/*",
+    "prior_annotators": [
+      "A16"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A11",
+      "A10",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "defuse/*__pair_1",
+    "conflict_id": "defuse/*",
+    "prior_annotators": [
+      "A01",
+      "A10",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A06",
+      "A05",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "denovogear/*",
+    "conflict_id": "denovogear/*",
+    "prior_annotators": [
+      "A03",
+      "A07",
+      "A08"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A12",
+      "A01",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "disir/*",
+    "conflict_id": "disir/*",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A11",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "drawcell/lib",
+    "conflict_id": "drawcell/lib",
+    "prior_annotators": [
+      "A15"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A12",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "dsk/*",
+    "conflict_id": "dsk/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A15",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "ebisearch/*",
+    "conflict_id": "ebisearch/*",
+    "prior_annotators": [
+      "A06"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A14",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "emma2/*",
+    "conflict_id": "emma2/*",
+    "prior_annotators": [
+      "A08",
+      "A13",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A09",
+      "A12",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "evidencemodeler/*__pair_2",
+    "conflict_id": "evidencemodeler/*",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A05",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "evosim/*",
+    "conflict_id": "evosim/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A14",
+      "A11",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "express/cmd__pair_1",
+    "conflict_id": "express/cmd",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A02",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "finder/*",
+    "conflict_id": "finder/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A08",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "flowcut/lib",
+    "conflict_id": "flowcut/lib",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A14",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "fpocket/*__pair_1",
+    "conflict_id": "fpocket/*",
+    "prior_annotators": [
+      "A03",
+      "A04",
+      "A06"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A02",
+      "A13",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "fqtrim/cmd",
+    "conflict_id": "fqtrim/cmd",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A06",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "freebayes/*__pair_1",
+    "conflict_id": "freebayes/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A05",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "freec/*__pair_2",
+    "conflict_id": "freec/*",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A11",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "funtoonorm/lib",
+    "conflict_id": "funtoonorm/lib",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A06",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "fur/*",
+    "conflict_id": "fur/*",
+    "prior_annotators": [
+      "A05",
+      "A12",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A01",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "gapfiller/*",
+    "conflict_id": "gapfiller/*",
+    "prior_annotators": [
+      "A10",
+      "A12",
+      "A14"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A01",
+      "A08",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "genedb/*",
+    "conflict_id": "genedb/*",
+    "prior_annotators": [
+      "A03",
+      "A06",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A04",
+      "A15",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "ghmm/*",
+    "conflict_id": "ghmm/*",
+    "prior_annotators": [
+      "A13"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A07",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "guideseq/*",
+    "conflict_id": "guideseq/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A06",
+      "A11",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "haphpipe/*",
+    "conflict_id": "haphpipe/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A01",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "hicgan/*",
+    "conflict_id": "hicgan/*",
+    "prior_annotators": [
+      "A10",
+      "A13",
+      "A14"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A08",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "hmcan/*",
+    "conflict_id": "hmcan/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A14",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "ibex/*",
+    "conflict_id": "ibex/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A14",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "idconvert/cmd",
+    "conflict_id": "idconvert/cmd",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A15",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "ideal/*",
+    "conflict_id": "ideal/*",
+    "prior_annotators": [
+      "A15"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A06",
+      "A14",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "imagene/*",
+    "conflict_id": "imagene/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A01",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "imdev/*",
+    "conflict_id": "imdev/*",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A12",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "imp/*",
+    "conflict_id": "imp/*",
+    "prior_annotators": [
+      "A01",
+      "A03",
+      "A12"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A09",
+      "A05",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "interaccircos/lib",
+    "conflict_id": "interaccircos/lib",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A13",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "ipath/*",
+    "conflict_id": "ipath/*",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A02",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "irfinder/*",
+    "conflict_id": "irfinder/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A07",
+      "A10",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "ivar/*",
+    "conflict_id": "ivar/*",
+    "prior_annotators": [
+      "A01"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A16",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "jamm/*",
+    "conflict_id": "jamm/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A06",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "kataegis/*",
+    "conflict_id": "kataegis/*",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A12",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "kggseq/cmd",
+    "conflict_id": "kggseq/cmd",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A13",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "king/cmd",
+    "conflict_id": "king/cmd",
+    "prior_annotators": [
+      "A11",
+      "A14",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A04",
+      "A10",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "kmc/*",
+    "conflict_id": "kmc/*",
+    "prior_annotators": [
+      "A03",
+      "A11",
+      "A12"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A01",
+      "A09",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "krakentaxonomyreport/*",
+    "conflict_id": "krakentaxonomyreport/*",
+    "prior_annotators": [
+      "A12"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A06",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "lipidwrapper/*",
+    "conflict_id": "lipidwrapper/*",
+    "prior_annotators": [
+      "A01",
+      "A04",
+      "A07"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A10",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "lisica/*",
+    "conflict_id": "lisica/*",
+    "prior_annotators": [
+      "A01",
+      "A02",
+      "A11"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A06",
+      "A08",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "locater/*",
+    "conflict_id": "locater/*",
+    "prior_annotators": [
+      "A01"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A09",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "lra/*",
+    "conflict_id": "lra/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A02",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "mach2/*",
+    "conflict_id": "mach2/*",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A07",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "mageck/*__pair_2",
+    "conflict_id": "mageck/*",
+    "prior_annotators": [
+      "A15"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A16",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "magicblast/cmd",
+    "conflict_id": "magicblast/cmd",
+    "prior_annotators": [
+      "A05",
+      "A09",
+      "A12"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A13",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "mapper/cmd",
+    "conflict_id": "mapper/cmd",
+    "prior_annotators": [
+      "A01",
+      "A05",
+      "A11"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A02",
+      "A03",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "metabcombiner/lib",
+    "conflict_id": "metabcombiner/lib",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A15",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "metabolabpy/*",
+    "conflict_id": "metabolabpy/*",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A14",
+      "A11",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "metaerg/*",
+    "conflict_id": "metaerg/*",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A12",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "metageneannotator/cmd",
+    "conflict_id": "metageneannotator/cmd",
+    "prior_annotators": [
+      "A09",
+      "A13",
+      "A15"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A06",
+      "A10",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "metaprism/cmd",
+    "conflict_id": "metaprism/cmd",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A11",
+      "A15",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "metaxa/cmd",
+    "conflict_id": "metaxa/cmd",
+    "prior_annotators": [
+      "A03",
+      "A15",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A13",
+      "A04",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "methylsig/*",
+    "conflict_id": "methylsig/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A16",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "miner/*",
+    "conflict_id": "miner/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A04",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "mitohifi/cmd",
+    "conflict_id": "mitohifi/cmd",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A06",
+      "A09",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "mlst/*",
+    "conflict_id": "mlst/*",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A06",
+      "A09",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "msfragger/*",
+    "conflict_id": "msfragger/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A13",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "mugsy/cmd",
+    "conflict_id": "mugsy/cmd",
+    "prior_annotators": [
+      "A06",
+      "A11",
+      "A12"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A05",
+      "A10",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "mulea/*",
+    "conflict_id": "mulea/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A16",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "mvpa/*",
+    "conflict_id": "mvpa/*",
+    "prior_annotators": [
+      "A12"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A01",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "obi/*",
+    "conflict_id": "obi/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A11",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "omssa/cmd",
+    "conflict_id": "omssa/cmd",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A06",
+      "A08",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "openms/*",
+    "conflict_id": "openms/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A07",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "opensegspim/*",
+    "conflict_id": "opensegspim/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A01",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "particlestats/*",
+    "conflict_id": "particlestats/*",
+    "prior_annotators": [
+      "A03",
+      "A05",
+      "A12"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A07",
+      "A04",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "partition/*",
+    "conflict_id": "partition/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A16",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "peakachu/*",
+    "conflict_id": "peakachu/*",
+    "prior_annotators": [
+      "A13"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A07",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "pgap/cmd",
+    "conflict_id": "pgap/cmd",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A11",
+      "A06",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "phaistos/*",
+    "conflict_id": "phaistos/*",
+    "prior_annotators": [
+      "A01",
+      "A07",
+      "A11"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A03",
+      "A06",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "phenix/*",
+    "conflict_id": "phenix/*",
+    "prior_annotators": [
+      "A01"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A13",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "pinet/*",
+    "conflict_id": "pinet/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A13",
+      "A08",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "polystest/*",
+    "conflict_id": "polystest/*",
+    "prior_annotators": [
+      "A08"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A02",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "preseq/*",
+    "conflict_id": "preseq/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A03",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "prinseq/*",
+    "conflict_id": "prinseq/*",
+    "prior_annotators": [
+      "A15"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A07",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "probe/*",
+    "conflict_id": "probe/*",
+    "prior_annotators": [
+      "A07",
+      "A08",
+      "A10"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A01",
+      "A14",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "prompt/*",
+    "conflict_id": "prompt/*",
+    "prior_annotators": [
+      "A01",
+      "A04",
+      "A09"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A05",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "protege/*",
+    "conflict_id": "protege/*",
+    "prior_annotators": [
+      "A04",
+      "A09",
+      "A12"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A03",
+      "A10",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "proteus/*",
+    "conflict_id": "proteus/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A03",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "psortb/cmd",
+    "conflict_id": "psortb/cmd",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A07",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "pssr/*",
+    "conflict_id": "pssr/*",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A02",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "pyrad/*",
+    "conflict_id": "pyrad/*",
+    "prior_annotators": [
+      "A12"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A14",
+      "A04",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "pyrx/*",
+    "conflict_id": "pyrx/*",
+    "prior_annotators": [
+      "A09"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A14",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "pysces/*",
+    "conflict_id": "pysces/*",
+    "prior_annotators": [
+      "A06"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A09",
+      "A12",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "qsar/*",
+    "conflict_id": "qsar/*",
+    "prior_annotators": [
+      "A10"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A07",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "quicksnp/*",
+    "conflict_id": "quicksnp/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A09",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "repeatfinder/*",
+    "conflict_id": "repeatfinder/*",
+    "prior_annotators": [
+      "A07",
+      "A09",
+      "A14"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A05",
+      "A13",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "ribopicker/*__pair_1",
+    "conflict_id": "ribopicker/*",
+    "prior_annotators": [
+      "A02",
+      "A11",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A10",
+      "A05",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "rmap/*__pair_2",
+    "conflict_id": "rmap/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A02",
+      "A08",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "rnaspace/*",
+    "conflict_id": "rnaspace/*",
+    "prior_annotators": [
+      "A04",
+      "A11",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A14",
+      "A01",
+      "A06"
+    ]
+  },
+  {
+    "pair_uid": "sbw/*",
+    "conflict_id": "sbw/*",
+    "prior_annotators": [
+      "A01"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A04",
+      "A05",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "scclassifr/*",
+    "conflict_id": "scclassifr/*",
+    "prior_annotators": [
+      "A01",
+      "A14",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A03",
+      "A15",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "scds/*",
+    "conflict_id": "scds/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A02",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "scicnv/*",
+    "conflict_id": "scicnv/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A07",
+      "A13",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "seas/*",
+    "conflict_id": "seas/*",
+    "prior_annotators": [
+      "A04",
+      "A06",
+      "A11"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A07",
+      "A14",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "selenoprofiles/*",
+    "conflict_id": "selenoprofiles/*",
+    "prior_annotators": [
+      "A03",
+      "A08",
+      "A10"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A09",
+      "A07",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "sequoia/*",
+    "conflict_id": "sequoia/*",
+    "prior_annotators": [
+      "A04"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A15",
+      "A16",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "shapeit/cmd",
+    "conflict_id": "shapeit/cmd",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A02",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "smtrackr/*",
+    "conflict_id": "smtrackr/*",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A01",
+      "A08",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "snostrip/*",
+    "conflict_id": "snostrip/*",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A12",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "snvmix/cmd",
+    "conflict_id": "snvmix/cmd",
+    "prior_annotators": [
+      "A07"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A09",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "soapaligner/cmd",
+    "conflict_id": "soapaligner/cmd",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A09",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "spark/*__pair_2",
+    "conflict_id": "spark/*",
+    "prior_annotators": [
+      "A15"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A14",
+      "A03",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "sparql/*",
+    "conflict_id": "sparql/*",
+    "prior_annotators": [
+      "A11",
+      "A14",
+      "A15"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A06",
+      "A02",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "spatialproteomics/*",
+    "conflict_id": "spatialproteomics/*",
+    "prior_annotators": [
+      "A16"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A13",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "spotlight/*",
+    "conflict_id": "spotlight/*",
+    "prior_annotators": [
+      "A03",
+      "A04",
+      "A10"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A15",
+      "A14",
+      "A11"
+    ]
+  },
+  {
+    "pair_uid": "stellar/cmd",
+    "conflict_id": "stellar/cmd",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A11",
+      "A03"
+    ]
+  },
+  {
+    "pair_uid": "stream/*",
+    "conflict_id": "stream/*",
+    "prior_annotators": [
+      "A03",
+      "A08",
+      "A11"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A13",
+      "A02"
+    ]
+  },
+  {
+    "pair_uid": "tacs/*",
+    "conflict_id": "tacs/*",
+    "prior_annotators": [
+      "A15"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A08",
+      "A02",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "tadbit/*",
+    "conflict_id": "tadbit/*",
+    "prior_annotators": [
+      "A01"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A10",
+      "A11",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "tagger/*",
+    "conflict_id": "tagger/*",
+    "prior_annotators": [
+      "A02"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A12",
+      "A15",
+      "A14"
+    ]
+  },
+  {
+    "pair_uid": "telescope/*",
+    "conflict_id": "telescope/*",
+    "prior_annotators": [
+      "A03",
+      "A10",
+      "A14"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A01",
+      "A12",
+      "A07"
+    ]
+  },
+  {
+    "pair_uid": "topas/*",
+    "conflict_id": "topas/*",
+    "prior_annotators": [
+      "A01",
+      "A08",
+      "A14"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A16",
+      "A11",
+      "A12"
+    ]
+  },
+  {
+    "pair_uid": "trace/*",
+    "conflict_id": "trace/*",
+    "prior_annotators": [
+      "A11"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A10",
+      "A13"
+    ]
+  },
+  {
+    "pair_uid": "treemix/cmd",
+    "conflict_id": "treemix/cmd",
+    "prior_annotators": [
+      "A13"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A15",
+      "A01"
+    ]
+  },
+  {
+    "pair_uid": "trnascanse/*",
+    "conflict_id": "trnascanse/*",
+    "prior_annotators": [
+      "A14"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A05",
+      "A16",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "tssv/*",
+    "conflict_id": "tssv/*",
+    "prior_annotators": [
+      "A07",
+      "A08",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A14",
+      "A05",
+      "A16"
+    ]
+  },
+  {
+    "pair_uid": "ucscmaffetch/cmd",
+    "conflict_id": "ucscmaffetch/cmd",
+    "prior_annotators": [
+      "A11",
+      "A12",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A03",
+      "A15",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "ulysses/*",
+    "conflict_id": "ulysses/*",
+    "prior_annotators": [
+      "A06"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A03",
+      "A07",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "vespa/*",
+    "conflict_id": "vespa/*",
+    "prior_annotators": [
+      "A10",
+      "A14",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A11",
+      "A13",
+      "A08"
+    ]
+  },
+  {
+    "pair_uid": "viguno/*",
+    "conflict_id": "viguno/*",
+    "prior_annotators": [
+      "A04",
+      "A09",
+      "A13"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A07",
+      "A03",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "virgo/*",
+    "conflict_id": "virgo/*",
+    "prior_annotators": [
+      "A03",
+      "A05",
+      "A15"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A02",
+      "A09",
+      "A10"
+    ]
+  },
+  {
+    "pair_uid": "virulign/*__pair_2",
+    "conflict_id": "virulign/*",
+    "prior_annotators": [
+      "A03",
+      "A10",
+      "A14"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A09",
+      "A08",
+      "A04"
+    ]
+  },
+  {
+    "pair_uid": "vplg/*",
+    "conflict_id": "vplg/*",
+    "prior_annotators": [
+      "A01",
+      "A09",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A14",
+      "A04",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "wasp/*",
+    "conflict_id": "wasp/*",
+    "prior_annotators": [
+      "A05"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A16",
+      "A12",
+      "A15"
+    ]
+  },
+  {
+    "pair_uid": "wattos/*",
+    "conflict_id": "wattos/*",
+    "prior_annotators": [
+      "A03"
+    ],
+    "in_round2": false,
+    "round3_annotators": [
+      "A14",
+      "A16",
+      "A09"
+    ]
+  },
+  {
+    "pair_uid": "wgd/*",
+    "conflict_id": "wgd/*",
+    "prior_annotators": [
+      "A01",
+      "A15",
+      "A16"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A11",
+      "A04",
+      "A05"
+    ]
+  },
+  {
+    "pair_uid": "wham/*",
+    "conflict_id": "wham/*",
+    "prior_annotators": [
+      "A01",
+      "A04",
+      "A09"
+    ],
+    "in_round2": true,
+    "round3_annotators": [
+      "A12",
+      "A05",
+      "A14"
+    ]
+  }
+]

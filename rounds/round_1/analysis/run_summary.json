@@ -2,130 +2,130 @@
   "script": "analysis/analyze_round.py",
   "script_version": "1.0.0",
   "round": "round_1",
-  "generated_at_utc": "2026-07-06T11:50:32.123637+00:00",
-  "git_commit": "a919b88b779d7c5503d7e5879bc13b84e33ae051",
+  "generated_at_utc": "2026-12-29T19:33:00.086870+00:00",
+  "git_commit": "8e942e8e484d753df97a6b41af74c31d244c3742",
   "n_input_files": 16,
   "input_files": [
     {
-      "name": "AINHOA_DE_LA_TORRE_project-14-at-2026-06-19-10-51-fec3d372.json",
-      "sha256": "8068b6cda9a066a914f0e3258bd9ae652fdd0db8717e91d89d630a271a682f53",
-      "n_tasks": 73,
-      "n_labeled": 73
-    },
-    {
-      "name": "ANDREA_MORALES_project-15-at-2026-06-19-10-50-2132fadc.json",
-      "sha256": "4064598c2b066953f36d1244ee1932d539fa1b3b5c16c83debfa7febcb859fa7",
+      "name": "A01_project-14-at-2026-06-19-10-51-fec3d372.json",
+      "sha256": "3279f3a440ae79a1989c55f30207da1586b4abd3fdbe3b7f6d71ff416bb3f8f2",
       "n_tasks": 72,
       "n_labeled": 72
     },
     {
-      "name": "ANNI_LISBETH_VALLE_project-16-at-2026-06-19-10-50-afb6cbd9.json",
-      "sha256": "ed9a1e9bc2f62008ebd38d95807881a18b30a5f41c42ed4291e5feb62b455a82",
+      "name": "A02_project-15-at-2026-06-19-10-50-2132fadc.json",
+      "sha256": "6b1583c96ccc1a7d72f217ec94f7a04b4ed9127bdb2c22dba10f5b010704dd77",
+      "n_tasks": 69,
+      "n_labeled": 69
+    },
+    {
+      "name": "A03_project-16-at-2026-06-19-10-50-afb6cbd9.json",
+      "sha256": "868fb4cb6d6b4ca8043932546f139dc2372dd989ad9cafa75f1d93cb514d1ac9",
+      "n_tasks": 70,
+      "n_labeled": 70
+    },
+    {
+      "name": "A04_project-13-at-2026-06-19-10-51-07c24c99.json",
+      "sha256": "bb793283e3e1efdfa840c3276c0876a8d584056f7ea9aedc1d6738d1ad0b6a2a",
+      "n_tasks": 71,
+      "n_labeled": 71
+    },
+    {
+      "name": "A05_project-29-at-2026-06-19-10-40-ff05c2c7.json",
+      "sha256": "d1ee1dead5b4da6fbb95583af88fdc0df61de94147aefa6ab4cbe54d5431927e",
+      "n_tasks": 71,
+      "n_labeled": 71
+    },
+    {
+      "name": "A06_project-17-at-2026-06-19-10-49-560314d4.json",
+      "sha256": "13c5271b47daf6f6ae5d7722874118c844d3c97bff48154c3af073f90a67d66a",
+      "n_tasks": 69,
+      "n_labeled": 69
+    },
+    {
+      "name": "A07_project-19-at-2026-06-19-10-48-e18b53b9.json",
+      "sha256": "a62193b5947092da04ccd655b0092bb4dd5df25d07f04ce1672df65f6f7c41f6",
+      "n_tasks": 66,
+      "n_labeled": 66
+    },
+    {
+      "name": "A08_project-20-at-2026-06-19-10-48-501d2ced.json",
+      "sha256": "36bbda21b26d6a39388cfeee587875ed787923dfc1dedb172d51604a4d0957c6",
+      "n_tasks": 71,
+      "n_labeled": 71
+    },
+    {
+      "name": "A09_project-21-at-2026-06-19-10-47-714bdbf9.json",
+      "sha256": "71ea16e140103c2973bde6226a0535518ef1014ae09b6e28ce4f06dae0fde555",
+      "n_tasks": 70,
+      "n_labeled": 70
+    },
+    {
+      "name": "A10_project-22-at-2026-06-19-10-46-f167c5ec.json",
+      "sha256": "0258fac424c5fe8ec9fbb699f93479b8e2becbec6950cb4b80a922fb1a1cb909",
+      "n_tasks": 71,
+      "n_labeled": 71
+    },
+    {
+      "name": "A11_project-28-at-2026-06-19-10-42-b5e495c5.json",
+      "sha256": "a365a22e622e196f2e65a9c5366edd730c4128fcb7ad4e4c6084758c3b77c4a0",
+      "n_tasks": 71,
+      "n_labeled": 71
+    },
+    {
+      "name": "A12_project-24-at-2026-06-19-10-46-3a1cf7f9.json",
+      "sha256": "6ca60e5cf998435da968ac92cbe9ee1fcf6c07ed675344a3819143990eeafb86",
       "n_tasks": 72,
       "n_labeled": 72
     },
     {
-      "name": "ARNOLD_AMUSENGERI_project-13-at-2026-06-19-10-51-07c24c99.json",
-      "sha256": "9b0244a9b84573414e9590f38863fdf3dca775dea7ec79e6d926c19c7c8d798c",
-      "n_tasks": 72,
-      "n_labeled": 72
+      "name": "A13_project-23-at-2026-06-19-10-46-bc4956a3.json",
+      "sha256": "e23051c02401e9a2f186089895b46f38ae7c5c304d55ba398428c6bb79793364",
+      "n_tasks": 69,
+      "n_labeled": 69
     },
     {
-      "name": "DMITRY_REPCHEVSKY_project-29-at-2026-06-19-10-40-ff05c2c7.json",
-      "sha256": "0aa1ef2c15ae34b8a90ed8ae4a6427c054e65096eb6bcd4d0f58b1e247133e55",
-      "n_tasks": 72,
-      "n_labeled": 72
+      "name": "A14_project-26-at-2026-06-19-10-45-5524cc13.json",
+      "sha256": "6ef8604d5ace46bc312530e4d52fbec6f71ba87093bf8887efe6d518ed00ca81",
+      "n_tasks": 71,
+      "n_labeled": 71
     },
     {
-      "name": "EVA_MARTIN_project-17-at-2026-06-19-10-49-560314d4.json",
-      "sha256": "b9c4b34af7a7ad6b33ea83328ff80ccaf9c03817bcc4c10843808032f79276e3",
-      "n_tasks": 72,
-      "n_labeled": 72
+      "name": "A15_project-27-at-2026-06-19-10-44-265a4108.json",
+      "sha256": "d72e8ba78a0c02e79b4eacc7bd1b50990bd64fad24d8c999ed1e5f09c93b8dd8",
+      "n_tasks": 69,
+      "n_labeled": 69
     },
     {
-      "name": "JUAN_CRIS_PEREZ_project-19-at-2026-06-19-10-48-e18b53b9.json",
-      "sha256": "46e3bfc26537cb6968ce9c3ef46d614d291a3736c9dcd4c13a7d1d458ef2f32a",
-      "n_tasks": 73,
-      "n_labeled": 73
-    },
-    {
-      "name": "LAURA_ANTIGA_project-20-at-2026-06-19-10-48-501d2ced.json",
-      "sha256": "9a81ffc9d4a417c7a4f263ecf67fbd457a7c1dba75b8d3d116afeea3d2a30167",
-      "n_tasks": 73,
-      "n_labeled": 73
-    },
-    {
-      "name": "LAURA_PORTELL_project-21-at-2026-06-19-10-47-714bdbf9.json",
-      "sha256": "81f109e04f8c7355f3046802955e24a8a5b10e502b94618b500139ba7508fd13",
-      "n_tasks": 72,
-      "n_labeled": 72
-    },
-    {
-      "name": "MARIA_PAOLA_FERRI_project-28-at-2026-06-19-10-42-b5e495c5.json",
-      "sha256": "0a192fed822b809f97be7112f8f2bc7bac389f4f98975865f2920fb69b370d35",
-      "n_tasks": 72,
-      "n_labeled": 72
-    },
-    {
-      "name": "MARÍA_MORALES_project-22-at-2026-06-19-10-46-f167c5ec.json",
-      "sha256": "066a2ddd4d1158c2569c87feb9cff826e1264c276673e48ca57abef7500ce410",
-      "n_tasks": 73,
-      "n_labeled": 73
-    },
-    {
-      "name": "PABLO_MARTÍNEZ_project-24-at-2026-06-19-10-46-3a1cf7f9.json",
-      "sha256": "dc901304ad7f36be9d1edbc1ff41205f2a081217473bd2603a06dc1a79269caa",
-      "n_tasks": 73,
-      "n_labeled": 73
-    },
-    {
-      "name": "PAULA_IBORRA_project-23-at-2026-06-19-10-46-bc4956a3.json",
-      "sha256": "16edf5d1a6142cedf742902e490a8d9823487738b73340d14277e3529a6d1093",
-      "n_tasks": 72,
-      "n_labeled": 72
-    },
-    {
-      "name": "RUBÉN_CORDERO_project-26-at-2026-06-19-10-45-5524cc13.json",
-      "sha256": "2b622dbf133ff165e748c694d16cd899ee0174e6d8c76b961144cd72b6e3372c",
-      "n_tasks": 72,
-      "n_labeled": 72
-    },
-    {
-      "name": "SALVADOR_CAPELLA_project-27-at-2026-06-19-10-44-265a4108.json",
-      "sha256": "d598c98c9d73fd5f2ea201e5e44894373f9ea8b56ebb6777fc4c1673356f6c4b",
-      "n_tasks": 72,
-      "n_labeled": 72
-    },
-    {
-      "name": "SILVIA_DI_GIORGIO_project-25-at-2026-06-19-10-45-c4819460.json",
-      "sha256": "9d78ac68e7ece3841dffc3598654c82d5e866aef5fa5b0512ba271a942b7b1d5",
+      "name": "A16_project-25-at-2026-06-19-10-45-c4819460.json",
+      "sha256": "0e948c2dfe725ac17cf465d533ee59cd4238b4fbc1b798e32c58e87c544f21c8",
       "n_tasks": 72,
       "n_labeled": 72
     }
   ],
-  "n_annotations": 1157,
-  "n_pairs": 1157,
+  "n_annotations": 1124,
+  "n_pairs": 1124,
   "n_annotators": 16,
   "label_distribution": {
-    "Same": 576,
-    "Different": 388,
-    "Unclear": 193
+    "Same": 569,
+    "Different": 366,
+    "Unclear": 189
   },
   "confidence_distribution": {
-    "High": 694,
-    "Medium": 330,
-    "Low": 133
+    "High": 669,
+    "Medium": 324,
+    "Low": 131
   },
   "coverage": {
-    "n_pairs": 1157,
-    "n_annotations": 1157,
+    "n_pairs": 1124,
+    "n_annotations": 1124,
     "max_annotators_per_pair": 1,
     "n_pairs_multi_annotator": 0,
     "agreement_applicable": false
   },
   "reannotate_candidates": {
-    "total": 299,
-    "unclear": 193,
-    "low_confidence": 133
+    "total": 294,
+    "unclear": 189,
+    "low_confidence": 131
   }
 }

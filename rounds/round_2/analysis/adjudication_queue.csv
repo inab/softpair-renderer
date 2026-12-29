@@ -1,0 +1,129 @@
+pair_uid,conflict_id,agreement_type,annotator_a,label_a,confidence_a,notes_a,annotator_b,label_b,confidence_b,notes_b,round1_annotator,round1_label,round1_confidence,round1_reason
+a1slottogelbandartogelonlinesingapore4dterpercaya/*,a1slottogelbandartogelonlinesingapore4dterpercaya/*,hard_disagree,A07,Different,Low,Not enough information,A14,Same,High,,A16,Unclear,High,unclear
+anvil/*,anvil/*,hard_disagree,A06,Different,Medium,A is the AnVIL project while B is an R interfacee to AnVIL. They are two different things,A14,Same,Medium,,A03,Unclear,High,unclear
+autophylo/*,autophylo/*,hard_disagree,A01,Different,Low,"there's little info on B, but the dates and people of the commits are not the same as in A",A13,Same,Medium,,A05,Different,Low,low_confidence
+balrog/*,balrog/*,hard_disagree,A01,Same,High,A is the python version and B is the C++ version of the same tool,A05,Different,High,same tool implemented in python and C++ (so different),A15,Unclear,High,unclear
+bedtools/*,bedtools/*,hard_disagree,A13,Different,Medium,,A15,Same,High,,A14,Unclear,Medium,unclear
+biocantor/*,biocantor/*,hard_disagree,A01,Same,High,B is a fork from A. B is a newest version of A.,A07,Different,High,One is forked from the other one,A16,Different,Low,low_confidence
+cap3/cmd,cap3/cmd,hard_disagree,A05,Different,Low,"tend to think different (different version scheme) 10.2011-3,  10.2011-2,  10.2011-1,  10.2011-0 vs 1.0, 2.0.1",A15,Same,High,,A03,Unclear,High,unclear
+esco/lib,esco/lib,hard_disagree,A01,Same,Medium,"the tool doesn't exist in bioconductor any more, but the  author is the same as the one in B",A02,Different,Medium,Same origin. A is an evolution of B.,A07,Same,Low,low_confidence
+fast5/*,fast5/*,hard_disagree,A09,Different,High,,A14,Same,Low,,A01,Different,Low,low_confidence
+gepard/*,gepard/*,hard_disagree,A06,Same,Low,"Same description, same institution and common authors. A link is borken, so limited info is available.",A13,Different,High,,A01,Unclear,Medium,unclear
+hmmratac/*,hmmratac/*,hard_disagree,A03,Same,Low,,A05,Different,High,first is the R implementation of second,A08,Unclear,Low,unclear;low_confidence
+jaga/*,jaga/*,hard_disagree,A02,Same,Medium,Same description and sources,A11,Different,High,,A05,Unclear,Medium,unclear
+metaxa/cmd,metaxa/cmd,hard_disagree,A03,Different,Low,I think are the same but the software B its the version 2,A16,Same,Medium,"Same, different versions",A15,Unclear,High,unclear
+orthomcl/*,orthomcl/*,hard_disagree,A03,Different,Low,The description are similar but the link of the web are diferent,A15,Same,High,"biotools entry refers to one of the latest ones, e.g. 7.1, 8.0",A16,Unclear,Medium,unclear
+protag/*,protag/*,hard_disagree,A06,Same,Low,Same purpose. Very limited information.,A10,Different,Medium,"Although they share the same name, the descriptions don't clarify whether they use the same methods, although both belong to the Microsoft extension. The links in software B don't work.",A03,Same,Low,low_confidence
+proteomiqonmzmltomzlite/cmd,proteomiqonmzmltomzlite/cmd,hard_disagree,A05,Same,Medium,"same purpose, version",A09,Different,Low,no links in B,A16,Unclear,High,unclear
+proteomiqonpeptidedb/cmd,proteomiqonpeptidedb/cmd,hard_disagree,A06,Same,Low,Same non-generic name and purpose. Limited information.,A07,Different,High,Different goal,A13,Unclear,Medium,unclear
+qseq2fastq/*__pair_2,qseq2fastq/*,hard_disagree,A07,Different,Low,"They seem to have the same goal, but not enough information to confirm they are the same",A14,Same,Low,,A13,Unclear,Medium,unclear
+ragout/*,ragout/*,hard_disagree,A07,Different,Low,"They seem to have the same goal, but not enough information to confirm they are the same tool",A13,Same,Medium,,A08,Same,Low,low_confidence
+rnaseqc/*,rnaseqc/*,hard_disagree,A05,Different,Medium,looks like 2nd version of the 1.,A12,Same,High,"Similar description, same author",A09,Same,Low,low_confidence
+sctype/*,sctype/*,hard_disagree,A05,Different,High,different purpose,A14,Same,High,,A02,Unclear,High,unclear
+spollineages/*,spollineages/*,hard_disagree,A07,Different,Low,They have similar features but more information is needed to confirm,A15,Same,High,,A03,Same,Low,low_confidence
+subhmm/*,subhmm/*,hard_disagree,A08,Different,Medium,Looks like 2 tools with the same intention but developed separately. DIfferent authors and first one is outdated,A14,Same,High,,A05,Unclear,Low,unclear;low_confidence
+uchime/cmd,uchime/cmd,hard_disagree,A07,Different,Low,"They seem to have the same goal, but not enough information to confirm they are the same tool",A10,Same,Low,"Both software annotations share the same name and a similar description. However, as there are no external links to check, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A04,Unclear,Medium,unclear
+ucscmafaddirows/cmd,ucscmafaddirows/cmd,hard_disagree,A07,Different,Low,Can't confirm they are the same tool,A14,Same,Low,,A08,Unclear,Low,unclear;low_confidence
+unphased/*,unphased/*,hard_disagree,A03,Same,Low,,A07,Different,Low,"They seem to have the same goal, but not enough inforamtion to confirm they are the same tool",A11,Unclear,Low,unclear;low_confidence
+varcon/*,varcon/*,hard_disagree,A02,Same,Low,Seems to be same description but different repo and authors,A04,Different,Medium,,A16,Unclear,High,unclear
+vplg/*,vplg/*,hard_disagree,A01,Same,High,repo A has the same link as B's web (although it doesn't work),A16,Different,Low,they donẗ look the same to me,A09,Unclear,High,unclear
+aarnetfilesender/*,aarnetfilesender/*,soft_disagree,A08,Unclear,High,Not enough data,A15,Same,High,,A05,Same,Low,low_confidence
+admixture/cmd__pair_1,admixture/cmd,soft_disagree,A06,Same,Low,"Same purpose, expressed differently in the description.",A08,Unclear,High,Not enough data,A13,Unclear,Medium,unclear
+alevin/cmd,alevin/cmd,soft_disagree,A05,Unclear,Medium,,A07,Different,Medium,Not enough information,A02,Same,Low,low_confidence
+almost/*,almost/*,soft_disagree,A01,Same,Medium,"same description, but looks like the tool isn't available any more, web in B doesn't show the tool and A web doesn't exist",A11,Unclear,Low,,A05,Different,Low,low_confidence
+alphafold/*,alphafold/*,soft_disagree,A01,Unclear,Medium,not much info in B,A11,Same,Low,,A16,Unclear,High,unclear
+atlas/*__pair_1,atlas/*,soft_disagree,A02,Different,Medium,Different description found. The A has no links available.,A11,Unclear,High,,A16,Unclear,Low,unclear;low_confidence
+bedgraphtobigwig/cmd,bedgraphtobigwig/cmd,soft_disagree,A01,Same,Medium,"very similar description, but no links in B to fully confirm",A04,Unclear,Low,,A13,Unclear,Medium,unclear
+biobase/*,biobase/*,soft_disagree,A13,Different,High,,A15,Unclear,High,,A03,Unclear,High,unclear
+bmge/cmd__pair_1,bmge/cmd,soft_disagree,A07,Same,Low,"Not enough information, but same labels, name and version",A16,Unclear,High,No description in software B,A05,Unclear,High,unclear
+bmge/cmd__pair_2,bmge/cmd,soft_disagree,A11,Same,Low,,A12,Unclear,High,No data or links on the second instance (B). Impossible to check if it is the same tool,A08,Unclear,Low,unclear;low_confidence
+chimerascan/cmd,chimerascan/cmd,soft_disagree,A01,Same,Medium,"very similar description, but no links in B to fully confirm",A13,Unclear,High,,A15,Unclear,Medium,unclear
+citeviz/*,citeviz/*,soft_disagree,A03,Same,Medium,The authors are the same for both pieces of software,A09,Unclear,High,A deprecated,A16,Unclear,Low,unclear;low_confidence
+clinod/*__pair_2,clinod/*,soft_disagree,A04,Unclear,Medium,,A05,Different,Low,very different versions. even though same tool should be too different,A07,Same,Low,low_confidence
+crosslink/*,crosslink/*,soft_disagree,A09,Different,Low,"Looks different as descrption and authors are different. However, links in A don't work",A16,Unclear,High,All link in software A don't work,A14,Unclear,Medium,unclear
+ctatlncrna/cmd,ctatlncrna/cmd,soft_disagree,A07,Different,High,"ot enough information, but different description and version",A10,Unclear,Medium,"Although both software share almost the same name, we don't have a way to make sure they refer to the same software, as the description from software A is very vague and the GitHub links don't work to look for its purpose of it.",A14,Unclear,Medium,unclear
+cudaec/*,cudaec/*,soft_disagree,A03,Same,Medium,the description matches,A16,Unclear,High,THe link in software B are not the one related to the software so I cannot really check if it is the same,A12,Different,Low,low_confidence
+cudasim/*,cudasim/*,soft_disagree,A13,Same,High,,A16,Unclear,High,The link in software B are not working so I cannot check if they are the same software,A06,Different,Low,low_confidence
+defuse/*__pair_1,defuse/*,soft_disagree,A10,Same,Medium,"Both software share the same name, label and description. The software B annotation looks like a simplified version of the software A annotation.  However, as there are no external links to check, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A13,Unclear,High,,A01,Same,Low,low_confidence
+degannotate/*,degannotate/*,soft_disagree,A03,Same,Low,the description match but the software don`t have enough information,A16,Unclear,High,No link in software B,A09,Unclear,High,unclear
+denovogear/*,denovogear/*,soft_disagree,A03,Unclear,Medium,,A08,Same,High,"Same description, same author",A07,Same,Low,low_confidence
+emma2/*,emma2/*,soft_disagree,A08,Same,High,"Same description, same author",A13,Unclear,Medium,,A16,Unclear,Medium,unclear
+facets/*,facets/*,soft_disagree,A10,Same,High,"Both software programs refer to the same annotation. They share the same first author. Software A refer to an ASCN tool that corresponds to "" allele-specific copy number ""mentioned in the paper cited in https://github.com/mskcc/facets.",A16,Unclear,High,No working link in Software A,A13,Unclear,Medium,unclear
+fastqscreen/*,fastqscreen/*,soft_disagree,A01,Unclear,Medium,"the descriptions are similar, but web in B is no longer available",A15,Same,High,,A08,Same,Low,low_confidence
+ffpphylogeny/*,ffpphylogeny/*,soft_disagree,A03,Same,Low,"Both make comparisons, but there isn’t enough information",A05,Unclear,Medium,,A04,Unclear,High,unclear
+footprint/cmd,footprint/cmd,soft_disagree,A08,Unclear,High,Not enough data,A15,Same,High,"If an LLM is able to search on internet, then the match is easy to do",A05,Unclear,High,unclear
+fqtools/*,fqtools/*,soft_disagree,A06,Unclear,Low,"The description is similar, but the name is too generic. No common authors ot institutions. Link in A is broken, so there is not enough information to make a decision",A13,Different,Medium,,A01,Unclear,Medium,unclear
+gedas/*,gedas/*,soft_disagree,A13,Unclear,Medium,,A14,Same,Medium,,A06,Same,Low,low_confidence
+genedb/*,genedb/*,soft_disagree,A06,Unclear,Low,"Not enough information. A makes no reference of Sanger, so it could be an independent database.",A13,Same,Medium,,A03,Unclear,Medium,unclear
+geneontologybrowser/*,geneontologybrowser/*,soft_disagree,A08,Different,High,DIfferent purposes,A11,Unclear,High,404 error on second option,A02,Different,Low,low_confidence
+genocad/*,genocad/*,soft_disagree,A01,Unclear,Medium,"no functioning links, although the descriptions do sound similar",A10,Same,Medium,"Both software annotations share the same name, label and similar description. However, as the external link in software B doesn't work,  we cannot be certain that it is exactly the same software. In this case, the links don't work.",A14,Unclear,Medium,unclear
+greylag/*,greylag/*,soft_disagree,A11,Different,High,,A12,Unclear,Medium,"Some links do not work, and I cannot access the sources, but by description, it is the same tool",A09,Unclear,High,unclear
+gsnap/cmd,gsnap/cmd,soft_disagree,A05,Unclear,Low,"probably same, but 10 years between the last version 2021 and galaxy recipe 2012",A12,Same,High,"It is the same tool. A is the updated version (20025), B is the old version (2012)",A02,Unclear,High,unclear
+hap.py/*,hap.py/*,soft_disagree,A09,Same,Low,sames the same but not external links in A,A13,Unclear,Medium,,A05,Same,Low,low_confidence
+hclust/cmd,hclust/cmd,soft_disagree,A05,Unclear,High,web doesn't work.  no info could be obtained,A15,Different,High,,A01,Unclear,High,unclear
+irma/cmd,irma/cmd,soft_disagree,A08,Unclear,High,Not enough data,A15,Same,High,,A02,Unclear,High,unclear
+king/cmd,king/cmd,soft_disagree,A14,Same,High,,A16,Unclear,High,No link in dsoftware B,A11,Same,Low,low_confidence
+ksnp/*,ksnp/*,soft_disagree,A03,Unclear,Medium,,A08,Different,High,Different purposes and authors,A09,Unclear,High,unclear
+lisica/*,lisica/*,soft_disagree,A01,Unclear,Medium,"although similar description, no enough info of B",A02,Same,Low,No links in B to check. Same name and description,A11,Same,Low,low_confidence
+ltrfinder/*,ltrfinder/*,soft_disagree,A02,Same,High,"SAme name, description, authors",A16,Unclear,Medium,no working link in sofwater a,A03,Same,Low,low_confidence
+mapper/cmd,mapper/cmd,soft_disagree,A05,Different,High,different purpose,A11,Unclear,High,,A01,Unclear,Medium,unclear
+mapsembler2/cmd,mapsembler2/cmd,soft_disagree,A12,Same,High,"same description, version and authors",A16,Unclear,Low,It looks the same but no link in software B,A04,Unclear,Medium,unclear
+matchminer/*,matchminer/*,soft_disagree,A11,Unclear,Low,404 error on first page,A15,Different,High,,A09,Unclear,High,unclear
+maxquant/cmd,maxquant/cmd,soft_disagree,A05,Same,Low,there is exactly 1.6.10.43 version in 1.,A08,Unclear,High,Not enough data,A14,Unclear,Medium,unclear
+mea/cmd__pair_1,mea/cmd,soft_disagree,A05,Unclear,Medium,"there is a version 0.6.4-1, but no functional description in 1.",A10,Same,Medium,"Both software annotations share the same name and label. Although the description is unspecified in software A, the links show a similar description to that in software B. However, as there are no external links to check in software B, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A06,Same,Low,low_confidence
+metageneannotator/cmd,metageneannotator/cmd,soft_disagree,A13,Unclear,Medium,,A15,Same,High,,A09,Same,Low,low_confidence
+metfrag/cmd,metfrag/cmd,soft_disagree,A12,Same,High,"similar description, same version, same authors",A16,Unclear,High,No link in B,A04,Unclear,High,unclear
+mgfformatter/cmd,mgfformatter/cmd,soft_disagree,A03,Same,Low,,A16,Unclear,Low,Same description but no link in B,A02,Unclear,High,unclear
+mirureader/cmd,mirureader/cmd,soft_disagree,A12,Same,High,same description,A16,Unclear,Medium,No link in B,A04,Unclear,Medium,unclear
+mugsy/cmd,mugsy/cmd,soft_disagree,A06,Same,Low,"Exact same description and same rare name, unrelated to the purpose or domain. Very limited information.",A11,Unclear,Low,,A12,Unclear,High,unclear
+myrimatch/cmd,myrimatch/cmd,soft_disagree,A03,Different,Low,,A09,Unclear,High,links in A don't work,A14,Unclear,Medium,unclear
+nastiseq/cmd,nastiseq/cmd,soft_disagree,A05,Unclear,Medium,baby baby don't say maybe.,A09,Same,Low,no external links in B,A13,Unclear,High,unclear
+ontocat/*,ontocat/*,soft_disagree,A02,Same,Medium,SAme author found inside A links as B. Similar description,A16,Unclear,High,No working link in B,A13,Unclear,High,unclear
+openpepxl/cmd,openpepxl/cmd,soft_disagree,A07,Different,Low,Not enough information,A14,Unclear,Medium,,A09,Same,Low,low_confidence
+oppl/*,oppl/*,soft_disagree,A06,Unclear,Low,Only descriptions available. No way to tell whether they are the same tool,A15,Same,High,,A16,Unclear,Medium,unclear
+pass/*,pass/*,soft_disagree,A02,Unclear,Medium,A has no links available to check. Different authors,A10,Different,Medium,"Both software annotation share the same name, but the authors and the purpose of the tool are different.  However, as the external links in software A don't work, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A05,Different,Low,low_confidence
+pbccs/cmd,pbccs/cmd,soft_disagree,A02,Unclear,Medium,Seems same but B has no info to check,A07,Different,Medium,Not enough information,A05,Unclear,Low,unclear;low_confidence
+phageterm/cmd,phageterm/cmd,soft_disagree,A04,Unclear,Medium,,A15,Same,High,,A10,Same,Low,low_confidence
+pipet/*,pipet/*,soft_disagree,A04,Unclear,High,,A07,Different,Low,They have similar features but information very poor from one of them,A05,Unclear,Low,unclear;low_confidence
+plantseg/*,plantseg/*,soft_disagree,A05,Same,Low,same purpose and version...,A11,Unclear,Low,,A12,Same,Low,low_confidence
+planttribesgenefamilyintegrator/cmd,planttribesgenefamilyintegrator/cmd,soft_disagree,A15,Same,High,,A16,Unclear,High,,A04,Unclear,Medium,unclear
+planttribesgenefamilyphylogenybuilder/cmd,planttribesgenefamilyphylogenybuilder/cmd,soft_disagree,A11,Unclear,Low,,A12,Same,High,"similar description, versions align once searched in the source (needed specific search, no links)",A06,Same,Low,low_confidence
+planttribeskaksanalysis/cmd,planttribeskaksanalysis/cmd,soft_disagree,A02,Unclear,Medium,Seems same but B is not checkable.,A12,Same,High,"Same ""sub-tool"" from the same ""plant tribes"" pipeline collection",A08,Unclear,Low,unclear;low_confidence
+plasmidfinder/*__pair_2,plasmidfinder/*,soft_disagree,A10,Same,Medium,"Both software annotation share name, labels and a similar description.  However, as there are no external links to check, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A13,Unclear,Medium,,A09,Unclear,High,unclear
+probe/*,probe/*,soft_disagree,A08,Unclear,Low,Might be the same but links in first software don't work.,A10,Different,Medium,"Both software annotations show different names, authors and descriptions. However, as the external links in software A don't work, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A07,Different,Low,low_confidence
+prompt/*,prompt/*,soft_disagree,A04,Different,High,,A09,Unclear,High,links in B don't work,A01,Different,Low,low_confidence
+protege/*,protege/*,soft_disagree,A04,Unclear,High,,A12,Same,High,"same description, same author",A09,Unclear,High,unclear
+proteomiqonlabelfreeproteinquantification/cmd,proteomiqonlabelfreeproteinquantification/cmd,soft_disagree,A10,Same,Medium,"Both software annotations share a long and specific name in a similar way. The labels in software B correspond to the name tool in software A. The description in software B simplifies software A description. However, as there are no external links to check, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A13,Unclear,Medium,,A04,Unclear,Medium,unclear
+proteomiqonpsmbasedquantification/cmd,proteomiqonpsmbasedquantification/cmd,soft_disagree,A01,Same,Low,"probably B is A's galaxy's instance, but no links to fully confirm. B's description is a line from A's.",A02,Unclear,High,No B data.,A04,Unclear,High,unclear
+pyrocleaner/cmd,pyrocleaner/cmd,soft_disagree,A04,Unclear,High,,A07,Different,Medium,Not enough information,A03,Same,Low,low_confidence
+ragoo/*,ragoo/*,soft_disagree,A06,Unclear,Low,"Same non generic name, but not clear they do the same thing. Very short description in B. Not enough information",A12,Same,High,"No links in (B), but after a search in Galaxy: same description and authors (Schatz). No longer supported",A08,Unclear,Low,unclear;low_confidence
+readseq/*__pair_2,readseq/*,soft_disagree,A02,Same,Medium,The author in sourceforge package in A is the same in B. Similar descriptions,A03,Unclear,Low,,A09,Different,Low,low_confidence
+repeatexplorer2/*,repeatexplorer2/*,soft_disagree,A02,Unclear,Medium,No B info to contrast,A07,Different,Low,Not enough information to confirm they are exactly the same tool,A13,Unclear,Medium,unclear
+repeatfinder/*,repeatfinder/*,soft_disagree,A07,Different,Medium,"They seem to have different goals, but not clearly",A09,Unclear,High,no external links in sourceforge,A14,Different,Low,low_confidence
+rfmix/*,rfmix/*,soft_disagree,A09,Unclear,High,links in A don't work,A15,Same,High,,A11,Unclear,High,unclear
+ribopicker/*__pair_1,ribopicker/*,soft_disagree,A02,Unclear,Low,Same but cannot be checked properly,A11,Same,Low,,A13,Unclear,Medium,unclear
+rnaplex/cmd,rnaplex/cmd,soft_disagree,A02,Unclear,Medium,Seems same but B has no info to check,A05,Different,Medium,absolutely different versions,A04,Unclear,Medium,unclear
+rp2paths/cmd,rp2paths/cmd,soft_disagree,A04,Unclear,Medium,,A07,Different,Low,Can't confirm they are exactly the same,A09,Unclear,High,unclear
+sampler/*,sampler/*,soft_disagree,A02,Unclear,Medium,No B data to check,A15,Different,Medium,,A08,Unclear,Low,unclear;low_confidence
+sdm/*,sdm/*,soft_disagree,A04,Unclear,Medium,,A10,Different,High,"Both software annotations don't show the same name, authors and description. Although we would normally assign a medium level of confidence if there are no external links to confirm that it is the same software, other indications seem to suggest that it is.",A08,Unclear,Medium,unclear
+seqem/cmd,seqem/cmd,soft_disagree,A04,Unclear,Medium,,A07,Different,High,They don't do the same,A12,Unclear,High,unclear
+sipros/cmd,sipros/cmd,soft_disagree,A03,Unclear,High,,A07,Different,Low,"Can't confirm they are not the same, not enough information",A05,Unclear,High,unclear
+siriuscsifingerid/cmd,siriuscsifingerid/cmd,soft_disagree,A06,Unclear,Low,"Definately relatedm, but B could be a specfication of the Finger Id instead the software to do analysis. Not enough information.",A14,Same,Low,,A08,Unclear,Medium,unclear
+smalt/*__pair_1,smalt/*,soft_disagree,A01,Same,Low,"probably B is A's galaxy's instance, but no links to fully confirm.",A13,Unclear,High,,A16,Unclear,Medium,unclear
+smalt/*__pair_2,smalt/*,soft_disagree,A05,Same,Low,"same purpose, versions",A08,Unclear,High,Not enough data,A16,Unclear,High,unclear
+smalt/*__pair_3,smalt/*,soft_disagree,A06,Same,Low,Same purpose and non generic name. Very limited information.,A13,Unclear,High,,A01,Same,Low,low_confidence
+sniploid/*,sniploid/*,soft_disagree,A01,Unclear,Medium,not enough info of B,A14,Same,Medium,,A04,Unclear,Medium,unclear
+sparql/*,sparql/*,soft_disagree,A14,Unclear,Medium,,A15,Different,High,I'd remove completely these entries - those are not tools.,A11,Unclear,Low,unclear;low_confidence
+srprism/*,srprism/*,soft_disagree,A09,Unclear,High,,A14,Different,Medium,,A12,Unclear,Medium,unclear
+surf/*,surf/*,soft_disagree,A02,Same,Medium,Same author. Similar description found,A04,Unclear,Low,,A16,Unclear,High,unclear
+tefinder/*__pair_2,tefinder/*,soft_disagree,A03,Different,Low,,A16,Unclear,High,,A12,Same,Low,low_confidence
+totem/*,totem/*,soft_disagree,A07,Different,High,They do different things,A11,Unclear,Low,404 error on the first,A04,Unclear,Medium,unclear
+twobitinfo/cmd,twobitinfo/cmd,soft_disagree,A02,Unclear,Low,Same description but B cannot be checked,A10,Same,Medium,"Although they don't share exactly the same name, the description is similar and the label in software B appears in the GitHub repository in the software A. However, as there are no external links to check, we cannot be certain that it is exactly the same software. In this case, the links don't work.",A05,Unclear,Low,unclear;low_confidence
+ucscaxtchain/cmd,ucscaxtchain/cmd,soft_disagree,A09,Unclear,High,no links in B,A14,Same,Low,,A12,Unclear,High,unclear
+ucscchainnet/cmd,ucscchainnet/cmd,soft_disagree,A09,Unclear,High,no links in B,A14,Same,Low,,A10,Unclear,Medium,unclear
+ucscmaffetch/cmd,ucscmaffetch/cmd,soft_disagree,A11,Unclear,Low,,A12,Same,High,"Same description, same authors. Requires a new search in Galaxy",A13,Unclear,High,unclear
+ucscnetfilter/cmd,ucscnetfilter/cmd,soft_disagree,A14,Same,Low,,A16,Unclear,High,,A01,Unclear,Low,unclear;low_confidence
+varlinker/*,varlinker/*,soft_disagree,A06,Unclear,Low,Not enough information. Descriptions are too short and repository links do not work.,A16,Different,Low,,A03,Unclear,Medium,unclear
+viga/cmd,viga/cmd,soft_disagree,A05,Different,Low,genome assembler vs annotator,A16,Unclear,High,No link in B,A12,Unclear,High,unclear
+virulign/*__pair_1,virulign/*,soft_disagree,A08,Unclear,High,Not enough data,A12,Same,High,"Same description, same authors. Requires a new search in Galaxy",A05,Unclear,High,unclear
+wham/*,wham/*,soft_disagree,A04,Unclear,Medium,,A09,Different,High,,A01,Unclear,Medium,unclear

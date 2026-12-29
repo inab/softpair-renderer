@@ -9,3 +9,6 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Annotator names and original (named) files: never commit
+private/

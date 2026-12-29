@@ -1,0 +1,139 @@
+{
+  "script": "analysis/analyze_agreement.py",
+  "script_version": "1.0.0",
+  "round": "round_2",
+  "generated_at_utc": "2026-12-29T19:33:02.131463+00:00",
+  "git_commit": "8e942e8e484d753df97a6b41af74c31d244c3742",
+  "input_files": [
+    {
+      "name": "A01_round2.json",
+      "sha256": "7d1d2447c23d53195c98823cbccbcc266fe59cffacf189f932348bd733ef5201",
+      "n_tasks": 37,
+      "n_labeled": 37
+    },
+    {
+      "name": "A02_round2.json",
+      "sha256": "a5f67dc7b2a0c6ea708ea2ec82fa19e45c7b84670e9e1fc793e2efb08d676e80",
+      "n_tasks": 38,
+      "n_labeled": 38
+    },
+    {
+      "name": "A03_round2.json",
+      "sha256": "31248e1066e8269141d1c38ef6399faf5d6389d14ca8d1b15321af4b13b6b96c",
+      "n_tasks": 37,
+      "n_labeled": 37
+    },
+    {
+      "name": "A04_round2.json",
+      "sha256": "ad9ad9a2df4bb96c2288e70dc15ebcb5fe5a3902e1dd4c22d9fd0558f21ec358",
+      "n_tasks": 37,
+      "n_labeled": 37
+    },
+    {
+      "name": "A05_round2.json",
+      "sha256": "b49330b8439cf2e9cf62626fb5380897359b835980e940ff53f069f40688a200",
+      "n_tasks": 38,
+      "n_labeled": 38
+    },
+    {
+      "name": "A06_round2.json",
+      "sha256": "c7aec10358df0e3c324bf80cac190c02e06888d28f32278967f3ac90d9f6944c",
+      "n_tasks": 35,
+      "n_labeled": 35
+    },
+    {
+      "name": "A07_round2.json",
+      "sha256": "706134e7885e8233549ff11a8f7176dc0a4982bd620eb27b63da92cd0f221cc4",
+      "n_tasks": 34,
+      "n_labeled": 34
+    },
+    {
+      "name": "A08_round2.json",
+      "sha256": "3003f773b1b51f2117184d622f88b325e0512c5d9cb9f29aac86bb52a4f51f5b",
+      "n_tasks": 36,
+      "n_labeled": 36
+    },
+    {
+      "name": "A09_round2.json",
+      "sha256": "e63d25099a15f5a4919f9e0e6cd051ace540d03fbcfe719c546344f074a83140",
+      "n_tasks": 36,
+      "n_labeled": 36
+    },
+    {
+      "name": "A10_round2.json",
+      "sha256": "921896b8827cdae3ec45e4aca51542e46dc94c641f8b031aa5cf014970b0a778",
+      "n_tasks": 37,
+      "n_labeled": 37
+    },
+    {
+      "name": "A11_round2.json",
+      "sha256": "a9f95afd0cd418a4d229b7c0f92dce0f6f5cd072b436b333d7188ffd30cac66f",
+      "n_tasks": 38,
+      "n_labeled": 38
+    },
+    {
+      "name": "A12_round2.json",
+      "sha256": "5c1ca1886c37dde76400097edd7bee876b5134b986c7fded0d2d348ad7a61fd3",
+      "n_tasks": 37,
+      "n_labeled": 37
+    },
+    {
+      "name": "A13_round2.json",
+      "sha256": "ef725834442332fef2034b14d1010868bb38a45ca3df626e64845b1108ee39b7",
+      "n_tasks": 38,
+      "n_labeled": 38
+    },
+    {
+      "name": "A14_round2.json",
+      "sha256": "4fd5ccee013a1f979ecaf1d8a67e93854c230bbe043120bea92749e8516608c2",
+      "n_tasks": 37,
+      "n_labeled": 37
+    },
+    {
+      "name": "A15_round2.json",
+      "sha256": "628ba4809a9914180a377508110af60c2703ee4f61765eac4359b67268dd8c85",
+      "n_tasks": 36,
+      "n_labeled": 36
+    },
+    {
+      "name": "A16_round2.json",
+      "sha256": "fb4885c464f91e62f99a3905aa3f5a34abd5f0b2ca5a5d25698e29d4a0fb7cc9",
+      "n_tasks": 37,
+      "n_labeled": 37
+    }
+  ],
+  "n_pairs_analyzed": 294,
+  "n_annotations": 588,
+  "n_annotators": 16,
+  "outcome_counts": {
+    "agree": 166,
+    "soft_disagree": 100,
+    "hard_disagree": 28
+  },
+  "consensus_label_counts": {
+    "Same": 74,
+    "Different": 49,
+    "Unclear": 43
+  },
+  "agreement_metrics": {
+    "three_label": {
+      "n_pairs_scored": 294,
+      "percent_agreement": 0.5646,
+      "krippendorff_alpha": 0.3378,
+      "gwet_ac1": 0.3514
+    },
+    "unclear_out": {
+      "n_pairs_scored": 151,
+      "percent_agreement": 0.8146,
+      "krippendorff_alpha": 0.6187,
+      "gwet_ac1": 0.639
+    },
+    "unclear_merged": {
+      "n_pairs_scored": 294,
+      "percent_agreement": 0.6871,
+      "krippendorff_alpha": 0.3523,
+      "gwet_ac1": 0.3946
+    }
+  },
+  "n_adjudication_queue": 128
+}

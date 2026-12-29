@@ -1,0 +1,511 @@
+pair_uid,conflict_id,annotator,label,label_raw,confidence,lead_time_s,created_at,updated_at,completed_by,notes,source_file
+a5/cmd,a5/cmd,A06,Same,Same,Medium,76.264,2026-12-23T17:53:31.975543Z,2026-12-23T17:53:31.975565Z,25,Same purpose and sourceforge project page,A06_round3.json
+a5/cmd,a5/cmd,A13,Same,Same,High,84.115,2026-10-19T09:36:48.463811Z,2026-10-19T09:36:48.463839Z,19,,A13_round3.json
+a5/cmd,a5/cmd,A14,Same,Same,High,290.203,2026-10-26T10:30:05.371551Z,2026-10-26T10:30:05.371575Z,29,,A14_round3.json
+acid/*,acid/*,A07,Different,Different,Medium,345.259,2026-10-15T12:38:57.658942Z,2026-10-15T12:38:57.658965Z,7,Different names and description. Not enough information,A07_round3.json
+acid/*,acid/*,A11,Different,Different,High,40.208,2026-10-26T10:53:34.591138Z,2026-10-26T10:53:34.591172Z,13,,A11_round3.json
+acid/*,acid/*,A15,Different,Different,High,43.329,2026-10-25T19:21:10.726022Z,2026-10-25T19:21:10.726040Z,3,,A15_round3.json
+admixture/cmd__pair_2,admixture/cmd,A13,Unclear,Unclear,Medium,27.106,2026-10-19T09:37:17.574699Z,2026-10-19T09:37:17.574726Z,19,,A13_round3.json
+admixture/cmd__pair_2,admixture/cmd,A14,Same,Same,Medium,1163.407,2026-10-26T10:49:33.964005Z,2026-10-26T10:49:33.964032Z,29,,A14_round3.json
+admixture/cmd__pair_2,admixture/cmd,A15,Same,Same,High,288.342,2026-10-25T19:26:03.642226Z,2026-10-25T19:26:03.642244Z,3,,A15_round3.json
+affy/*,affy/*,A02,Different,Different,Medium,2615.5,2026-10-06T15:32:18.453509Z,2026-10-06T15:32:18.453538Z,4,The A links don't give much info. Different authors and description. Related but seems to be different actions,A02_round3.json
+affy/*,affy/*,A04,Different,Different,High,552.161,2026-11-03T08:44:54.977069Z,2026-11-03T08:44:54.977091Z,14,,A04_round3.json
+affy/*,affy/*,A06,Different,Different,Medium,241.236,2026-12-23T17:57:42.627198Z,2026-12-23T17:57:42.627222Z,25,"Different purposes and no common point besides name, which is the first letters of a microarray thechnology company (affymetrix).",A06_round3.json
+allegro/cmd,allegro/cmd,A03,Unclear,Unclear,Medium,1543.274,2026-10-13T09:09:46.999399Z,2026-10-13T09:09:46.999421Z,5,I think are the same tool but with a different version.,A03_round3.json
+allegro/cmd,allegro/cmd,A04,Unclear,Unclear,Medium,128.298,2026-11-03T08:47:06.210027Z,2026-11-03T08:47:06.210046Z,14,,A04_round3.json
+allegro/cmd,allegro/cmd,A09,Unclear,Unclear,High,38.256,2026-10-08T09:51:41.954046Z,2026-10-08T09:51:41.954063Z,24,no enough info in B,A09_round3.json
+apoc/cmd,apoc/cmd,A02,Unclear,Unclear,High,121.418,2026-10-07T13:56:59.181031Z,2026-10-07T13:56:59.181054Z,4,B has almost no info. No link to contrast,A02_round3.json
+apoc/cmd,apoc/cmd,A07,Same,Same,Low,34.705,2026-10-15T12:39:35.658026Z,2026-10-15T12:39:35.658074Z,7,Not enough information,A07_round3.json
+apoc/cmd,apoc/cmd,A11,Same,Same,Medium,9.52,2026-10-26T10:53:45.582428Z,2026-10-26T10:53:45.582453Z,13,,A11_round3.json
+aroma.affymetrix/*,aroma.affymetrix/*,A03,Same,Same,Medium,151.018,2026-10-13T09:12:20.159750Z,2026-10-13T09:12:20.159772Z,5,,A03_round3.json
+aroma.affymetrix/*,aroma.affymetrix/*,A04,Same,Same,High,102.856,2026-11-03T08:48:55.004205Z,2026-11-03T08:48:55.004223Z,14,,A04_round3.json
+aroma.affymetrix/*,aroma.affymetrix/*,A09,Same,Same,High,1071.71,2026-10-08T10:09:34.970727Z,2026-10-08T10:09:34.970749Z,24,same website,A09_round3.json
+atlas/*__pair_1,atlas/*,A12,Different,Different,High,120.033,2026-10-23T16:02:33.346364Z,2026-10-23T16:02:33.346391Z,27,,A12_round3.json
+atlas/*__pair_1,atlas/*,A13,Different,Different,High,40.428,2026-11-05T13:42:49.669739Z,2026-11-05T13:42:49.669765Z,19,,A13_round3.json
+atlas/*__pair_1,atlas/*,A15,Different,Different,High,141.676,2026-10-25T19:28:43.282764Z,2026-10-25T19:28:43.282782Z,3,,A15_round3.json
+atlasdb/*,atlasdb/*,A07,Different,Different,High,73.791,2026-10-15T12:40:50.841929Z,2026-10-15T12:40:50.841953Z,7,Different description,A07_round3.json
+atlasdb/*,atlasdb/*,A08,Different,Different,High,66.365,2026-10-22T08:08:15.575531Z,2026-10-22T08:08:15.575554Z,22,Different purposes an authors,A08_round3.json
+atlasdb/*,atlasdb/*,A12,Different,Different,High,105.295,2026-10-23T16:04:20.451769Z,2026-10-23T16:04:20.451792Z,27,different authors and different uses,A12_round3.json
+axiome/*,axiome/*,A01,Different,Different,Medium,324.835,2026-10-08T14:36:54.674382Z,2026-10-08T14:36:54.674423Z,15,"In the wiki of B they say that it is a successor of A, with a complete re-write of the code, so A is version 1 and B 2. So i will consider them different because its a different code.",A01_round3.json
+axiome/*,axiome/*,A07,Different,Different,High,118.057,2026-10-15T12:42:50.259136Z,2026-10-15T12:42:50.259159Z,7,It seems one is the second part of that one,A07_round3.json
+axiome/*,axiome/*,A09,Different,Different,High,80.213,2026-10-08T10:11:02.004682Z,2026-10-08T10:11:02.004701Z,24,AXIOME and AXIOME2,A09_round3.json
+balrog/*,balrog/*,A06,Different,Different,High,90.155,2026-12-23T17:59:15.936111Z,2026-12-23T17:59:15.936133Z,25,"Different implementations of the same methods, using different programming languages.",A06_round3.json
+balrog/*,balrog/*,A12,Same,Same,High,32.059,2026-10-23T16:04:54.114203Z,2026-10-23T16:04:54.114248Z,27,same author and same uses,A12_round3.json
+balrog/*,balrog/*,A16,Same,Same,Low,42.719,2026-11-02T08:30:57.070047Z,2026-11-02T08:30:57.070067Z,26,It looks like they are the same but a different branch and  version,A16_round3.json
+banner/*,banner/*,A07,Different,Different,High,76.563,2026-10-15T12:44:08.175869Z,2026-10-15T12:44:08.175893Z,7,different description and sources,A07_round3.json
+banner/*,banner/*,A10,Different,Different,High,467.737,2026-10-09T22:21:58.405207Z,2026-10-09T22:21:58.405235Z,28,"The description of Software A differs from that of Software B. Although they share the same name, the authors responsible for each piece of software are not the same either.",A10_round3.json
+banner/*,banner/*,A15,Different,Different,High,748.553,2026-10-25T19:41:13.299983Z,2026-10-25T19:41:13.300001Z,3,,A15_round3.json
+biomartr/*,biomartr/*,A05,Same,Same,High,72.978,2026-10-13T13:37:03.043729Z,2026-10-13T13:37:03.043750Z,21,,A05_round3.json
+biomartr/*,biomartr/*,A10,Same,Same,High,399.426,2026-10-09T22:28:42.939656Z,2026-10-09T22:28:42.939679Z,28,The description of Software A matches the expanded description in the GitHub README for Software B. Both pieces of software share the same name and the same lead author. It is possible to access the website for Software A (https://cran.r-project.org/web/packages/biomartr/index.html) through the website for Software B (https://docs.ropensci.org/biomartr/).,A10_round3.json
+biomartr/*,biomartr/*,A15,Same,Same,High,107.469,2026-10-25T19:43:02.315236Z,2026-10-25T19:43:02.315254Z,3,,A15_round3.json
+bioschemas/*,bioschemas/*,A01,Same,Same,High,66.694,2026-10-08T14:38:02.815527Z,2026-10-08T14:38:02.815547Z,15,same webpage,A01_round3.json
+bioschemas/*,bioschemas/*,A03,Same,Same,High,79.127,2026-10-13T09:13:40.683829Z,2026-10-13T09:13:40.683849Z,5,The web is the same,A03_round3.json
+bioschemas/*,bioschemas/*,A14,Same,Same,High,1217.053,2026-10-26T11:09:55.746095Z,2026-10-26T11:09:55.746113Z,29,,A14_round3.json
+biovizconnect/web,biovizconnect/web,A03,Same,Same,Medium,124.33,2026-10-13T09:15:46.198320Z,2026-10-13T09:15:46.198342Z,5,"I think are the same because the description, the authors and the web are similar.",A03_round3.json
+biovizconnect/web,biovizconnect/web,A07,Same,Same,High,47.759,2026-10-15T12:44:57.583953Z,2026-10-15T12:44:57.583980Z,7,"Same author, description and source",A07_round3.json
+biovizconnect/web,biovizconnect/web,A13,Same,Same,High,45.61,2026-11-05T13:43:37.235520Z,2026-11-05T13:43:37.235540Z,19,,A13_round3.json
+burrito/*,burrito/*,A12,Different,Different,High,199.682,2026-10-23T16:08:15.349056Z,2026-10-23T16:08:15.349085Z,27,different authors and different uses,A12_round3.json
+burrito/*,burrito/*,A13,Different,Different,High,63.702,2026-11-05T13:44:42.347449Z,2026-11-05T13:44:42.347470Z,19,,A13_round3.json
+burrito/*,burrito/*,A16,Different,Different,Medium,66.636,2026-11-02T08:32:42.165300Z,2026-11-02T08:32:42.165338Z,26,,A16_round3.json
+canet/*,canet/*,A02,Different,Different,High,1284.619,2026-10-07T14:18:25.848438Z,2026-10-07T14:18:25.848458Z,4,Different repos and authors. Different content in its repos,A02_round3.json
+canet/*,canet/*,A10,Different,Different,High,179.114,2026-10-09T22:31:48.837323Z,2026-10-09T22:31:48.837345Z,28,"The two pieces of software do not have the same name, and their full names refer to different names and purposes. The authors of the GitHub repositories are also different.",A10_round3.json
+canet/*,canet/*,A16,Different,Different,Medium,27.523,2026-11-02T08:33:11.384903Z,2026-11-02T08:33:11.384934Z,26,,A16_round3.json
+canopy/*__pair_2,canopy/*,A04,Different,Different,Medium,445.008,2026-11-03T08:56:28.987429Z,2026-11-03T08:56:28.987448Z,14,,A04_round3.json
+canopy/*__pair_2,canopy/*,A08,Different,Different,High,154.986,2026-10-22T08:10:52.154680Z,2026-10-22T08:10:52.154701Z,22,Different purposes and authors,A08_round3.json
+canopy/*__pair_2,canopy/*,A12,Different,Different,High,63.588,2026-10-23T16:09:22.082391Z,2026-10-23T16:09:22.082417Z,27,"different authors, different licenses, different uses",A12_round3.json
+ccpn/*,ccpn/*,A05,Same,Same,Medium,340.418,2026-10-13T13:42:45.757870Z,2026-10-13T13:42:45.757889Z,21,"The project is the same. Versions... unclear - there are 1,2,3 versions",A05_round3.json
+ccpn/*,ccpn/*,A10,Same,Same,High,232.542,2026-10-09T22:35:54.838050Z,2026-10-09T22:35:54.838072Z,28,Both software programs share the same name and refer to the same website (http://www.ccpn.ac.uk/).,A10_round3.json
+ccpn/*,ccpn/*,A14,Same,Same,High,301.104,2026-10-26T11:41:40.031524Z,2026-10-26T11:41:40.031545Z,29,,A14_round3.json
+cdi/*,cdi/*,A01,Different,Different,High,105.736,2026-10-08T14:39:50.017290Z,2026-10-08T14:39:50.017314Z,15,A is Chronic Disease Indicators tool and B is Clustering Deviance Index.,A01_round3.json
+cdi/*,cdi/*,A04,Different,Different,High,110.708,2026-11-03T08:58:21.867773Z,2026-11-03T08:58:21.867791Z,14,,A04_round3.json
+cdi/*,cdi/*,A11,Different,Different,High,1207.868,2026-10-26T11:13:54.737788Z,2026-10-26T11:13:54.737809Z,13,,A11_round3.json
+cellmap/*,cellmap/*,A01,Different,Different,High,102.919,2026-10-08T14:41:34.576430Z,2026-10-08T14:41:34.576453Z,15,they cite different papers with different authors,A01_round3.json
+cellmap/*,cellmap/*,A08,Different,Different,Medium,44.363,2026-10-22T08:11:37.983324Z,2026-10-22T08:11:37.983342Z,22,Different purposes and authors,A08_round3.json
+cellmap/*,cellmap/*,A13,Different,Different,High,47.529,2026-11-05T13:45:31.098193Z,2026-11-05T13:45:31.098214Z,19,,A13_round3.json
+cellppdmod/*,cellppdmod/*,A03,Same,Same,Medium,131.268,2026-10-13T09:17:58.860831Z,2026-10-13T09:17:58.860852Z,5,,A03_round3.json
+cellppdmod/*,cellppdmod/*,A06,Same,Same,High,184.667,2026-12-23T18:02:29.928682Z,2026-12-23T18:02:29.928708Z,25,"Two different entries of bio.tools of the same software, with the same name, description and author but different ids (2 biotools records cannot have the same id). Not the first time we encounter this.",A06_round3.json
+cellppdmod/*,cellppdmod/*,A12,Different,Different,High,76.581,2026-10-23T16:12:35.800256Z,2026-10-23T16:12:35.800281Z,27,the first one is wrongly tagged. it should be Phage TB and not CellPPDMod,A12_round3.json
+cgatools/*,cgatools/*,A02,Same,Same,High,477.865,2026-10-07T14:26:29.917475Z,2026-10-07T14:26:29.917498Z,4,Same links only the B is a version of it,A02_round3.json
+cgatools/*,cgatools/*,A05,Same,Same,High,87.687,2026-10-13T13:44:15.145729Z,2026-10-13T13:44:15.145749Z,21,,A05_round3.json
+cgatools/*,cgatools/*,A12,Same,Same,High,21.789,2026-10-23T16:12:59.368400Z,2026-10-23T16:12:59.368427Z,27,,A12_round3.json
+cgv/*,cgv/*,A03,Unclear,Unclear,Medium,102.27,2026-10-13T09:19:42.471259Z,2026-10-13T09:19:42.471278Z,5,,A03_round3.json
+cgv/*,cgv/*,A08,Different,Different,High,31.544,2026-10-22T08:12:11.046283Z,2026-10-22T08:12:11.046301Z,22,Different purposes,A08_round3.json
+cgv/*,cgv/*,A10,Different,Different,High,197.86,2026-10-09T22:39:18.739271Z,2026-10-09T22:39:18.739291Z,28,"Software A has a different description than Software B. They also do not share the same authors, and the labels for Software A are in lowercase, whereas the label for Software B is in uppercase.",A10_round3.json
+chemsearch/*,chemsearch/*,A03,Same,Same,High,188.427,2026-10-13T09:22:52.919742Z,2026-10-13T09:22:52.919762Z,5,,A03_round3.json
+chemsearch/*,chemsearch/*,A08,Same,Same,Medium,100.941,2026-10-22T08:13:53.232966Z,2026-10-22T08:13:53.232987Z,22,Different authors but look like different version of the same,A08_round3.json
+chemsearch/*,chemsearch/*,A11,Same,Same,Medium,112.515,2026-10-26T11:15:48.309516Z,2026-10-26T11:15:48.309535Z,13,,A11_round3.json
+chimerascan/cmd,chimerascan/cmd,A07,Same,Same,Low,29.225,2026-10-15T12:45:28.284093Z,2026-10-15T12:45:28.284120Z,7,Not enough information,A07_round3.json
+chimerascan/cmd,chimerascan/cmd,A10,Same,Same,Medium,87.597,2026-10-09T22:40:50.109787Z,2026-10-09T22:40:50.109807Z,28,"Both software programs share the same name and description, but there is no link in Software B that would allow for verification.",A10_round3.json
+chimerascan/cmd,chimerascan/cmd,A12,Same,Same,High,11.169,2026-10-23T16:13:12.089038Z,2026-10-23T16:13:12.089064Z,27,,A12_round3.json
+cleaver/*,cleaver/*,A01,Different,Different,High,404.384,2026-10-08T14:48:20.373967Z,2026-10-08T14:48:20.373991Z,15,"A is a software from 2006 and B is from 2016, and the person of contact is different. Also, one is for DNA and the other for peptides.",A01_round3.json
+cleaver/*,cleaver/*,A08,Different,Different,Medium,136.249,2026-10-22T08:16:10.813753Z,2026-10-22T08:16:10.813771Z,22,,A08_round3.json
+cleaver/*,cleaver/*,A11,Different,Different,Low,206.469,2026-10-26T11:19:16.086305Z,2026-10-26T11:19:16.086329Z,13,,A11_round3.json
+clinod/*__pair_2,clinod/*,A02,Unclear,Unclear,Medium,69.854,2026-10-07T14:27:41.631388Z,2026-10-07T14:27:41.631424Z,4,Seems same aim but B has no info to compare,A02_round3.json
+clinod/*__pair_2,clinod/*,A06,Same,Same,Low,27.422,2026-12-23T18:02:59.235880Z,2026-12-23T18:02:59.235909Z,25,Same purpose and name,A06_round3.json
+clinod/*__pair_2,clinod/*,A09,Unclear,Unclear,High,20.214,2026-10-08T10:11:48.146498Z,2026-10-08T10:11:48.146516Z,24,not enough info in b,A09_round3.json
+comparems2/*,comparems2/*,A01,Same,Same,High,426.175,2026-10-08T14:55:29.350016Z,2026-10-08T14:55:29.350039Z,15,Both have the same person in the copyright. i am guessing that A is and old webpage (the license is from 2010) and B is the current git.,A01_round3.json
+comparems2/*,comparems2/*,A11,Same,Same,High,33.748,2026-10-26T11:19:50.835680Z,2026-10-26T11:19:50.835698Z,13,,A11_round3.json
+comparems2/*,comparems2/*,A15,Same,Same,High,139.63,2026-10-25T19:45:26.452734Z,2026-10-25T19:45:26.452752Z,3,,A15_round3.json
+conifer/*__pair_2,conifer/*,A10,Different,Different,High,218.183,2026-10-09T22:44:34.402591Z,2026-10-09T22:44:34.402628Z,28,"Although both pieces of software have the same name, the capitalization differs for each when you click on the links. The purpose of Software A is different from that of Software B. The authors of both software programs are also different.",A10_round3.json
+conifer/*__pair_2,conifer/*,A11,Different,Different,High,54.435,2026-10-26T11:20:46.194340Z,2026-10-26T11:20:46.194360Z,13,,A11_round3.json
+conifer/*__pair_2,conifer/*,A16,Different,Different,Low,87.068,2026-11-02T08:34:40.428842Z,2026-11-02T08:34:40.428862Z,26,,A16_round3.json
+corex/*,corex/*,A04,Unclear,Unclear,Medium,235.941,2026-11-03T09:02:21.250971Z,2026-11-03T09:02:21.251005Z,14,,A04_round3.json
+corex/*,corex/*,A08,Different,Different,High,54.623,2026-10-22T08:17:06.807383Z,2026-10-22T08:17:06.807401Z,22,Different purposes,A08_round3.json
+corex/*,corex/*,A12,Different,Different,High,35.328,2026-10-23T16:13:48.735324Z,2026-10-23T16:13:48.735349Z,27,completely different uses and authors,A12_round3.json
+cosap/*,cosap/*,A03,Same,Same,High,76.481,2026-10-13T09:25:16.217134Z,2026-10-13T09:25:16.217153Z,5,,A03_round3.json
+cosap/*,cosap/*,A06,Same,Same,High,31.463,2026-12-23T18:03:32.318093Z,2026-12-23T18:03:32.318116Z,25,"Same name, description, web and common author.",A06_round3.json
+cosap/*,cosap/*,A13,Same,Same,High,34.292,2026-11-05T13:46:06.776686Z,2026-11-05T13:46:06.776708Z,19,,A13_round3.json
+cpc2/*,cpc2/*,A02,Same,Same,High,534.806,2026-10-07T14:36:38.653736Z,2026-10-07T14:36:38.653755Z,4,The same link can be found refered in the 2 options,A02_round3.json
+cpc2/*,cpc2/*,A04,Unclear,Unclear,Medium,68.764,2026-11-03T09:03:32.399542Z,2026-11-03T09:03:32.399561Z,14,,A04_round3.json
+cpc2/*,cpc2/*,A07,Different,Different,High,87.831,2026-10-15T12:46:58.624118Z,2026-10-15T12:46:58.624158Z,7,"Different description, author and documentation",A07_round3.json
+crass/*,crass/*,A03,Different,Different,Low,177.167,2026-10-13T09:28:15.199265Z,2026-10-13T09:28:15.199285Z,5,,A03_round3.json
+crass/*,crass/*,A07,Different,Different,Low,245.564,2026-10-15T12:51:05.513127Z,2026-10-15T12:51:05.513153Z,7,Not enough information,A07_round3.json
+crass/*,crass/*,A15,Different,Different,High,196.159,2026-10-25T19:49:57.519780Z,2026-10-25T19:49:57.519798Z,3,,A15_round3.json
+cruxtoolkit/*,cruxtoolkit/*,A03,Different,Different,Medium,84.687,2026-10-13T09:29:57.380453Z,2026-10-13T09:29:57.380473Z,5,,A03_round3.json
+cruxtoolkit/*,cruxtoolkit/*,A11,Same,Same,High,35.975,2026-10-26T11:21:23.013747Z,2026-10-26T11:21:23.013765Z,13,,A11_round3.json
+cruxtoolkit/*,cruxtoolkit/*,A12,Same,Same,High,17.704,2026-10-23T16:14:08.037409Z,2026-10-23T16:14:08.037439Z,27,,A12_round3.json
+cudaec/*,cudaec/*,A10,Same,Same,High,280.251,2026-10-09T22:49:18.462765Z,2026-10-09T22:49:18.462789Z,28,The purpose and name of Software A are the same as those of Software B. Both tools are supported by NVIDIA.,A10_round3.json
+cudaec/*,cudaec/*,A11,Different,Different,Low,917.937,2026-10-26T11:36:41.787015Z,2026-10-26T11:36:41.787043Z,13,,A11_round3.json
+cudaec/*,cudaec/*,A15,Same,Same,High,127.44,2026-10-25T19:52:06.406477Z,2026-10-25T19:52:06.406497Z,3,,A15_round3.json
+cutadapt/*,cutadapt/*,A01,Same,Same,High,102.83,2026-10-08T14:57:14.921248Z,2026-10-08T14:57:14.921266Z,15,the webpage is the same,A01_round3.json
+cutadapt/*,cutadapt/*,A05,Same,Same,High,199.041,2026-10-13T13:47:38.728199Z,2026-10-13T13:47:38.728220Z,21,,A05_round3.json
+cutadapt/*,cutadapt/*,A14,Same,Same,High,903.452,2026-10-26T12:10:24.620070Z,2026-10-26T12:10:24.620091Z,29,,A14_round3.json
+dapcy/*,dapcy/*,A04,Same,Same,High,82.067,2026-11-03T09:04:56.647202Z,2026-11-03T09:04:56.647239Z,14,,A04_round3.json
+dapcy/*,dapcy/*,A12,Same,Same,High,32.521,2026-10-23T16:14:42.077662Z,2026-10-23T16:14:42.077694Z,27,same descriptions and authors,A12_round3.json
+dapcy/*,dapcy/*,A15,Same,Same,High,87.696,2026-10-25T19:53:35.861191Z,2026-10-25T19:53:35.861209Z,3,,A15_round3.json
+deconstructsigs/*,deconstructsigs/*,A03,Same,Same,High,131.376,2026-10-13T09:32:10.829906Z,2026-10-13T09:32:10.829930Z,5,The description and authors are the same,A03_round3.json
+deconstructsigs/*,deconstructsigs/*,A05,Same,Same,Medium,68.728,2026-10-13T14:00:50.366729Z,2026-10-13T14:00:50.366749Z,21,the first just not available anymore...,A05_round3.json
+deconstructsigs/*,deconstructsigs/*,A07,Same,Same,High,46.423,2026-10-15T12:51:53.168488Z,2026-10-15T12:51:53.168510Z,7,"Same authot, description, name and version",A07_round3.json
+deeptools/*,deeptools/*,A05,Same,Same,High,3624.558,2026-10-13T15:16:23.673429Z,2026-10-13T15:16:23.673467Z,21,,A05_round3.json
+deeptools/*,deeptools/*,A10,Same,Same,High,309.383,2026-10-09T22:54:32.715078Z,2026-10-09T22:54:32.715107Z,28,The name and description of Software A are the same as those of Software B. The documentation for Software A (https://deeptools.readthedocs.io/en/latest/) refers to the GitHub repository for Software B (https://github.com/deeptools/deepTools) and cites authors who are common to both tools.,A10_round3.json
+deeptools/*,deeptools/*,A11,Same,Same,High,44.719,2026-10-26T11:37:29.305043Z,2026-10-26T11:37:29.305065Z,13,,A11_round3.json
+defuse/*__pair_1,defuse/*,A05,Unclear,Unclear,High,396.61899999999997,2026-10-13T15:24:05.523243Z,2026-10-13T15:24:05.523272Z,21,"First in unreachable, second just incomplete.",A05_round3.json
+defuse/*__pair_1,defuse/*,A06,Unclear,Unclear,Low,73.111,2026-12-23T18:04:46.701589Z,2026-12-23T18:04:46.701609Z,25,Not enough information. The common name could be. coincidence given both work with fusion transcripts.,A06_round3.json
+defuse/*__pair_1,defuse/*,A07,Different,Different,Low,53.725,2026-10-15T12:52:51.747696Z,2026-10-15T12:52:51.747720Z,7,Not enough information,A07_round3.json
+denovogear/*,denovogear/*,A01,Same,Same,High,151.56,2026-10-08T14:59:47.801148Z,2026-10-08T14:59:47.801169Z,15,A ends pointing to B's repo,A01_round3.json
+denovogear/*,denovogear/*,A04,Same,Same,High,134.506,2026-11-03T09:07:12.839200Z,2026-11-03T09:07:12.839220Z,14,,A04_round3.json
+denovogear/*,denovogear/*,A12,Same,Same,Medium,58.666,2026-10-23T16:15:44.261140Z,2026-10-23T16:15:44.261166Z,27,,A12_round3.json
+disir/*,disir/*,A07,Different,Different,Low,36.127,2026-10-15T12:53:29.388484Z,2026-10-15T12:53:29.388507Z,7,Not enough information,A07_round3.json
+disir/*,disir/*,A11,Different,Different,Low,53.069,2026-10-26T11:38:23.373319Z,2026-10-26T11:38:23.373346Z,13,,A11_round3.json
+disir/*,disir/*,A12,Different,Different,High,74.015,2026-10-23T16:17:01.893663Z,2026-10-23T16:17:01.893690Z,27,different authors and different users,A12_round3.json
+drawcell/lib,drawcell/lib,A02,Different,Different,Medium,217.625,2026-10-07T14:40:18.684530Z,2026-10-07T14:40:18.684548Z,4,Not clear contrasted link. Seems same aim but different program,A02_round3.json
+drawcell/lib,drawcell/lib,A12,Different,Different,High,33.732,2026-10-23T16:17:38.078529Z,2026-10-23T16:17:38.078554Z,27,different users and authors,A12_round3.json
+drawcell/lib,drawcell/lib,A14,Unclear,Unclear,Medium,236.674,2026-10-26T12:40:00.969795Z,2026-10-26T12:40:00.969823Z,29,,A14_round3.json
+dsk/*,dsk/*,A01,Same,Same,High,2324.629,2026-10-13T13:55:21.594634Z,2026-10-13T13:55:21.594660Z,15,"Same authors, same paper citation",A01_round3.json
+dsk/*,dsk/*,A09,Unclear,Unclear,High,85.647,2026-10-08T10:14:03.712664Z,2026-10-08T10:14:03.712682Z,24,,A09_round3.json
+dsk/*,dsk/*,A15,Same,Same,High,98.103,2026-10-25T19:55:15.450776Z,2026-10-25T19:55:15.450795Z,3,,A15_round3.json
+ebisearch/*,ebisearch/*,A07,Different,Different,High,68.61,2026-10-15T12:54:40.827276Z,2026-10-15T12:54:40.827303Z,7,"Tools do different things. Also different authors, name and sources",A07_round3.json
+ebisearch/*,ebisearch/*,A13,Same,Same,Medium,49.549,2026-11-05T13:46:58.185646Z,2026-11-05T13:46:58.185671Z,19,,A13_round3.json
+ebisearch/*,ebisearch/*,A14,Different,Different,Medium,465.558,2026-10-26T12:46:42.480337Z,2026-10-26T12:47:48.745700Z,29,,A14_round3.json
+emma2/*,emma2/*,A03,Different,Different,Medium,884.877,2026-10-13T09:46:57.400302Z,2026-10-13T09:46:57.400324Z,5,,A03_round3.json
+emma2/*,emma2/*,A09,Unclear,Unclear,High,33.437,2026-10-08T10:14:38.306967Z,2026-10-08T10:14:38.306984Z,24,,A09_round3.json
+emma2/*,emma2/*,A12,Same,Same,High,47.321,2026-10-23T16:18:30.858359Z,2026-10-23T16:18:30.858391Z,27,,A12_round3.json
+evidencemodeler/*__pair_2,evidencemodeler/*,A05,Same,Same,High,178.65,2026-10-13T15:27:05.799592Z,2026-10-13T15:27:05.799636Z,21,The same - first redirects to the second,A05_round3.json
+evidencemodeler/*__pair_2,evidencemodeler/*,A10,Same,Same,High,108.324,2026-10-09T22:56:45.813761Z,2026-10-09T22:56:45.813787Z,28,The name and description of Software A are the same as those of Software B. The author of Software A is the same as the one listed for Software B.,A10_round3.json
+evidencemodeler/*__pair_2,evidencemodeler/*,A16,Same,Same,Medium,109.179,2026-11-02T08:36:31.776474Z,2026-11-02T08:36:31.776496Z,26,,A16_round3.json
+evosim/*,evosim/*,A10,Different,Different,High,226.178,2026-10-09T23:00:36.454250Z,2026-10-09T23:00:36.454287Z,28,The name and description of Software A are different from those of Software B. The authors listed in the download links and previews for both pieces of software are different.,A10_round3.json
+evosim/*,evosim/*,A11,Different,Different,High,25.61,2026-10-26T11:38:50.628568Z,2026-10-26T11:38:50.628588Z,13,,A11_round3.json
+evosim/*,evosim/*,A14,Different,Different,High,57.6,2026-10-26T12:48:48.201927Z,2026-10-26T12:48:48.201951Z,29,,A14_round3.json
+express/cmd__pair_1,express/cmd,A02,Different,Different,Low,426.021,2026-10-07T14:47:28.083883Z,2026-10-07T14:47:28.083903Z,4,Unclear info in A very vague descriptions main source 404 to check. Seems same aim but only B has competent descriptions,A02_round3.json
+express/cmd__pair_1,express/cmd,A06,Same,Same,Medium,167.625,2026-12-23T18:07:35.822047Z,2026-12-23T18:07:35.822067Z,25,Same description word for word in galaxy and bioconda recipes,A06_round3.json
+express/cmd__pair_1,express/cmd,A08,Same,Same,High,81.07,2026-10-22T08:18:29.448261Z,2026-10-22T08:18:29.448280Z,22,Link of the first software is reference in the galaxy entry of the second,A08_round3.json
+finder/*,finder/*,A01,Different,Different,High,441.706,2026-10-14T07:35:50.229220Z,2026-10-14T07:35:50.229238Z,15,"A is called 'troll' and B 'finder', and also have different descriptions",A01_round3.json
+finder/*,finder/*,A08,Different,Different,High,34.001,2026-10-22T08:19:22.200732Z,2026-10-22T08:19:22.200749Z,22,Different purposes,A08_round3.json
+finder/*,finder/*,A10,Different,Different,High,116.024,2026-10-09T23:02:38.582055Z,2026-10-09T23:02:38.582082Z,28,The name and description of Software A are different from those of Software B. The authors listed in the links for both pieces of software are different.,A10_round3.json
+flowcut/lib,flowcut/lib,A03,Same,Same,High,59.869,2026-10-13T09:47:58.343205Z,2026-10-13T09:47:58.343236Z,5,,A03_round3.json
+flowcut/lib,flowcut/lib,A04,Same,Same,Medium,34.146,2026-11-03T09:07:48.769101Z,2026-11-03T09:07:48.769127Z,14,,A04_round3.json
+flowcut/lib,flowcut/lib,A14,Same,Same,High,296.574,2026-10-26T12:53:47.518133Z,2026-10-26T12:53:47.518157Z,29,,A14_round3.json
+fpocket/*__pair_1,fpocket/*,A02,Unclear,Unclear,High,264.856,2026-10-07T14:55:28.478813Z,2026-10-07T14:55:28.478836Z,4,No B info for compare,A02_round3.json
+fpocket/*__pair_1,fpocket/*,A13,Unclear,Unclear,Medium,7.741,2026-11-05T13:47:08.955408Z,2026-11-05T13:47:08.955428Z,19,,A13_round3.json
+fpocket/*__pair_1,fpocket/*,A15,Same,Same,High,288.293,2026-10-25T20:00:05.928177Z,2026-10-25T20:00:05.928195Z,3,,A15_round3.json
+fqtrim/cmd,fqtrim/cmd,A06,Same,Same,High,26.128,2026-12-23T18:08:04.575562Z,2026-12-23T18:08:04.575586Z,25,Same purpose and webpage,A06_round3.json
+fqtrim/cmd,fqtrim/cmd,A09,Same,Same,High,32.437,2026-10-08T10:16:06.092181Z,2026-10-08T10:16:06.092201Z,24,same webpage,A09_round3.json
+fqtrim/cmd,fqtrim/cmd,A16,Same,Same,Medium,37.744,2026-11-02T08:37:11.472135Z,2026-11-02T08:37:11.472154Z,26,,A16_round3.json
+freebayes/*__pair_1,freebayes/*,A01,Same,Same,High,120.006,2026-10-14T07:37:56.099703Z,2026-10-14T07:37:56.099724Z,15,"A is the tool on Galaxy, in the description there's the link to the git repo, which is the same as B",A01_round3.json
+freebayes/*__pair_1,freebayes/*,A05,Same,Same,High,72.916,2026-10-13T15:28:20.359739Z,2026-10-13T15:28:20.359762Z,21,One is a Galaxy toolshed for the second,A05_round3.json
+freebayes/*__pair_1,freebayes/*,A12,Same,Same,High,8.952,2026-10-23T16:18:48.165010Z,2026-10-23T16:18:48.165038Z,27,,A12_round3.json
+freec/*__pair_2,freec/*,A02,Same,Same,High,138.161,2026-10-07T14:57:48.461554Z,2026-10-07T14:57:48.461577Z,4,Can be found the same link for A inside B links. Same Author.,A02_round3.json
+freec/*__pair_2,freec/*,A08,Same,Same,High,35.098,2026-10-22T08:19:58.635505Z,2026-10-22T08:19:58.635527Z,22,Same purpose and authors,A08_round3.json
+freec/*__pair_2,freec/*,A11,Same,Same,High,36.165,2026-10-26T11:39:27.782853Z,2026-10-26T11:39:27.782874Z,13,,A11_round3.json
+funtoonorm/lib,funtoonorm/lib,A04,Same,Same,Low,116.625,2026-11-03T09:09:47.490240Z,2026-11-03T09:09:47.490269Z,14,,A04_round3.json
+funtoonorm/lib,funtoonorm/lib,A06,Same,Same,High,111.846,2026-12-23T18:10:02.842277Z,2026-12-23T18:10:02.842298Z,25,"Github states it is an R package in bioconductor, with the same bioconductor name/id",A06_round3.json
+funtoonorm/lib,funtoonorm/lib,A10,Same,Same,High,317.483,2026-10-09T23:08:01.152963Z,2026-10-09T23:08:01.152987Z,28,"The name and description of Software A are the same as those of Software B. The author of Software B appears in the list of authors for Software A on GitHub. It appears that the tool has been moved to a different location, which is why it isn't working.",A10_round3.json
+fur/*,fur/*,A01,Unclear,Unclear,High,28.783,2026-10-14T07:38:27.458406Z,2026-10-14T07:38:27.458427Z,15,not enough info about B,A01_round3.json
+fur/*,fur/*,A11,Unclear,Unclear,High,10.52,2026-10-26T11:39:39.116200Z,2026-10-26T11:39:39.116222Z,13,,A11_round3.json
+fur/*,fur/*,A16,Unclear,Unclear,High,22.098,2026-11-02T08:37:35.081817Z,2026-11-02T08:37:35.081837Z,26,No links for Software B,A16_round3.json
+gapfiller/*,gapfiller/*,A01,Unclear,Unclear,High,361.416,2026-10-14T07:44:31.296123Z,2026-10-14T07:44:31.296143Z,15,A web doesn't provide anything of the tool (is a company's webpage),A01_round3.json
+gapfiller/*,gapfiller/*,A03,Unclear,Unclear,High,39.739,2026-10-13T09:48:53.247060Z,2026-10-13T09:48:53.247088Z,5,,A03_round3.json
+gapfiller/*,gapfiller/*,A08,Unclear,Unclear,High,150.286,2026-10-22T08:22:30.330853Z,2026-10-22T08:22:30.330870Z,22,"Looks like different, but link on the first software does not provide useful info",A08_round3.json
+genedb/*,genedb/*,A04,Different,Different,Low,90.375,2026-11-03T09:11:19.166957Z,2026-11-03T09:11:19.166980Z,14,,A04_round3.json
+genedb/*,genedb/*,A11,Unclear,Unclear,High,54.676,2026-10-26T11:40:34.615117Z,2026-10-26T11:40:34.615134Z,13,,A11_round3.json
+genedb/*,genedb/*,A15,Same,Same,High,178.75,2026-10-25T20:03:05.879198Z,2026-10-25T20:03:05.879215Z,3,Both resources are deprecated now,A15_round3.json
+ghmm/*,ghmm/*,A04,Different,Different,High,21.818,2026-11-03T09:11:42.830273Z,2026-11-03T09:11:42.830296Z,14,,A04_round3.json
+ghmm/*,ghmm/*,A07,Same,Same,Medium,128.699,2026-10-15T12:56:26.480051Z,2026-10-15T12:56:54.456711Z,7,"It seems to be the same, but cannot confirm 100%. More information is needed to confirm it",A07_round3.json
+ghmm/*,ghmm/*,A09,Same,Same,High,67.511,2026-10-08T10:17:15.234489Z,2026-10-08T10:17:15.234509Z,24,same link,A09_round3.json
+guideseq/*,guideseq/*,A06,Different,Different,Medium,131.492,2026-12-23T18:12:15.697912Z,2026-12-23T18:12:15.697929Z,25,"Different descriptions, although some capabilities may overlap. Both work with GUIDE-seq data, origin of the name. A is GNT GUIDE seq, which is not mention in B. No common author o links.",A06_round3.json
+guideseq/*,guideseq/*,A11,Different,Different,High,73.458,2026-10-26T11:41:48.849449Z,2026-10-26T11:41:48.849470Z,13,,A11_round3.json
+guideseq/*,guideseq/*,A14,Different,Different,Medium,45.131,2026-10-26T12:11:22.763243Z,2026-10-26T12:11:22.763263Z,29,,A14_round3.json
+haphpipe/*,haphpipe/*,A01,Same,Same,High,190.898,2026-10-14T08:28:33.013388Z,2026-10-14T08:28:33.013410Z,15,"Same description, and also, in B's repo theres a link to A web",A01_round3.json
+haphpipe/*,haphpipe/*,A03,Same,Same,Low,112.02,2026-10-13T09:50:46.472519Z,2026-10-13T09:50:46.472550Z,5,,A03_round3.json
+haphpipe/*,haphpipe/*,A04,Same,Same,Medium,21.924,2026-11-03T09:12:07.426571Z,2026-11-03T09:12:07.426592Z,14,,A04_round3.json
+hicgan/*,hicgan/*,A06,Different,Different,High,117.224,2026-12-23T18:14:15.007865Z,2026-12-23T18:14:15.007888Z,25,"Same name is a coincidence, but repos are completely different, with different authors and different citations.",A06_round3.json
+hicgan/*,hicgan/*,A08,Same,Same,Low,216.36,2026-10-22T08:26:08.144363Z,2026-10-22T08:26:08.144382Z,22,"First one looks like a continuation of the second one, but I can't be really sure that the first one used the second software since I don't see a direct mention",A08_round3.json
+hicgan/*,hicgan/*,A16,Unclear,Unclear,Low,199.409,2026-11-02T08:40:56.015113Z,2026-11-02T08:40:56.015133Z,26,I am not sure. I think they both started from the same branch but then they diverged,A16_round3.json
+hmcan/*,hmcan/*,A11,Unclear,Unclear,High,38.173,2026-10-26T11:42:28.026793Z,2026-10-26T11:42:28.026814Z,13,,A11_round3.json
+hmcan/*,hmcan/*,A14,Same,Same,High,206.969,2026-10-26T12:14:53.329875Z,2026-10-26T12:14:53.329893Z,29,,A14_round3.json
+hmcan/*,hmcan/*,A16,Unclear,Unclear,Medium,91.136,2026-11-02T08:42:29.536920Z,2026-11-02T08:42:29.536941Z,26,I cannot check because the link in software b dont work,A16_round3.json
+ibex/*,ibex/*,A12,Different,Different,High,38.998,2026-10-23T16:19:28.365113Z,2026-10-23T16:19:28.365138Z,27,different uses and different authors,A12_round3.json
+ibex/*,ibex/*,A14,Different,Different,Medium,1151.708,2026-10-26T12:34:07.688143Z,2026-10-26T12:34:07.688168Z,29,,A14_round3.json
+ibex/*,ibex/*,A15,Different,Different,High,40.367,2026-10-25T20:03:48.722218Z,2026-10-25T20:03:48.722237Z,3,,A15_round3.json
+idconvert/cmd,idconvert/cmd,A04,Same,Same,Medium,622.694,2026-11-03T09:22:52.017206Z,2026-11-03T09:22:52.017226Z,14,,A04_round3.json
+idconvert/cmd,idconvert/cmd,A15,Same,Same,High,126.459,2026-10-25T20:05:58.097384Z,2026-10-25T20:05:58.097402Z,3,,A15_round3.json
+idconvert/cmd,idconvert/cmd,A16,Same,Same,Low,70.791,2026-11-02T08:43:41.971696Z,2026-11-02T08:43:41.971716Z,26,,A16_round3.json
+ideal/*,ideal/*,A05,Different,Different,High,105.403,2026-10-13T15:30:13.039884Z,2026-10-13T15:30:13.039909Z,21,"Different tools by function, authors, etc...",A05_round3.json
+ideal/*,ideal/*,A06,Different,Different,High,83.137,2026-12-23T18:15:39.419010Z,2026-12-23T18:15:39.419032Z,25,"Different purposes, domains, authors, publications and countries.",A06_round3.json
+ideal/*,ideal/*,A14,Different,Different,High,72.724,2026-10-26T12:35:22.603104Z,2026-10-26T12:35:22.603125Z,29,,A14_round3.json
+imagene/*,imagene/*,A01,Different,Different,High,228.202,2026-10-14T08:32:33.358326Z,2026-10-14T08:32:33.358347Z,15,"Different description, authors and cited paper",A01_round3.json
+imagene/*,imagene/*,A03,Different,Different,Medium,154.795,2026-10-13T09:53:22.503898Z,2026-10-13T09:53:22.503918Z,5,Have the different repo,A03_round3.json
+imagene/*,imagene/*,A08,Different,Different,Medium,165.878,2026-10-22T08:28:55.684123Z,2026-10-22T08:28:55.684140Z,22,Different purposes and authors,A08_round3.json
+imdev/*,imdev/*,A09,Same,Same,High,106.2,2026-10-08T10:19:03.311126Z,2026-10-08T10:19:03.311145Z,24,same website,A09_round3.json
+imdev/*,imdev/*,A12,Same,Same,High,52.214,2026-10-23T16:20:23.004935Z,2026-10-23T16:20:23.004959Z,27,same authors same uses,A12_round3.json
+imdev/*,imdev/*,A15,Same,Same,High,71.562,2026-10-25T20:07:11.170801Z,2026-10-25T20:07:11.170823Z,3,,A15_round3.json
+imp/*,imp/*,A05,Different,Different,High,45.651,2026-10-13T15:31:00.271023Z,2026-10-13T15:31:00.271046Z,21,"different by function, institution, authors...",A05_round3.json
+imp/*,imp/*,A08,Different,Different,High,41.717,2026-10-22T08:29:52.004511Z,2026-10-22T08:29:52.004529Z,22,Different purposes and authors,A08_round3.json
+imp/*,imp/*,A09,Unclear,Unclear,High,49.575,2026-10-08T10:20:09.082568Z,2026-10-08T10:20:09.082589Z,24,links don't work,A09_round3.json
+interaccircos/lib,interaccircos/lib,A05,Same,Same,Medium,383.859,2026-10-13T15:37:25.543618Z,2026-10-13T15:37:25.543643Z,21,second is a boconda package. same author,A05_round3.json
+interaccircos/lib,interaccircos/lib,A06,Same,Same,High,80.59,2026-12-23T18:17:01.625068Z,2026-12-23T18:17:01.625089Z,25,Repo of A explains it is in bioconductor with same name/id as B,A06_round3.json
+interaccircos/lib,interaccircos/lib,A13,Same,Same,High,6143.953,2026-11-05T15:29:35.355342Z,2026-11-05T15:29:35.355371Z,19,,A13_round3.json
+ipath/*,ipath/*,A01,Different,Different,High,188.134,2026-10-14T08:35:43.714250Z,2026-10-14T08:35:43.714272Z,15,"A is a web-based path visualizer, while B is a package for calculating pathway scores",A01_round3.json
+ipath/*,ipath/*,A02,Different,Different,Medium,641.806,2026-10-07T15:08:32.186129Z,2026-10-07T15:08:32.186152Z,4,"Different authors and links, found different plots and descriptions",A02_round3.json
+ipath/*,ipath/*,A05,Different,Different,Medium,103.211,2026-10-14T16:28:44.429268Z,2026-10-14T16:28:44.429287Z,21,,A05_round3.json
+irfinder/*,irfinder/*,A07,Same,Same,High,87.349,2026-10-15T12:58:24.135653Z,2026-10-15T12:58:24.135677Z,7,"Same tool, just move to a new repo",A07_round3.json
+irfinder/*,irfinder/*,A10,Same,Same,High,155.156,2026-10-09T23:10:39.898909Z,2026-10-09T23:10:39.898948Z,28,The name and description of Software A are the same as those of Software B. The authors of both GitHub repositories are the same. It appears that the tool has been migrated to a new GitHub repository.,A10_round3.json
+irfinder/*,irfinder/*,A16,Same,Same,Medium,91.532,2026-11-02T08:45:15.596884Z,2026-11-02T08:45:15.596905Z,26,,A16_round3.json
+ivar/*,ivar/*,A02,Different,Different,Medium,131.579,2026-10-07T15:10:46.051770Z,2026-10-07T15:10:46.051810Z,4,Different repos and descriptions,A02_round3.json
+ivar/*,ivar/*,A13,Different,Different,High,79.103,2026-11-05T15:30:57.364281Z,2026-11-05T15:30:57.364303Z,19,,A13_round3.json
+ivar/*,ivar/*,A16,Same,Same,Medium,56.167,2026-11-02T08:46:16.062462Z,2026-11-02T08:46:16.062484Z,26,,A16_round3.json
+jamm/*,jamm/*,A04,Same,Same,High,81.679,2026-11-03T09:24:15.418970Z,2026-11-03T09:24:15.418992Z,14,,A04_round3.json
+jamm/*,jamm/*,A06,Same,Same,Low,33.448,2026-12-23T18:17:37.367316Z,2026-12-23T18:17:37.367333Z,25,"Same purpose, name not related to tech",A06_round3.json
+jamm/*,jamm/*,A08,Same,Same,High,85.595,2026-10-22T08:31:18.759966Z,2026-10-22T08:31:18.759982Z,22,Same author and purpose,A08_round3.json
+kataegis/*,kataegis/*,A05,Same,Same,Medium,138.8,2026-10-13T15:46:56.488415Z,2026-10-13T15:46:56.488443Z,21,"same authors, version... but first is removed from bioconductor...",A05_round3.json
+kataegis/*,kataegis/*,A10,Same,Same,High,184.397,2026-10-09T23:13:50.866711Z,2026-10-09T23:13:50.866732Z,28,The name and description of Software A are the same as those of Software B in the GitHub repository. The authors of Software A are the same as those listed for Software B.,A10_round3.json
+kataegis/*,kataegis/*,A12,Same,Same,High,28.163,2026-10-23T16:20:54.904522Z,2026-10-23T16:20:54.904549Z,27,same uses same authors,A12_round3.json
+kggseq/cmd,kggseq/cmd,A05,Same,Same,High,255.048,2026-10-13T15:51:13.735346Z,2026-10-13T15:51:13.735368Z,21,"same, although of undefined authorship...",A05_round3.json
+kggseq/cmd,kggseq/cmd,A09,Same,Same,High,20.309,2026-10-08T10:20:30.966255Z,2026-10-08T10:20:30.966272Z,24,same website,A09_round3.json
+kggseq/cmd,kggseq/cmd,A13,Unclear,Unclear,Medium,625.697,2026-11-05T15:41:24.065233Z,2026-11-05T15:41:24.065256Z,19,,A13_round3.json
+king/cmd,king/cmd,A02,Same,Same,Low,285.589,2026-10-13T09:09:17.602561Z,2026-10-13T09:09:17.602582Z,4,No info in B to check better. Seems same for the description,A02_round3.json
+king/cmd,king/cmd,A04,Unclear,Unclear,Medium,19.968,2026-11-03T09:24:37.639813Z,2026-11-03T09:24:37.639834Z,14,,A04_round3.json
+king/cmd,king/cmd,A10,Same,Same,Medium,86.793,2026-10-09T23:15:24.166887Z,2026-10-09T23:15:24.166910Z,28,"The name, version, and description of Software A are the same as those of Software B. Since we do not have an external link, it is not possible to verify whether they are actually the same software.",A10_round3.json
+kmc/*,kmc/*,A01,Same,Same,High,200.443,2026-10-14T08:39:06.087548Z,2026-10-14T08:39:06.087569Z,15,A web links to B repo,A01_round3.json
+kmc/*,kmc/*,A08,Same,Same,High,31.379,2026-10-26T07:48:04.158912Z,2026-10-26T07:48:04.158930Z,22,Same purpose an authors,A08_round3.json
+kmc/*,kmc/*,A09,Same,Same,High,40.568,2026-10-08T10:21:14.770335Z,2026-10-08T10:21:14.770356Z,24,same repo,A09_round3.json
+krakentaxonomyreport/*,krakentaxonomyreport/*,A02,Same,Same,High,175.123,2026-10-13T09:12:14.384810Z,2026-10-13T09:12:14.384830Z,4,The same repo is found in both options in B is in the page inside the link in reference word.,A02_round3.json
+krakentaxonomyreport/*,krakentaxonomyreport/*,A06,Same,Same,High,20.926,2026-12-23T18:18:23.414590Z,2026-12-23T18:18:23.414612Z,25,Same exaxt compond name and description,A06_round3.json
+krakentaxonomyreport/*,krakentaxonomyreport/*,A09,Same,Same,Medium,62.637,2026-10-08T10:22:19.064418Z,2026-10-08T10:22:19.064437Z,24,,A09_round3.json
+lipidwrapper/*,lipidwrapper/*,A10,Same,Same,Medium,716.533,2026-10-09T23:27:26.129958Z,2026-10-09T23:27:26.130002Z,28,"The name of Software A is the same as that of Software B, and although their descriptions are not identical, they do appear to share the same purpose. The author of Software A is the same person listed for Software B. Because the links do not work in Software B, we cannot confirm that it is the same tool.",A10_round3.json
+lipidwrapper/*,lipidwrapper/*,A11,Unclear,Unclear,High,42.965,2026-10-26T11:43:12.622666Z,2026-10-26T11:43:12.622688Z,13,cannot chekc both references,A11_round3.json
+lipidwrapper/*,lipidwrapper/*,A16,Unclear,Unclear,High,71.487,2026-11-02T08:47:29.047631Z,2026-11-02T08:47:29.047652Z,26,No workin links in the software B,A16_round3.json
+lisica/*,lisica/*,A06,Same,Same,Low,36.604,2026-12-23T18:19:01.249221Z,2026-12-23T18:19:01.249239Z,25,Same description and name from that description...,A06_round3.json
+lisica/*,lisica/*,A08,Unclear,Unclear,High,32.809,2026-10-26T07:48:38.515401Z,2026-10-26T07:48:38.515418Z,22,"Same description, but not enough info on the second software",A08_round3.json
+lisica/*,lisica/*,A14,Same,Same,High,11.128,2026-10-26T12:35:35.382967Z,2026-10-26T12:35:35.382991Z,29,,A14_round3.json
+locater/*,locater/*,A04,Different,Different,Medium,25.02,2026-11-03T09:25:04.710526Z,2026-11-03T09:25:04.710548Z,14,,A04_round3.json
+locater/*,locater/*,A06,Different,Different,High,93.966,2026-12-23T18:20:36.503858Z,2026-12-23T18:20:36.503881Z,25,"Different purposes, nothing in common except name",A06_round3.json
+locater/*,locater/*,A09,Different,Different,High,35.816,2026-10-08T10:22:56.084765Z,2026-10-08T10:22:56.084787Z,24,,A09_round3.json
+lra/*,lra/*,A02,Different,Different,Medium,180.065,2026-10-13T09:15:51.542312Z,2026-10-13T09:15:51.542335Z,4,As the description in both seems to have different aim and screenshots and authors,A02_round3.json
+lra/*,lra/*,A03,Different,Different,Medium,32.301,2026-10-13T10:15:49.435891Z,2026-10-13T10:15:49.435916Z,5,,A03_round3.json
+lra/*,lra/*,A11,Different,Different,High,88.223,2026-10-26T11:44:55.917153Z,2026-10-26T11:44:55.917176Z,13,,A11_round3.json
+mach2/*,mach2/*,A06,Same,Same,High,24.976,2026-12-23T18:21:03.421430Z,2026-12-23T18:21:03.421452Z,25,Same github repo,A06_round3.json
+mach2/*,mach2/*,A07,Same,Same,High,215.192,2026-10-15T13:02:01.320543Z,2026-10-15T13:02:01.320568Z,7,Same sources (github repo is the same),A07_round3.json
+mach2/*,mach2/*,A08,Same,Same,High,139.336,2026-10-26T07:50:59.321467Z,2026-10-26T07:50:59.321484Z,22,Author of Github repo linked of first software is the same as listed in the second software,A08_round3.json
+mageck/*__pair_2,mageck/*,A01,Same,Same,High,45.865,2026-10-14T08:39:53.974732Z,2026-10-14T08:39:53.974750Z,15,"Same description, same links",A01_round3.json
+mageck/*__pair_2,mageck/*,A04,Same,Same,Medium,67.473,2026-11-03T09:26:14.171558Z,2026-11-03T09:26:14.171579Z,14,,A04_round3.json
+mageck/*__pair_2,mageck/*,A16,Same,Same,High,44.974,2026-11-02T08:48:17.162221Z,2026-11-02T08:48:17.162242Z,26,,A16_round3.json
+magicblast/cmd,magicblast/cmd,A02,Same,Same,Low,3977.358,2026-10-13T10:22:10.555729Z,2026-10-13T10:22:10.555755Z,4,No b info to check same description for now,A02_round3.json
+magicblast/cmd,magicblast/cmd,A13,Unclear,Unclear,Medium,13.841,2026-11-05T15:41:38.972567Z,2026-11-05T15:41:38.972590Z,19,,A13_round3.json
+magicblast/cmd,magicblast/cmd,A16,Unclear,Unclear,High,22.519,2026-11-02T08:48:42.663169Z,2026-11-02T08:48:42.663188Z,26,No links in software B and no description,A16_round3.json
+mapper/cmd,mapper/cmd,A02,Unclear,Unclear,High,266.184,2026-10-13T10:26:38.736644Z,2026-10-13T10:26:38.736665Z,4,No info in B. Not even similar references in description,A02_round3.json
+mapper/cmd,mapper/cmd,A03,Unclear,Unclear,Medium,105.38,2026-10-13T09:55:14.219852Z,2026-10-13T09:55:14.219874Z,5,"The option B, i don't found enough information",A03_round3.json
+mapper/cmd,mapper/cmd,A10,Different,Different,Medium,163.48,2026-10-09T23:30:19.002039Z,2026-10-09T23:30:19.002063Z,28,"The name of Software A is the same as that of Software B, but the description is different, and Software A’s GitHub repository does not mention any of the concepts associated with Software B anywhere. Since we do not have an external link to Software B, we cannot confirm that it is a different piece of software.",A10_round3.json
+metabcombiner/lib,metabcombiner/lib,A01,Same,Same,High,163.616,2026-10-14T08:42:39.656479Z,2026-10-14T08:42:39.656498Z,15,"In B, the issues link in bioconductor leads to the same repo listed in A",A01_round3.json
+metabcombiner/lib,metabcombiner/lib,A05,Same,Same,High,290.078,2026-10-13T15:56:06.654246Z,2026-10-13T15:56:06.654267Z,21,one is a bioconductor recipes,A05_round3.json
+metabcombiner/lib,metabcombiner/lib,A15,Same,Same,High,1138.717,2026-10-25T20:29:22.034569Z,2026-10-25T20:29:22.034590Z,3,,A15_round3.json
+metabolabpy/*,metabolabpy/*,A02,Same,Same,High,234.069,2026-10-13T10:30:34.381372Z,2026-10-13T10:30:34.381399Z,4,"Same author, similar description, same python package link",A02_round3.json
+metabolabpy/*,metabolabpy/*,A11,Same,Same,High,38.483,2026-10-26T11:45:38.180331Z,2026-10-26T11:45:38.180355Z,13,,A11_round3.json
+metabolabpy/*,metabolabpy/*,A14,Same,Same,High,24.286,2026-10-26T12:36:01.357362Z,2026-10-26T12:36:01.357387Z,29,,A14_round3.json
+metaerg/*,metaerg/*,A02,Same,Same,High,88.471,2026-10-13T10:32:04.450077Z,2026-10-13T10:32:04.450100Z,4,Same author and repo linked in both tools,A02_round3.json
+metaerg/*,metaerg/*,A06,Same,Same,High,31.735,2026-12-23T18:21:36.564225Z,2026-12-23T18:21:36.564243Z,25,Same description and same author,A06_round3.json
+metaerg/*,metaerg/*,A12,Same,Same,High,35.724,2026-10-23T16:21:32.086703Z,2026-10-23T16:21:32.086729Z,27,same uses same authors,A12_round3.json
+metageneannotator/cmd,metageneannotator/cmd,A01,Same,Same,Medium,41.893,2026-10-14T08:43:23.365396Z,2026-10-14T08:43:23.365418Z,15,"Although there's not much info in B, the description is the same as in A",A01_round3.json
+metageneannotator/cmd,metageneannotator/cmd,A06,Same,Same,Low,68.001,2026-12-23T18:22:46.788010Z,2026-12-23T18:22:46.788029Z,25,Same description,A06_round3.json
+metageneannotator/cmd,metageneannotator/cmd,A10,Same,Same,Medium,131.549,2026-10-09T23:32:35.727693Z,2026-10-09T23:32:35.727729Z,28,"The name and description of Software A are the same as those of Software B. Since there are no external links in Software B, we cannot be certain that they are the same tool.",A10_round3.json
+metaprism/cmd,metaprism/cmd,A11,Different,Different,High,42.553,2026-10-26T11:46:21.633033Z,2026-10-26T11:46:21.633061Z,13,,A11_round3.json
+metaprism/cmd,metaprism/cmd,A12,Different,Different,Medium,114.518,2026-10-23T16:23:35.072776Z,2026-10-23T16:23:35.072799Z,27,"different authors, similar description but different tools",A12_round3.json
+metaprism/cmd,metaprism/cmd,A15,Different,Different,High,135.274,2026-10-25T20:31:39.142603Z,2026-10-25T20:31:39.142634Z,3,,A15_round3.json
+metaxa/cmd,metaxa/cmd,A04,Same,Same,High,296.839,2026-11-03T09:31:17.293467Z,2026-11-03T09:31:17.293488Z,14,,A04_round3.json
+metaxa/cmd,metaxa/cmd,A13,Same,Same,High,23.183,2026-11-05T15:42:03.106669Z,2026-11-05T15:42:03.106693Z,19,,A13_round3.json
+metaxa/cmd,metaxa/cmd,A14,Same,Same,Medium,44.619,2026-10-26T11:42:30.361901Z,2026-10-26T11:42:30.361925Z,29,,A14_round3.json
+methylsig/*,methylsig/*,A11,Same,Same,High,27.525,2026-10-26T11:46:51.679215Z,2026-10-26T11:46:51.679237Z,13,,A11_round3.json
+methylsig/*,methylsig/*,A15,Same,Same,High,122.14,2026-10-25T20:33:43.331929Z,2026-10-25T20:33:43.331950Z,3,,A15_round3.json
+methylsig/*,methylsig/*,A16,Same,Same,Medium,35.383,2026-11-02T08:49:19.920528Z,2026-11-02T08:49:19.920547Z,26,,A16_round3.json
+miner/*,miner/*,A04,Different,Different,Medium,688.087,2026-11-03T09:42:47.451427Z,2026-11-03T09:42:47.451450Z,14,,A04_round3.json
+miner/*,miner/*,A06,Different,Different,Medium,73.218,2026-12-23T18:24:01.799957Z,2026-12-23T18:24:01.799974Z,25,"Different purpose, no commonalities besides name",A06_round3.json
+miner/*,miner/*,A13,Different,Different,High,42.877,2026-11-05T15:42:49.947721Z,2026-11-05T15:42:49.947745Z,19,,A13_round3.json
+mitohifi/cmd,mitohifi/cmd,A02,Unclear,Unclear,Medium,50.762,2026-10-13T10:32:57.252041Z,2026-10-13T10:32:57.252063Z,4,No B info to contrast. The A link is not working,A02_round3.json
+mitohifi/cmd,mitohifi/cmd,A06,Same,Same,Low,173.091,2026-12-23T18:26:57.541188Z,2026-12-23T18:26:57.541210Z,25,"A repo should same version as B 3.2.2 and uses the same expression as B description. So name, mst recent version and purpose are the same.",A06_round3.json
+mitohifi/cmd,mitohifi/cmd,A09,Unclear,Unclear,High,15.951,2026-10-08T10:23:13.311020Z,2026-10-08T10:23:13.311038Z,24,no links in b,A09_round3.json
+mlst/*,mlst/*,A05,Different,Different,Medium,314.265,2026-10-13T16:01:22.784220Z,2026-10-13T16:01:22.784242Z,21,"different authors, organizations, description",A05_round3.json
+mlst/*,mlst/*,A06,Different,Different,Low,223.157,2026-12-23T18:30:42.897685Z,2026-12-23T18:30:42.897703Z,25,"The name is a technique. A seems to just do the typing, while B scan against a database. No common author or institution or link.",A06_round3.json
+mlst/*,mlst/*,A09,Unclear,Unclear,High,71.32,2026-10-08T10:24:51.266396Z,2026-10-08T10:24:51.266420Z,24,links in A don't work,A09_round3.json
+msfragger/*,msfragger/*,A10,Same,Same,High,317.244,2026-10-09T23:39:22.666774Z,2026-10-09T23:39:22.666796Z,28,"Software A has the same name as Software B, and both serve the same purpose, though they were developed differently. The author of Software A appears in the list of authors for Software B. It is possible to access the same GitHub repository from both tools.",A10_round3.json
+msfragger/*,msfragger/*,A13,Same,Same,High,58.421,2026-11-05T15:43:49.437264Z,2026-11-05T15:43:49.437287Z,19,,A13_round3.json
+msfragger/*,msfragger/*,A16,Different,Different,Medium,47.979,2026-11-02T08:50:09.688462Z,2026-11-02T08:50:09.688480Z,26,,A16_round3.json
+mugsy/cmd,mugsy/cmd,A05,Unclear,Unclear,Medium,100.328,2026-10-13T16:03:04.578060Z,2026-10-13T16:03:04.578083Z,21,"could be the galaxy toolshed for some old one, but unclear...",A05_round3.json
+mugsy/cmd,mugsy/cmd,A07,Same,Same,Medium,53.201,2026-10-15T13:02:56.406422Z,2026-10-15T13:02:56.406444Z,7,Do the same but not enough information to confirm it It seems they are different versions of the same tool,A07_round3.json
+mugsy/cmd,mugsy/cmd,A10,Same,Same,Medium,62.315,2026-10-09T23:40:30.224711Z,2026-10-09T23:40:30.224732Z,28,"The name and description of Software A are the same as those of Software B. However, since Software B does not include an external link, we cannot confirm that they are the same tool.",A10_round3.json
+mulea/*,mulea/*,A01,Same,Same,High,73.061,2026-10-14T08:44:38.109077Z,2026-10-14T08:44:38.109096Z,15,In A web there's a link to B repo,A01_round3.json
+mulea/*,mulea/*,A13,Same,Same,High,21.494,2026-11-05T15:44:12.993551Z,2026-11-05T15:44:12.993572Z,19,,A13_round3.json
+mulea/*,mulea/*,A16,Same,Same,Low,57.886,2026-11-02T08:51:09.477231Z,2026-11-02T08:51:09.477252Z,26,,A16_round3.json
+mvpa/*,mvpa/*,A01,Different,Different,High,118.838,2026-10-14T08:46:42.620544Z,2026-10-14T08:46:42.620565Z,15,"Different descriptions, different repos",A01_round3.json
+mvpa/*,mvpa/*,A08,Different,Different,High,158.586,2026-10-26T07:53:39.254741Z,2026-10-26T07:53:39.254758Z,22,Different purposes,A08_round3.json
+mvpa/*,mvpa/*,A15,Different,Different,High,31.016,2026-10-25T20:34:16.117961Z,2026-10-25T20:34:16.117979Z,3,,A15_round3.json
+obi/*,obi/*,A02,Different,Different,Medium,163.821,2026-10-13T10:35:43.117637Z,2026-10-13T10:35:43.117660Z,4,Different descriptions and linked repos,A02_round3.json
+obi/*,obi/*,A04,Different,Different,Medium,322.361,2026-11-03T09:48:12.520956Z,2026-11-03T09:48:12.520975Z,14,,A04_round3.json
+obi/*,obi/*,A11,Different,Different,High,52.813,2026-10-26T11:47:45.533366Z,2026-10-26T11:47:45.533403Z,13,,A11_round3.json
+omssa/cmd,omssa/cmd,A06,Same,Same,Low,39.163,2026-12-23T18:31:24.175478Z,2026-12-23T18:31:24.175494Z,25,The name comes from the purpose.,A06_round3.json
+omssa/cmd,omssa/cmd,A07,Same,Same,Medium,67.468,2026-10-15T13:04:05.938143Z,2026-10-15T13:04:05.938169Z,7,They seem to be the same but not enough information to confirm 100%,A07_round3.json
+omssa/cmd,omssa/cmd,A08,Same,Same,High,72.453,2026-10-26T07:54:52.880461Z,2026-10-26T07:54:52.880479Z,22,Same paper cited,A08_round3.json
+openms/*,openms/*,A01,Same,Same,High,522.944,2026-10-14T08:55:30.509761Z,2026-10-14T08:55:30.509781Z,15,B git has the link to A web,A01_round3.json
+openms/*,openms/*,A07,Same,Same,High,47.918,2026-10-15T13:04:55.532775Z,2026-10-15T13:04:55.532800Z,7,Same source: https://www.openms.org/,A07_round3.json
+openms/*,openms/*,A13,Same,Same,High,14.721,2026-11-05T15:44:28.675330Z,2026-11-05T15:44:28.675351Z,19,,A13_round3.json
+opensegspim/*,opensegspim/*,A01,Unclear,Unclear,High,68.695,2026-10-14T08:56:44.981527Z,2026-10-14T08:56:44.981549Z,15,"links in B don't work, and the ones in A don't give much info",A01_round3.json
+opensegspim/*,opensegspim/*,A08,Same,Same,High,51.475,2026-10-26T07:55:45.663358Z,2026-10-26T07:55:45.663376Z,22,Same author,A08_round3.json
+opensegspim/*,opensegspim/*,A09,Unclear,Unclear,High,213.387,2026-10-08T10:28:26.474344Z,2026-10-08T10:28:26.474361Z,24,links in b don't work,A09_round3.json
+particlestats/*,particlestats/*,A01,Same,Same,Low,139.94,2026-10-14T08:59:17.316710Z,2026-10-14T08:59:17.316729Z,15,"no link works in B, but based on the author and the description, they could be the same",A01_round3.json
+particlestats/*,particlestats/*,A04,Different,Different,High,29.47,2026-11-03T09:48:44.174649Z,2026-11-03T09:48:44.174667Z,14,,A04_round3.json
+particlestats/*,particlestats/*,A07,Different,Different,High,100.339,2026-10-15T13:06:40.932091Z,2026-10-15T13:06:40.932118Z,7,One is a software and the other is a web server,A07_round3.json
+partition/*,partition/*,A03,Different,Different,Medium,107.449,2026-10-13T09:57:02.780382Z,2026-10-13T09:57:02.780405Z,5,,A03_round3.json
+partition/*,partition/*,A13,Different,Different,High,39.74,2026-11-05T15:45:09.488949Z,2026-11-05T15:45:09.488969Z,19,,A13_round3.json
+partition/*,partition/*,A16,Unclear,Unclear,Medium,85.238,2026-11-02T08:52:38.940830Z,2026-11-02T08:52:38.940849Z,26,No working link in A and not enough description,A16_round3.json
+peakachu/*,peakachu/*,A07,Different,Different,High,158.043,2026-10-15T13:09:20.567790Z,2026-10-15T13:09:20.567813Z,7,"They have different description, authors, github repo and sources",A07_round3.json
+peakachu/*,peakachu/*,A15,Different,Different,High,593.438,2026-10-25T20:44:11.055108Z,2026-10-25T20:44:11.055126Z,3,,A15_round3.json
+peakachu/*,peakachu/*,A16,Different,Different,Medium,65.67,2026-11-02T08:53:46.638829Z,2026-11-02T08:53:46.638846Z,26,,A16_round3.json
+pgap/cmd,pgap/cmd,A06,Same,Same,Low,26.157,2026-12-23T18:31:52.599444Z,2026-12-23T18:31:52.599461Z,25,"Same description, but very short.",A06_round3.json
+pgap/cmd,pgap/cmd,A11,Unclear,Unclear,High,8.58,2026-10-26T11:47:54.901558Z,2026-10-26T11:47:54.901580Z,13,,A11_round3.json
+pgap/cmd,pgap/cmd,A13,Unclear,Unclear,Medium,6.032,2026-11-05T15:45:16.371661Z,2026-11-05T15:45:16.371682Z,19,,A13_round3.json
+phaistos/*,phaistos/*,A03,Same,Same,High,68.174,2026-10-13T09:58:12.164947Z,2026-10-13T09:58:12.164969Z,5,,A03_round3.json
+phaistos/*,phaistos/*,A06,Same,Same,High,28.106,2026-12-23T18:32:22.326567Z,2026-12-23T18:32:22.326587Z,25,Same long description,A06_round3.json
+phaistos/*,phaistos/*,A09,Same,Same,Medium,53.711,2026-10-08T10:29:26.852662Z,2026-10-08T10:29:26.852680Z,24,links in b dont work,A09_round3.json
+phenix/*,phenix/*,A03,Different,Different,High,88.05,2026-10-13T10:17:26.658287Z,2026-10-13T10:17:26.658315Z,5,,A03_round3.json
+phenix/*,phenix/*,A07,Different,Different,High,6.767,2026-10-15T13:10:33.053341Z,2026-10-15T13:10:33.053367Z,7,"They have different description, authors, github repo and sources",A07_round3.json
+phenix/*,phenix/*,A13,Different,Different,High,27.577,2026-11-05T15:45:45.285737Z,2026-11-05T15:45:45.285759Z,19,,A13_round3.json
+pinet/*,pinet/*,A08,Different,Different,High,43.052,2026-10-26T07:56:32.138677Z,2026-10-26T07:56:32.138694Z,22,Different purposes,A08_round3.json
+pinet/*,pinet/*,A13,Different,Different,High,40.545,2026-11-05T15:46:26.770828Z,2026-11-05T15:46:26.770850Z,19,,A13_round3.json
+pinet/*,pinet/*,A14,Different,Different,High,29.404,2026-10-26T11:43:07.455413Z,2026-10-26T11:43:07.455435Z,29,,A14_round3.json
+polystest/*,polystest/*,A02,Same,Same,High,115.947,2026-10-13T10:37:41.044254Z,2026-10-13T10:37:41.044277Z,4,Have same code repo both,A02_round3.json
+polystest/*,polystest/*,A06,Same,Same,High,56.384,2026-12-23T18:33:20.829835Z,2026-12-23T18:33:20.829856Z,25,A repo points to B as the new location of the code,A06_round3.json
+polystest/*,polystest/*,A09,Same,Same,High,90.616,2026-10-08T10:30:59.124886Z,2026-10-08T10:30:59.124904Z,24,,A09_round3.json
+preseq/*,preseq/*,A03,Same,Same,High,166.533,2026-10-13T10:20:20.746828Z,2026-10-13T10:20:20.746854Z,5,,A03_round3.json
+preseq/*,preseq/*,A05,Same,Same,High,238.932,2026-10-13T16:07:05.273858Z,2026-10-13T16:07:05.273881Z,21,same repo,A05_round3.json
+preseq/*,preseq/*,A15,Same,Same,High,45.241,2026-10-25T20:44:57.711924Z,2026-10-25T20:44:57.711941Z,3,,A15_round3.json
+prinseq/*,prinseq/*,A07,Same,Same,High,58.668,2026-10-15T13:11:33.371281Z,2026-10-15T13:11:33.371305Z,7,Same source: https://prinseq.sourceforge.net/,A07_round3.json
+prinseq/*,prinseq/*,A08,Same,Same,High,71.502,2026-10-26T07:57:44.998904Z,2026-10-26T07:57:44.998922Z,22,Same sourceforge link in both softwares,A08_round3.json
+prinseq/*,prinseq/*,A16,Same,Same,Medium,41.389,2026-11-02T08:54:29.758444Z,2026-11-02T08:54:29.758463Z,26,,A16_round3.json
+probe/*,probe/*,A01,Different,Different,Low,223.061,2026-10-14T09:03:02.598231Z,2026-10-14T09:03:02.598253Z,15,"no working links in A, but based on authors and description, its not the same",A01_round3.json
+probe/*,probe/*,A14,Unclear,Unclear,Medium,588.313,2026-10-26T11:53:00.814552Z,2026-10-26T11:53:00.814580Z,29,,A14_round3.json
+probe/*,probe/*,A15,Different,Different,High,154.433,2026-10-25T20:47:33.357410Z,2026-10-25T20:47:33.357429Z,3,,A15_round3.json
+prompt/*,prompt/*,A05,Different,Different,Low,170.223,2026-10-13T16:09:59.555367Z,2026-10-13T16:09:59.555387Z,21,,A05_round3.json
+prompt/*,prompt/*,A06,Different,Different,Medium,70.996,2026-12-23T18:34:33.540348Z,2026-12-23T18:34:33.540368Z,25,Different purpose and description. No other commonalities.,A06_round3.json
+prompt/*,prompt/*,A16,Unclear,Unclear,Medium,75.396,2026-11-02T08:55:46.748227Z,2026-11-02T08:55:46.748247Z,26,No working links in software B,A16_round3.json
+protege/*,protege/*,A03,Same,Same,Medium,189.622,2026-10-13T10:23:53.812812Z,2026-10-13T10:23:53.812834Z,5,,A03_round3.json
+protege/*,protege/*,A10,Same,Same,High,257.732,2026-10-09T23:44:52.877805Z,2026-10-09T23:44:52.877832Z,28,"The name and description of Software A are the same as those of Software B. Although it is not possible to directly link the two tools, Jennifer Vendetti is listed as the contact person for Software A (https://sourceforge.net/projects/protege) and as a contributor on the Software B website (http://protege.stanford.edu/).",A10_round3.json
+protege/*,protege/*,A11,Different,Different,Medium,63.058,2026-10-26T11:48:58.987198Z,2026-10-26T11:48:58.987220Z,13,,A11_round3.json
+proteus/*,proteus/*,A03,Unclear,Unclear,Medium,70.92,2026-10-13T10:25:06.006346Z,2026-10-13T10:25:06.006365Z,5,,A03_round3.json
+proteus/*,proteus/*,A10,Different,Different,Medium,208.279,2026-10-09T23:48:32.410511Z,2026-10-09T23:48:32.410530Z,28,"The name and description of Software A differ from those of Software B. The authors listed in the download links and previews for both pieces of software are different. However, since none of the external links in Software A work, we cannot confirm that they are different pieces of software.",A10_round3.json
+proteus/*,proteus/*,A14,Different,Different,Low,60.701,2026-10-26T11:54:18.670209Z,2026-10-26T11:54:18.670233Z,29,,A14_round3.json
+psortb/cmd,psortb/cmd,A04,Same,Same,Medium,185.815,2026-11-03T09:51:51.654787Z,2026-11-03T09:51:51.654806Z,14,,A04_round3.json
+psortb/cmd,psortb/cmd,A07,Same,Same,Medium,79.282,2026-10-15T13:12:54.134547Z,2026-10-15T13:12:54.134570Z,7,Not enough information,A07_round3.json
+psortb/cmd,psortb/cmd,A10,Same,Same,High,280.481,2026-10-09T23:53:18.890929Z,2026-10-09T23:53:18.890950Z,28,"The name and description of Software A are the same as those of Software B, but Software A is at a different stage of development. Software B's documentation refers to the Software A website (http://www.psort.org/psortb/).",A10_round3.json
+pssr/*,pssr/*,A02,Different,Different,High,45.239,2026-10-13T10:39:32.929243Z,2026-10-13T10:39:32.929265Z,4,Different repos and readmes,A02_round3.json
+pssr/*,pssr/*,A05,Different,Different,High,22.158,2026-10-13T16:10:23.120111Z,2026-10-13T16:10:23.120133Z,21,,A05_round3.json
+pssr/*,pssr/*,A09,Different,Different,High,103.175,2026-10-08T10:33:04.992773Z,2026-10-08T10:33:04.992791Z,24,different repo,A09_round3.json
+pyrad/*,pyrad/*,A04,Same,Same,Medium,73.055,2026-11-03T09:53:06.852025Z,2026-11-03T09:53:06.852043Z,14,,A04_round3.json
+pyrad/*,pyrad/*,A13,Same,Same,High,114.435,2026-11-05T15:48:23.239286Z,2026-11-05T15:48:23.239313Z,19,,A13_round3.json
+pyrad/*,pyrad/*,A14,Same,Same,High,13.043,2026-10-26T11:53:16.209671Z,2026-10-26T11:53:16.209699Z,29,,A14_round3.json
+pyrx/*,pyrx/*,A05,Same,Same,High,67.886,2026-10-13T16:11:32.334167Z,2026-10-13T16:11:32.334190Z,21,,A05_round3.json
+pyrx/*,pyrx/*,A10,Same,Same,High,79.744,2026-10-09T23:54:47.466640Z,2026-10-09T23:54:47.466663Z,28,"The name and description of Software A are the same as those of Software B, but they are at different stages of development. Both tools share the same website.",A10_round3.json
+pyrx/*,pyrx/*,A14,Same,Same,High,15.157,2026-10-26T11:54:36.639339Z,2026-10-26T11:54:36.639359Z,29,,A14_round3.json
+pysces/*,pysces/*,A05,Same,Same,High,43.168,2026-10-13T16:12:17.260572Z,2026-10-13T16:12:17.260592Z,21,,A05_round3.json
+pysces/*,pysces/*,A09,Different,Different,High,52.076,2026-10-08T10:34:01.162760Z,2026-10-08T10:34:01.162780Z,24,version 1.2.1 and 1.2.2,A09_round3.json
+pysces/*,pysces/*,A12,Same,Same,High,31.884,2026-10-23T16:24:11.428407Z,2026-10-23T16:24:11.428434Z,27,,A12_round3.json
+qsar/*,qsar/*,A03,Unclear,Unclear,High,207.769,2026-10-13T10:28:36.669445Z,2026-10-13T10:28:36.669474Z,5,,A03_round3.json
+qsar/*,qsar/*,A07,Different,Different,Medium,77.437,2026-10-15T13:14:13.253077Z,2026-10-15T13:14:13.253099Z,7,Not enough information,A07_round3.json
+qsar/*,qsar/*,A13,Different,Different,High,24.776,2026-11-05T15:48:48.954478Z,2026-11-05T15:48:48.954505Z,19,,A13_round3.json
+quicksnp/*,quicksnp/*,A02,Unclear,Unclear,Medium,144.231,2026-10-13T10:41:59.124437Z,2026-10-13T10:41:59.124459Z,4,The A link is not working. Seems different by the description at least slightly different aim.,A02_round3.json
+quicksnp/*,quicksnp/*,A06,Different,Different,Medium,76.043,2026-12-23T18:35:51.220064Z,2026-12-23T18:35:51.220084Z,25,Different purpose. The name comes from the kind of data they both handle.,A06_round3.json
+quicksnp/*,quicksnp/*,A09,Different,Different,Low,37.279,2026-10-08T10:34:42.477702Z,2026-10-08T10:34:42.477720Z,24,links in A don't work,A09_round3.json
+repeatfinder/*,repeatfinder/*,A02,Different,Different,Medium,843.937,2026-10-13T10:56:04.798492Z,2026-10-13T10:56:04.798516Z,4,A links has no helpful info to contrast seems different from description and screenshots found,A02_round3.json
+repeatfinder/*,repeatfinder/*,A05,Different,Different,Medium,140.557,2026-10-13T16:14:39.295256Z,2026-10-13T16:14:39.295276Z,21,,A05_round3.json
+repeatfinder/*,repeatfinder/*,A13,Same,Same,Medium,59.295,2026-11-05T15:49:49.104825Z,2026-11-05T15:49:49.104846Z,19,,A13_round3.json
+ribopicker/*__pair_1,ribopicker/*,A05,Unclear,Unclear,Medium,111.201,2026-10-13T16:16:32.356578Z,2026-10-13T16:16:32.356596Z,21,,A05_round3.json
+ribopicker/*__pair_1,ribopicker/*,A10,Same,Same,Medium,56.742,2026-10-09T23:55:49.247501Z,2026-10-09T23:55:49.247523Z,28,"The name and description of Software A are the same as those of Software B. However, since Software B does not include an external link, we cannot confirm that they are the same tool.",A10_round3.json
+ribopicker/*__pair_1,ribopicker/*,A16,Unclear,Unclear,Medium,13.983,2026-11-02T08:56:02.469144Z,2026-11-02T08:56:02.469168Z,26,No links in software B,A16_round3.json
+rmap/*__pair_2,rmap/*,A02,Different,Different,Medium,366.543,2026-10-13T11:02:13.164572Z,2026-10-13T11:02:13.164599Z,4,Different output from both. Different page origin and authors,A02_round3.json
+rmap/*__pair_2,rmap/*,A08,Different,Different,High,37.967,2026-10-26T07:58:24.840608Z,2026-10-26T07:58:24.840642Z,22,Different purposes,A08_round3.json
+rmap/*__pair_2,rmap/*,A10,Different,Different,High,142.349,2026-10-09T23:58:15.565455Z,2026-10-09T23:58:15.565476Z,28,The name and description of Software A differ from those of Software B. The authors listed in the download links and previews for both pieces of software are different. The websites for these tools are also very different.,A10_round3.json
+rnaspace/*,rnaspace/*,A01,Same,Same,High,56.038,2026-10-14T09:04:02.694199Z,2026-10-14T09:04:02.694219Z,15,A web has a link to B webs,A01_round3.json
+rnaspace/*,rnaspace/*,A06,Same,Same,High,63.926,2026-12-23T18:36:56.270091Z,2026-12-23T18:36:56.270108Z,25,A link contains the same info as description in B and points to web in B.,A06_round3.json
+rnaspace/*,rnaspace/*,A14,Same,Same,Medium,37.787,2026-10-26T11:55:17.767835Z,2026-10-26T11:55:17.767858Z,29,,A14_round3.json
+sbw/*,sbw/*,A04,Same,Same,Medium,98.706,2026-11-03T09:54:47.197163Z,2026-11-03T09:54:47.197185Z,14,,A04_round3.json
+sbw/*,sbw/*,A05,Same,Same,High,408.789,2026-10-13T16:23:22.232470Z,2026-10-13T16:23:22.232490Z,21,same site,A05_round3.json
+sbw/*,sbw/*,A13,Same,Same,High,16.022,2026-11-05T15:50:06.091794Z,2026-11-05T15:50:06.091819Z,19,,A13_round3.json
+scclassifr/*,scclassifr/*,A03,Same,Same,Medium,34.211,2026-10-13T10:29:12.004724Z,2026-10-13T10:29:12.004776Z,5,,A03_round3.json
+scclassifr/*,scclassifr/*,A08,Same,Same,High,40.608,2026-10-26T07:59:06.690640Z,2026-10-26T07:59:06.690658Z,22,Same purpose an author,A08_round3.json
+scclassifr/*,scclassifr/*,A15,Same,Same,High,59.707,2026-10-25T20:55:50.634139Z,2026-10-25T20:55:50.634158Z,3,,A15_round3.json
+scds/*,scds/*,A02,Different,Different,Medium,5282.655,2026-10-13T12:30:18.200341Z,2026-10-13T12:30:18.200362Z,4,Seems different aim by description. Point different code repos,A02_round3.json
+scds/*,scds/*,A09,Same,Same,Low,100.375,2026-10-08T10:36:29.573429Z,2026-10-08T10:36:29.573452Z,24,,A09_round3.json
+scds/*,scds/*,A15,Same,Same,High,102.928,2026-10-25T20:57:37.141045Z,2026-10-25T20:57:37.141067Z,3,,A15_round3.json
+scicnv/*,scicnv/*,A07,Same,Same,Low,331.689,2026-10-15T13:19:46.852707Z,2026-10-15T13:19:46.852731Z,7,Same author,A07_round3.json
+scicnv/*,scicnv/*,A08,Same,Same,High,39.591,2026-10-26T07:59:48.699328Z,2026-10-26T07:59:48.699348Z,22,Same author and purpose,A08_round3.json
+scicnv/*,scicnv/*,A13,Same,Same,High,49.33,2026-11-05T15:50:58.124666Z,2026-11-05T15:50:58.124692Z,19,,A13_round3.json
+seas/*,seas/*,A07,Different,Different,Medium,58.294,2026-10-15T13:20:49.773012Z,2026-10-15T13:20:49.773036Z,7,Different author and description,A07_round3.json
+seas/*,seas/*,A13,Unclear,Unclear,Medium,52.887,2026-11-05T15:51:52.051974Z,2026-11-05T15:51:52.052014Z,19,,A13_round3.json
+seas/*,seas/*,A14,Different,Different,Medium,82.504,2026-10-26T11:33:17.237042Z,2026-10-26T11:33:17.237064Z,29,,A14_round3.json
+selenoprofiles/*,selenoprofiles/*,A07,Same,Same,Medium,321.411,2026-10-15T13:26:13.478516Z,2026-10-15T13:26:13.478541Z,7,"Same author. It seems to be the same tool, bit different versions",A07_round3.json
+selenoprofiles/*,selenoprofiles/*,A09,Different,Different,High,98.648,2026-10-08T10:38:20.417210Z,2026-10-08T10:38:20.417228Z,24,different versions,A09_round3.json
+selenoprofiles/*,selenoprofiles/*,A12,Same,Same,High,27.072,2026-10-23T16:24:40.876554Z,2026-10-23T16:24:40.876584Z,27,,A12_round3.json
+sequoia/*,sequoia/*,A10,Same,Same,High,199.20999999999998,2026-10-10T00:01:02.689281Z,2026-10-10T00:04:11.125555Z,28,The name and description of Software A are different from those of Software B. The authors listed in the download links and previews for both pieces of software are different. The GitHub repositories are also different.,A10_round3.json
+sequoia/*,sequoia/*,A15,Different,Different,High,58.469,2026-10-25T20:58:37.956979Z,2026-10-25T20:58:37.956999Z,3,,A15_round3.json
+sequoia/*,sequoia/*,A16,Different,Different,Low,87.722,2026-11-02T08:57:46.292720Z,2026-11-02T08:57:46.292743Z,26,,A16_round3.json
+shapeit/cmd,shapeit/cmd,A02,Different,Different,Low,206.674,2026-10-13T12:33:47.053721Z,2026-10-13T12:33:47.053742Z,4,Seem different by description . B has few context to search,A02_round3.json
+shapeit/cmd,shapeit/cmd,A05,Different,Different,Medium,85977.215,2026-10-14T16:16:22.727051Z,2026-10-14T16:16:22.727070Z,21,,A05_round3.json
+shapeit/cmd,shapeit/cmd,A15,Different,Different,High,132.677,2026-10-25T21:00:53.780294Z,2026-10-25T21:00:53.780314Z,3,,A15_round3.json
+smtrackr/*,smtrackr/*,A01,Same,Same,High,228.392,2026-10-14T09:07:54.640508Z,2026-10-14T09:07:54.640528Z,15,from A web you reach B git,A01_round3.json
+smtrackr/*,smtrackr/*,A08,Same,Same,High,40.5,2026-10-26T08:00:31.027985Z,2026-10-26T08:00:31.028005Z,22,Same author and purpose,A08_round3.json
+smtrackr/*,smtrackr/*,A14,Same,Same,High,35.55,2026-10-26T11:31:52.216283Z,2026-10-26T11:31:52.216301Z,29,,A14_round3.json
+snostrip/*,snostrip/*,A03,Unclear,Unclear,Medium,117.591,2026-10-13T10:31:12.646250Z,2026-10-13T10:31:12.646273Z,5,,A03_round3.json
+snostrip/*,snostrip/*,A12,Same,Same,High,16.816,2026-10-23T16:24:59.074239Z,2026-10-23T16:24:59.074269Z,27,,A12_round3.json
+snostrip/*,snostrip/*,A14,Same,Same,High,44.154,2026-10-26T11:34:04.194489Z,2026-10-26T11:34:04.194513Z,29,,A14_round3.json
+snvmix/cmd,snvmix/cmd,A01,Unclear,Unclear,High,19.273,2026-10-14T09:08:16.487109Z,2026-10-14T09:08:16.487127Z,15,not enough info in B,A01_round3.json
+snvmix/cmd,snvmix/cmd,A09,Unclear,Unclear,High,27.284,2026-10-08T10:38:50.501990Z,2026-10-08T10:38:50.502009Z,24,no links in b,A09_round3.json
+snvmix/cmd,snvmix/cmd,A12,Unclear,Unclear,High,35.812,2026-10-23T16:25:36.157953Z,2026-10-23T16:25:36.157978Z,27,no links on the second annotation,A12_round3.json
+soapaligner/cmd,soapaligner/cmd,A01,Same,Same,High,86.002,2026-10-14T09:10:42.088005Z,2026-10-14T09:10:42.088026Z,15,the web is the same,A01_round3.json
+soapaligner/cmd,soapaligner/cmd,A08,Same,Same,High,87.231,2026-10-26T08:19:43.253051Z,2026-10-26T08:19:43.253069Z,22,Same purpose and links,A08_round3.json
+soapaligner/cmd,soapaligner/cmd,A09,Same,Same,High,43.288,2026-10-08T10:39:35.096007Z,2026-10-08T10:39:35.096023Z,24,same links but they don't work,A09_round3.json
+spark/*__pair_2,spark/*,A03,Unclear,Unclear,Medium,130.877,2026-10-13T10:33:25.292594Z,2026-10-13T10:33:25.292641Z,5,,A03_round3.json
+spark/*__pair_2,spark/*,A04,Different,Different,Medium,43.842,2026-11-03T09:55:33.208236Z,2026-11-03T09:55:33.208257Z,14,,A04_round3.json
+spark/*__pair_2,spark/*,A14,Different,Different,Medium,81.121,2026-10-26T11:35:27.679524Z,2026-10-26T11:35:27.679553Z,29,,A14_round3.json
+sparql/*,sparql/*,A02,Unclear,Unclear,High,34.568,2026-10-13T12:34:23.434917Z,2026-10-13T12:34:23.434943Z,4,No info to search,A02_round3.json
+sparql/*,sparql/*,A04,Unclear,Unclear,High,36.657,2026-11-03T09:56:12.429796Z,2026-11-03T09:56:12.429814Z,14,,A04_round3.json
+sparql/*,sparql/*,A06,Unclear,Unclear,Low,18.032,2026-12-23T18:37:15.463414Z,2026-12-23T18:37:15.463433Z,25,Almost no info,A06_round3.json
+spatialproteomics/*,spatialproteomics/*,A10,Different,Different,High,145.475,2026-10-10T00:04:28.839072Z,2026-10-10T00:04:28.839092Z,28,The name and description of Software A are different from those of Software B. The authors listed in the download links and previews for both pieces of software are different. The GitHub repositories are also different.,A10_round3.json
+spatialproteomics/*,spatialproteomics/*,A12,Different,Different,High,67.779,2026-10-23T16:26:47.599794Z,2026-10-23T16:26:47.599814Z,27,"different authors, different descriptions",A12_round3.json
+spatialproteomics/*,spatialproteomics/*,A13,Different,Different,High,59.962,2026-11-05T15:52:52.923559Z,2026-11-05T15:52:52.923583Z,19,,A13_round3.json
+spotlight/*,spotlight/*,A11,Different,Different,Low,38.556,2026-10-26T11:49:38.464283Z,2026-10-26T11:49:38.464305Z,13,cannot check both references,A11_round3.json
+spotlight/*,spotlight/*,A14,Unclear,Unclear,Medium,60.574,2026-10-26T11:36:31.016959Z,2026-10-26T11:36:31.016978Z,29,,A14_round3.json
+spotlight/*,spotlight/*,A15,Different,Different,High,108.773,2026-10-25T21:02:44.019560Z,2026-10-25T21:02:44.019579Z,3,,A15_round3.json
+stellar/cmd,stellar/cmd,A03,Same,Same,Medium,84.291,2026-10-13T10:34:51.436861Z,2026-10-13T10:34:51.436883Z,5,,A03_round3.json
+stellar/cmd,stellar/cmd,A11,Same,Same,High,21.541,2026-10-26T11:50:01.109442Z,2026-10-26T11:50:01.109464Z,13,,A11_round3.json
+stellar/cmd,stellar/cmd,A12,Same,Same,High,28.295,2026-10-23T16:27:17.153937Z,2026-10-23T16:27:17.153962Z,27,,A12_round3.json
+stream/*,stream/*,A02,Different,Different,Medium,149.536,2026-10-13T12:36:54.894434Z,2026-10-13T12:36:54.894458Z,4,The A has no data to check link broken. But from the description seems different. Different authors also,A02_round3.json
+stream/*,stream/*,A13,Different,Different,High,43.61,2026-11-05T15:53:37.494369Z,2026-11-05T15:53:37.494398Z,19,,A13_round3.json
+stream/*,stream/*,A16,Different,Different,Low,65.818,2026-11-02T08:58:53.741974Z,2026-11-02T08:58:53.741994Z,26,No more available links in software A,A16_round3.json
+tacs/*,tacs/*,A02,Different,Different,Medium,258.515,2026-10-13T12:41:15.084987Z,2026-10-13T12:41:15.085008Z,4,"Very different description, different authors",A02_round3.json
+tacs/*,tacs/*,A08,Different,Different,High,24.739,2026-10-26T08:20:09.059040Z,2026-10-26T08:20:09.059057Z,22,Different purposes,A08_round3.json
+tacs/*,tacs/*,A09,Different,Different,High,52.799,2026-10-08T10:40:31.193062Z,2026-10-08T10:40:31.193082Z,24,,A09_round3.json
+tadbit/*,tadbit/*,A07,Same,Same,High,82.727,2026-10-15T13:27:38.187929Z,2026-10-15T13:27:38.187951Z,7,Same github repo: https://github.com/3DGenomes/TADbit,A07_round3.json
+tadbit/*,tadbit/*,A10,Same,Same,High,154.329,2026-10-10T00:07:17.935989Z,2026-10-10T00:07:17.936012Z,28,The name and description of Software A are the same as those of Software B. The author of Software A appears on the list of authors for Software B. Both tools share the same branding.,A10_round3.json
+tadbit/*,tadbit/*,A11,Same,Same,High,27.998,2026-10-26T11:50:30.931129Z,2026-10-26T11:50:30.931153Z,13,,A11_round3.json
+tagger/*,tagger/*,A12,Different,Different,High,47.951,2026-10-23T16:28:07.028504Z,2026-10-23T16:28:07.028531Z,27,,A12_round3.json
+tagger/*,tagger/*,A14,Different,Different,Low,735.204,2026-10-26T11:22:19.872178Z,2026-10-26T11:22:19.872203Z,29,,A14_round3.json
+tagger/*,tagger/*,A15,Different,Different,High,62.795,2026-10-25T21:03:48.147938Z,2026-10-25T21:03:48.147957Z,3,,A15_round3.json
+telescope/*,telescope/*,A01,Different,Different,High,68.666,2026-10-14T09:11:54.508961Z,2026-10-14T09:11:54.508983Z,15,"Different description, different repos",A01_round3.json
+telescope/*,telescope/*,A07,Different,Different,High,149.35,2026-10-15T13:30:09.868670Z,2026-10-15T13:30:09.868706Z,7,"Different author, description, sources and github repos",A07_round3.json
+telescope/*,telescope/*,A12,Different,Different,High,29.679,2026-10-23T16:28:40.770994Z,2026-10-23T16:28:40.771017Z,27,,A12_round3.json
+topas/*,topas/*,A11,Different,Different,High,28.095,2026-10-26T11:51:01.948550Z,2026-10-26T11:51:01.948573Z,13,,A11_round3.json
+topas/*,topas/*,A12,Different,Different,High,17.074,2026-10-23T16:29:00.178329Z,2026-10-23T16:29:00.178355Z,27,,A12_round3.json
+topas/*,topas/*,A16,Different,Different,Medium,133.465,2026-11-02T09:01:08.363459Z,2026-11-02T09:01:08.363480Z,26,,A16_round3.json
+trace/*,trace/*,A10,Different,Different,High,152.122,2026-10-10T00:09:55.191752Z,2026-10-10T00:09:55.191775Z,28,The name and description of Software A are different from those of Software B. The authors listed in the download links and previews for both pieces of software are different. The authors are also different.,A10_round3.json
+trace/*,trace/*,A13,Different,Different,High,16.445,2026-11-05T15:53:55.317066Z,2026-11-05T15:53:55.317089Z,19,,A13_round3.json
+trace/*,trace/*,A16,Different,Different,Low,63.794,2026-11-02T09:02:13.383998Z,2026-11-02T09:02:13.384017Z,26,,A16_round3.json
+treemix/cmd,treemix/cmd,A01,Same,Same,Medium,62.833,2026-10-14T09:12:59.004330Z,2026-10-14T09:12:59.004351Z,15,"although the bitbucket links dont work, they are the same in both",A01_round3.json
+treemix/cmd,treemix/cmd,A15,Same,Same,High,112.195,2026-10-25T21:08:37.281362Z,2026-10-25T21:08:37.281382Z,3,,A15_round3.json
+treemix/cmd,treemix/cmd,A16,Unclear,Unclear,Medium,34.007,2026-11-02T09:02:58.071013Z,2026-11-02T09:02:58.071034Z,26,404 resource not found,A16_round3.json
+trnascanse/*,trnascanse/*,A05,Same,Same,High,91.144,2026-10-14T16:17:55.132423Z,2026-10-14T16:17:55.132442Z,21,,A05_round3.json
+trnascanse/*,trnascanse/*,A08,Same,Same,High,55.102,2026-10-26T08:21:05.448400Z,2026-10-26T08:21:05.448418Z,22,Same purpose and author,A08_round3.json
+trnascanse/*,trnascanse/*,A16,Same,Same,Medium,20.595,2026-11-02T09:03:21.030296Z,2026-11-02T09:03:21.030316Z,26,,A16_round3.json
+tssv/*,tssv/*,A05,Same,Same,High,118.5,2026-10-14T16:19:55.475858Z,2026-10-14T16:19:55.475878Z,21,1 description is a copy of 2nd github description,A05_round3.json
+tssv/*,tssv/*,A14,Same,Same,High,250.244,2026-10-26T11:26:58.196340Z,2026-10-26T11:26:58.196360Z,29,,A14_round3.json
+tssv/*,tssv/*,A16,Unclear,Unclear,Medium,53.606,2026-11-02T09:04:16.830184Z,2026-11-02T09:04:16.830204Z,26,No available links in software A,A16_round3.json
+ucscmaffetch/cmd,ucscmaffetch/cmd,A03,Unclear,Unclear,High,45.879,2026-10-13T10:35:39.221753Z,2026-10-13T10:35:39.221782Z,5,The option B don't have enough information,A03_round3.json
+ucscmaffetch/cmd,ucscmaffetch/cmd,A09,Unclear,Unclear,High,20.442,2026-10-08T10:40:53.402442Z,2026-10-08T10:40:53.402462Z,24,not enough info in b,A09_round3.json
+ucscmaffetch/cmd,ucscmaffetch/cmd,A15,Same,Same,High,62.961,2026-10-25T21:09:42.713784Z,2026-10-25T21:09:42.713801Z,3,,A15_round3.json
+ulysses/*,ulysses/*,A03,Unclear,Unclear,Medium,134.725,2026-10-13T10:37:57.191895Z,2026-10-13T10:37:57.191922Z,5,,A03_round3.json
+ulysses/*,ulysses/*,A07,Different,Different,High,147.789,2026-10-15T13:32:39.273479Z,2026-10-15T13:32:39.273505Z,7,They do different things,A07_round3.json
+ulysses/*,ulysses/*,A09,Different,Different,High,24.748,2026-10-08T10:41:20.522639Z,2026-10-08T10:41:20.522664Z,24,,A09_round3.json
+vespa/*,vespa/*,A08,Different,Different,High,29.835,2026-10-26T08:21:36.519055Z,2026-10-26T08:21:36.519072Z,22,Different purposes,A08_round3.json
+vespa/*,vespa/*,A11,Unclear,Unclear,Low,480.603,2026-10-26T11:59:03.814564Z,2026-10-26T11:59:03.814594Z,13,cannot check both references,A11_round3.json
+vespa/*,vespa/*,A13,Different,Different,High,56.236,2026-11-05T15:54:52.991891Z,2026-11-05T15:54:52.991914Z,19,,A13_round3.json
+viguno/*,viguno/*,A03,Same,Same,Low,47.581,2026-10-13T10:38:46.059842Z,2026-10-13T10:38:46.059876Z,5,Have the same links,A03_round3.json
+viguno/*,viguno/*,A05,Same,Same,Medium,256.211,2026-10-14T16:24:13.031992Z,2026-10-14T16:24:13.032012Z,21,first was a REMOVED repo of one of 2nd authors,A05_round3.json
+viguno/*,viguno/*,A07,Different,Different,High,118.779,2026-10-15T13:34:40.008372Z,2026-10-15T13:34:40.008394Z,7,They do different things,A07_round3.json
+virgo/*,virgo/*,A02,Different,Different,Medium,125.5,2026-10-13T12:43:23.435475Z,2026-10-13T12:43:23.435495Z,4,The description aims different tools. A link is broken.,A02_round3.json
+virgo/*,virgo/*,A09,Different,Different,Medium,55.87,2026-10-08T10:42:22.768631Z,2026-10-08T10:42:22.768651Z,24,,A09_round3.json
+virgo/*,virgo/*,A10,Different,Different,High,29.274,2026-10-10T00:12:31.730893Z,2026-10-10T00:12:31.730916Z,28,The name and description of Software A are different from those of Software B. The authors listed in the download links and previews for both pieces of software are different.  The authors are also different.,A10_round3.json
+virulign/*__pair_2,virulign/*,A04,Unclear,Unclear,High,73.101,2026-11-03T09:57:27.062105Z,2026-11-03T09:57:27.062140Z,14,,A04_round3.json
+virulign/*__pair_2,virulign/*,A08,Unclear,Unclear,High,22.149,2026-10-26T08:21:59.742705Z,2026-10-26T08:21:59.742723Z,22,Insufficient information on second software,A08_round3.json
+virulign/*__pair_2,virulign/*,A09,Unclear,Unclear,High,23.809,2026-10-08T10:42:48.137627Z,2026-10-08T10:42:48.137647Z,24,not enough info in b,A09_round3.json
+vplg/*,vplg/*,A04,Different,Different,Medium,20.79,2026-11-03T09:57:49.370196Z,2026-11-03T09:57:49.370215Z,14,,A04_round3.json
+vplg/*,vplg/*,A14,Same,Same,High,147.632,2026-10-26T11:29:31.721866Z,2026-10-26T11:29:31.721885Z,29,,A14_round3.json
+vplg/*,vplg/*,A15,Same,Same,High,135.602,2026-10-25T21:11:59.826891Z,2026-10-25T21:11:59.826909Z,3,,A15_round3.json
+wasp/*,wasp/*,A12,Different,Different,Medium,25.572,2026-10-23T16:29:28.516682Z,2026-10-23T16:29:28.516710Z,27,,A12_round3.json
+wasp/*,wasp/*,A15,Different,Different,High,130.23,2026-10-25T21:14:11.791773Z,2026-10-25T21:14:11.791793Z,3,,A15_round3.json
+wasp/*,wasp/*,A16,Unclear,Unclear,Medium,34.575,2026-11-02T09:04:56.209127Z,2026-11-02T09:04:56.209148Z,26,404 not found,A16_round3.json
+wattos/*,wattos/*,A09,Same,Same,High,109.961,2026-10-08T10:44:39.271208Z,2026-10-08T10:44:39.271227Z,24,,A09_round3.json
+wattos/*,wattos/*,A14,Same,Same,High,11.1,2026-10-26T11:29:50.397920Z,2026-10-26T11:29:50.397942Z,29,,A14_round3.json
+wattos/*,wattos/*,A16,Unclear,Unclear,Low,66.604,2026-11-02T09:06:03.885134Z,2026-11-02T09:06:03.885152Z,26,Not enough information,A16_round3.json
+wgd/*,wgd/*,A04,Different,Different,Medium,268.731,2026-11-03T10:02:20.852389Z,2026-11-03T10:02:20.852408Z,14,,A04_round3.json
+wgd/*,wgd/*,A05,Different,Different,High,98.204,2026-10-14T16:25:53.476038Z,2026-10-14T16:25:53.476059Z,21,Two different versions of the tool. the second is an actual that should be used.,A05_round3.json
+wgd/*,wgd/*,A11,Same,Same,High,30.474,2026-10-26T11:59:35.251716Z,2026-10-26T11:59:35.251738Z,13,,A11_round3.json
+wham/*,wham/*,A05,Different,Different,High,62.835,2026-10-14T16:26:58.086704Z,2026-10-14T16:26:58.086724Z,21,"different function, people.",A05_round3.json
+wham/*,wham/*,A12,Different,Different,High,11.694,2026-10-23T16:29:42.222430Z,2026-10-23T16:29:42.222456Z,27,,A12_round3.json
+wham/*,wham/*,A14,Different,Different,Medium,79.013,2026-10-26T11:31:11.923305Z,2026-10-26T11:31:11.923325Z,29,,A14_round3.json

@@ -50,7 +50,6 @@ gapfiller/*,1,0,0,1,True
 gendb/*,1,0,0,1,True
 genedb/*,1,0,0,1,True
 genocad/*,1,0,0,1,True
-genometools/*,1,0,0,1,True
 gepard/*,1,0,0,1,True
 greylag/*,1,0,0,1,True
 gsnap/cmd,1,0,0,1,True
@@ -67,7 +66,6 @@ jaga/*,1,0,0,1,True
 jvenn/cmd,1,0,0,1,True
 kmerfinder/cmd,1,0,0,1,True
 ksnp/*,1,0,0,1,True
-liftover/*,1,0,0,1,True
 lipidwrapper/*,1,0,0,1,True
 mapper/cmd,1,0,0,1,True
 mapsembler2/cmd,1,0,0,1,True
@@ -107,7 +105,6 @@ pocketdepth/*,1,0,0,1,True
 posa/*,1,0,0,1,True
 prada/*,1,0,0,1,True
 predictor/*,1,0,0,1,True
-prince/*,1,0,0,1,True
 protege/*,1,0,0,1,True
 proteomiqonlabeledproteinquantification/cmd,1,0,0,1,True
 proteomiqonlabelfreeproteinquantification/cmd,1,0,0,1,True
@@ -150,7 +147,6 @@ snpsandgo/*,1,0,0,1,True
 soapsv/*,1,0,0,1,True
 sparql/*,1,0,0,1,True
 spotlight/*,1,0,0,1,True
-spring/*,1,0,0,1,True
 srprism/*,1,0,0,1,True
 sshmm/cmd,1,0,0,1,True
 stream/*,1,0,0,1,True
@@ -194,7 +190,6 @@ acid/*,1,0,1,0,False
 acms/cmd,1,1,0,0,False
 acpype/*,1,1,0,0,False
 acre/*,1,0,1,0,False
-adam/*,2,0,2,0,False
 adapterremoval/*,1,0,1,0,False
 adjustpkl/*,1,1,0,0,False
 affy/*,1,0,1,0,False
@@ -241,7 +236,6 @@ autophylo/*,1,0,1,0,False
 axiome/*,1,1,0,0,False
 b2btools/*,1,1,0,0,False
 baldr/*,1,0,1,0,False
-bamstats/*,2,1,1,0,False
 banner/*,1,0,1,0,False
 bart/*,1,0,1,0,False
 basic/*,1,0,1,0,False
@@ -291,7 +285,6 @@ canvas/*,1,0,1,0,False
 cascade/*,1,1,0,0,False
 cassis/cmd,1,0,1,0,False
 cat/*,1,0,1,0,False
-catch/*,1,0,1,0,False
 catnet/script,1,0,1,0,False
 cato/*,1,0,1,0,False
 cats/*,1,0,1,0,False
@@ -312,7 +305,6 @@ chanjo/*,1,1,0,0,False
 chemfp/*,1,1,0,0,False
 chiprnaseqpro/*,1,1,0,0,False
 chips/*,1,0,1,0,False
-chipseq/*,2,0,2,0,False
 chipster/*,1,1,0,0,False
 chord/*,1,0,1,0,False
 chromhmm/*,1,1,0,0,False
@@ -333,7 +325,6 @@ cogent/*,2,0,2,0,False
 cogtriangles/*,1,0,1,0,False
 cohcap/*,1,1,0,0,False
 colordecontmas/*,1,1,0,0,False
-comet/*,1,1,0,0,False
 commet/*,1,1,0,0,False
 compalignp/cmd,1,1,0,0,False
 comparems2/*,1,0,1,0,False
@@ -346,8 +337,6 @@ contrafold/cmd,1,1,0,0,False
 contrav2/web,1,1,0,0,False
 coprarna/*,1,1,0,0,False
 copyrighter/cmd,1,1,0,0,False
-coral/*,1,0,1,0,False
-core/*,1,0,1,0,False
 corex/*,1,0,1,0,False
 corgi/*,1,0,1,0,False
 corna/*,1,0,1,0,False
@@ -374,7 +363,6 @@ dagchainer/*,1,1,0,0,False
 dante/*,1,0,1,0,False
 dapcy/*,1,1,0,0,False
 dar/*,1,0,1,0,False
-dart/*,1,0,1,0,False
 dasty/*,1,1,0,0,False
 dcats/lib,1,1,0,0,False
 debreak/*,1,1,0,0,False
@@ -424,7 +412,6 @@ emu/*,1,0,1,0,False
 enigma/*,1,0,1,0,False
 enrichdo/lib,1,1,0,0,False
 eoulsan/*,1,1,0,0,False
-epic/*,1,0,1,0,False
 epidecoder/*,1,1,0,0,False
 epigraph/*,1,0,1,0,False
 escape/*,1,0,1,0,False
@@ -449,7 +436,6 @@ fast5/*,1,0,1,0,False
 fastlmm/lib,1,1,0,0,False
 fastme/cmd,1,1,0,0,False
 fastphylo/*,1,1,0,0,False
-fastqe/*,1,1,0,0,False
 fastqscreen/*,1,1,0,0,False
 fastqsplitter/*,1,0,1,0,False
 faststructure/*,1,1,0,0,False
@@ -471,7 +457,6 @@ fseq/cmd,2,2,0,0,False
 funtoonorm/lib,1,1,0,0,False
 fusioncatcher/*,1,1,0,0,False
 gaas/*,1,0,1,0,False
-galaxytools/*,1,0,1,0,False
 gambit/*,1,0,1,0,False
 gatk/*,1,1,0,0,False
 gblocks/cmd,1,1,0,0,False
@@ -482,7 +467,6 @@ gdsctools/*,1,1,0,0,False
 gedas/*,1,1,0,0,False
 gedi/*,1,0,1,0,False
 gemi/*,1,0,1,0,False
-gemini/*,1,1,0,0,False
 genbank/*,1,0,1,0,False
 geneontologybrowser/*,1,0,1,0,False
 geneview/*,1,0,1,0,False
@@ -509,7 +493,6 @@ gprofiler/*,1,0,1,0,False
 gramm/*,1,1,0,0,False
 grand/*,1,0,1,0,False
 grape/*,1,0,1,0,False
-grasp/*,1,0,1,0,False
 grimer/*,1,1,0,0,False
 groot/*,1,0,1,0,False
 gsalign/*,1,0,1,0,False
@@ -566,7 +549,6 @@ intact/*,2,0,2,0,False
 intarna/*,1,1,0,0,False
 intenz/*,1,0,1,0,False
 interaccircos/lib,1,1,0,0,False
-ipa/*,1,0,1,0,False
 ipath/*,1,0,1,0,False
 iqtree/*,1,1,0,0,False
 irfinder/*,1,1,0,0,False
@@ -595,7 +577,6 @@ krakentaxonomyreport/*,1,1,0,0,False
 krakenuniq/*,1,0,1,0,False
 krocus/*,1,1,0,0,False
 lachesis/*,1,0,1,0,False
-lambda/*,1,0,1,0,False
 lca/*,1,0,1,0,False
 lca1/*,1,1,0,0,False
 leapr/lib,1,1,0,0,False
@@ -620,14 +601,12 @@ macpepdb/*,1,1,0,0,False
 mafft/cmd,1,1,0,0,False
 mageck/*,2,2,0,0,False
 magellan/*,1,0,1,0,False
-magic/*,1,0,1,0,False
 magicblast/cmd,1,1,0,0,False
 magictool/*,1,1,0,0,False
 magpie/*,1,0,1,0,False
 maltcms/*,1,1,0,0,False
 mango/*,2,1,1,0,False
 manorm/*,1,1,0,0,False
-mantis/*,1,0,1,0,False
 mapsplice/*,1,0,1,0,False
 markermag/*,1,1,0,0,False
 mars/*,1,0,1,0,False
@@ -662,7 +641,6 @@ metilene/cmd,1,0,1,0,False
 mgescan/*,1,1,0,0,False
 mglex/*,1,1,0,0,False
 mia/*,2,0,2,0,False
-midas/*,1,0,1,0,False
 miga/*,1,0,1,0,False
 mikado/*,1,1,0,0,False
 mindthegap/*,1,1,0,0,False
@@ -711,10 +689,8 @@ mustang/cmd,1,1,0,0,False
 mvpa/*,1,0,1,0,False
 mykrobeparser/cmd,1,1,0,0,False
 mzdock/*,1,1,0,0,False
-n50/*,1,1,0,0,False
 nanonet/cmd,1,0,1,0,False
 nanor/*,1,1,0,0,False
-nanosim/*,1,1,0,0,False
 neatgenreads/cmd,1,1,0,0,False
 needle/*,1,0,1,0,False
 neuroml/*,1,1,0,0,False
@@ -772,7 +748,6 @@ peptide/*,1,1,0,0,False
 peptideprophet/*,1,1,0,0,False
 percolator/*,2,2,0,0,False
 perseus/*,1,1,0,0,False
-pfp/*,1,0,1,0,False
 pgap/cmd,1,1,0,0,False
 pgsa/*,1,1,0,0,False
 phageterm/cmd,1,1,0,0,False
@@ -943,7 +918,6 @@ sincei/*,1,1,0,0,False
 singlecellsignalr/*,1,1,0,0,False
 sip/*,1,0,1,0,False
 sirius/*,1,1,0,0,False
-skesa/*,1,0,1,0,False
 slim/*,1,0,1,0,False
 slimfastq/*,1,1,0,0,False
 slimscape/*,1,0,1,0,False
@@ -981,7 +955,6 @@ splicemap/cmd,1,1,0,0,False
 splitcode/*,1,0,1,0,False
 spollineages/*,1,1,0,0,False
 spot/*,1,0,1,0,False
-spotyping/*,1,1,0,0,False
 sqtlseeker/*,1,1,0,0,False
 srf/*,1,0,1,0,False
 ssake/*,1,1,0,0,False
@@ -990,7 +963,6 @@ star/*,1,1,0,0,False
 starfish/*,1,0,1,0,False
 statalign/*,1,1,0,0,False
 stellar/cmd,1,1,0,0,False
-stem/*,1,0,1,0,False
 steps/*,1,1,0,0,False
 stepwisecm/*,1,1,0,0,False
 strainseeker/*,1,1,0,0,False
@@ -1037,8 +1009,6 @@ tlex/*,1,1,0,0,False
 tmb/*,1,0,1,0,False
 tmpred/*,1,1,0,0,False
 tnmplot/*,1,1,0,0,False
-toast/*,1,0,1,0,False
-tools/*,1,0,1,0,False
 tpp/*,1,0,1,0,False
 trace/*,1,0,1,0,False
 tracer/*,1,1,0,0,False

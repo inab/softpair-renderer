@@ -1,0 +1,132 @@
+{
+  "script": "analysis/analyze_round.py",
+  "script_version": "1.0.0",
+  "round": "round_3",
+  "generated_at_utc": "2026-12-29T19:32:59.963680+00:00",
+  "git_commit": "8e942e8e484d753df97a6b41af74c31d244c3742",
+  "n_input_files": 16,
+  "input_files": [
+    {
+      "name": "A01_round3.json",
+      "sha256": "604b0baa3731f7c2a78a9f75a795126d3a3f42c59ea4390a5327d5fec2338272",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A02_round3.json",
+      "sha256": "0629de90fda264519049065130f55a3858fdffedcbb2486d3a08aa330b14bb29",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A03_round3.json",
+      "sha256": "485c5839ed7184b6e3e368d75ad6f0c583d966f15d37b9465e0e610cf465471e",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A04_round3.json",
+      "sha256": "8b348fe6a46db919af9cc63a03e4a154f5b9677cfb730c648a9255e93d7a11bf",
+      "n_tasks": 31,
+      "n_labeled": 31
+    },
+    {
+      "name": "A05_round3.json",
+      "sha256": "94c1971a91c08774ee4a90e181e3f0976ea96c43c0cb54749b8b549bdae0f8b9",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A06_round3.json",
+      "sha256": "f20f68cb38354e9f03b650dbb2e7a48608bbfbb92c9c9fe59213b259324359f1",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A07_round3.json",
+      "sha256": "ca62f1ee3626077a3819a8cfc4c058ddc125d3f10b7deca2be36318236bc2e1d",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A08_round3.json",
+      "sha256": "9a6e0fb8eeed27ff248e94f3011c814dff44ce1e53824d71eeb62d596073e103",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A09_round3.json",
+      "sha256": "905cd393b9a585b0cc59ddec15c9b456b6a29a0412294c8d86cd490af4e872e5",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A10_round3.json",
+      "sha256": "32c9b9da9811a8f4a17a09d620df24aaca9253fcd5e5a942b90b9e0c148f7527",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A11_round3.json",
+      "sha256": "3b6ad4c19ff089dd9644bb60d2a151aa7c311c226a2eafb729590ae377d28656",
+      "n_tasks": 31,
+      "n_labeled": 31
+    },
+    {
+      "name": "A12_round3.json",
+      "sha256": "3f457101f2274388ad3797e7872ff632bd15d210ee5148f602ed4d30df3fe2ac",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A13_round3.json",
+      "sha256": "f6dacaebf12ecdea78d51c7837559169326bd82ecc85ce12476c189720453e99",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A14_round3.json",
+      "sha256": "ed8311a65f39cf98b2b8975e60b46d0fc02c0e8188be8335293b4446f86fbf25",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A15_round3.json",
+      "sha256": "c934800233e7fb70f69c8472fe01a218cc31e41a4d613034cb71d0a1c66644bf",
+      "n_tasks": 32,
+      "n_labeled": 32
+    },
+    {
+      "name": "A16_round3.json",
+      "sha256": "b14f4bc8e0157c2c21585be0a572b26d678e887faebc6c26c543bb0e3cc9ed21",
+      "n_tasks": 32,
+      "n_labeled": 32
+    }
+  ],
+  "n_annotations": 510,
+  "n_pairs": 170,
+  "n_annotators": 16,
+  "label_distribution": {
+    "Same": 242,
+    "Different": 194,
+    "Unclear": 74
+  },
+  "confidence_distribution": {
+    "High": 323,
+    "Medium": 140,
+    "Low": 47
+  },
+  "coverage": {
+    "n_pairs": 170,
+    "n_annotations": 510,
+    "max_annotators_per_pair": 3,
+    "n_pairs_multi_annotator": 170,
+    "agreement_applicable": true,
+    "mean_percent_agreement": 0.8686
+  },
+  "reannotate_candidates": {
+    "total": 116,
+    "unclear": 74,
+    "low_confidence": 47
+  }
+}

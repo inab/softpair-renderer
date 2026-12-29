@@ -138,22 +138,22 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     annotators = [
-        "ARNOLD AMUSENGERI",
-        "AINHOA DE LA TORRE MONTANA",
-        "ANDREA MORALES MATA",
-        "ANI LISETH VALLE BANEGAS",
-        "EVA MARTIN DEL PICO",
-        "JUAN CRISANTOS PEREZ CARRASCO",
-        "LAURA ANTIGA",
-        "LAURA PORTELL SILVA",
-        "MARIA MORALES MARTINEZ",
-        "PAULA IBORRA DE TOLEDO",
-        "PABLO IGNACIO MARTINEZ DIAZ",
-        "SILVIA DI GIORGIO",
-        "AINA JENNE",
-        "SALVADOR CAPELLA GUTIÉRREZ",
-        "MARIA PAOLA FERRI",
-        "DIMITRY REPCHEVSKY"
+        "A04",
+        "A01",
+        "A02",
+        "A03",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A13",
+        "A12",
+        "A16",
+        "A14",
+        "A15",
+        "A11",
+        "A05"
     ]
 
     random.seed(42)

@@ -1,0 +1,31 @@
+{
+  "script": "analysis/consolidate_rounds.py",
+  "script_version": "2.0.0",
+  "generated_at_utc": "2026-12-29T19:34:17.346351+00:00",
+  "git_commit": "8e942e8e484d753df97a6b41af74c31d244c3742",
+  "input_files": [
+    {
+      "name": "rounds/round_1/analysis/annotations_long.csv",
+      "sha256": "433837686965a60ed45201d459370be832eb1a756f2a98af61480d7b21796eb0"
+    },
+    {
+      "name": "rounds/round_2/analysis/pair_consensus.csv",
+      "sha256": "ae0ea88258394332d67036b7c31ac2e6a1e9bd237bc83ffea1b02e0cada5f3ba"
+    }
+  ],
+  "n_pairs": 1124,
+  "n_reannotated": 294,
+  "resolution_counts": {
+    "round1_confident": 830,
+    "round2_consensus": 166,
+    "unresolved_soft": 100,
+    "unresolved_hard": 28
+  },
+  "final_label_counts": {
+    "Same": 574,
+    "Different": 379,
+    "Unclear": 43
+  },
+  "n_conflicts": 1074,
+  "n_conflicts_fully_resolved": 949
+}

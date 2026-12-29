@@ -1,0 +1,8 @@
+prior_resolution,prior_label,n_pairs,round3_Same,round3_Different,round3_Unclear,round3_no_majority
+round1_confident,Different,54,5,49,0,0
+round1_confident,Same,65,57,2,6,0
+round2_consensus,Different,12,2,8,1,1
+round2_consensus,Same,10,5,2,2,1
+round2_consensus,Unclear,5,2,0,3,0
+unresolved_hard,(none),3,3,0,0,0
+unresolved_soft,(none),21,8,5,6,2

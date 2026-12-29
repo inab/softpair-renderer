@@ -1,0 +1,4 @@
+label,n_ratings,specific_agreement
+Same,242,0.8182
+Different,194,0.7835
+Unclear,74,0.4054

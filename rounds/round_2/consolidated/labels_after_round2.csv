@@ -1,0 +1,1125 @@
+pair_uid,conflict_id,final_label,resolution,source_round,reannotated,round1_annotator,round1_label,round1_confidence,round1_notes,round2_agreement_type,round2_annotator_a,round2_label_a,round2_confidence_a,round2_annotator_b,round2_label_b,round2_confidence_b
+a1slottogelbandartogelonlinesingapore4dterpercaya/*,a1slottogelbandartogelonlinesingapore4dterpercaya/*,,unresolved_hard,,True,A16,Unclear,High,The link in the software a does not work. Anyway looking at the link in software b I don´t think thats a software at all.,hard_disagree,A07,Different,Low,A14,Same,High
+a5/cmd,a5/cmd,Different,round1_confident,round_1,False,A04,Different,Medium,,,,,,,,
+aardvark/*,aardvark/*,Different,round1_confident,round_1,False,A07,Different,High,Same name but different purpose,,,,,,,
+aarnetfilesender/*,aarnetfilesender/*,,unresolved_soft,,True,A05,Same,Low,,soft_disagree,A08,Unclear,High,A15,Same,High
+abi2xml/*,abi2xml/*,Same,round1_confident,round_1,False,A12,Same,High,sources confirm that it is the same tool,,,,,,,
+acdc/*,acdc/*,Different,round1_confident,round_1,False,A08,Different,High,Different descriptions,,,,,,,
+acid/*,acid/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+acms/cmd,acms/cmd,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+acpype/*,acpype/*,Same,round1_confident,round_1,False,A06,Same,Medium,Webpage of A have the same description as B,,,,,,,
+acre/*,acre/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+adapterremoval/*,adapterremoval/*,Different,round2_consensus,round_2,True,A06,Different,Low,"A website does not work, but the author is different from the authors of B.",agree,A05,Different,Medium,A15,Different,High
+adjustpkl/*,adjustpkl/*,Same,round1_confident,round_1,False,A06,Same,High,"Description of A points to repository of B, the project was moved.",,,,,,,
+admixture/cmd__pair_1,admixture/cmd,,unresolved_soft,,True,A13,Unclear,Medium,,soft_disagree,A06,Same,Low,A08,Unclear,High
+admixture/cmd__pair_2,admixture/cmd,Unclear,round2_consensus,round_2,True,A01,Unclear,High,"no links in B, only know they both are about SNP genotype datasets.",agree,A05,Unclear,Medium,A08,Unclear,High
+affy/*,affy/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purpose, authors and sources",,,,,,,
+age/*,age/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+agtools/*,agtools/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+alder/cmd,alder/cmd,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+ale/*,ale/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+alevin/cmd,alevin/cmd,,unresolved_soft,,True,A02,Same,Low,Same name and label. Seem same aim in description. Cannot check more. B has few info.,soft_disagree,A05,Unclear,Medium,A07,Different,Medium
+alexaseq/*,alexaseq/*,Same,round1_confident,round_1,False,A09,Same,High,same webpage,,,,,,,
+alignlib/*,alignlib/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+alignme/*,alignme/*,Same,round2_consensus,round_2,True,A01,Unclear,Medium,"only one link in A works, none in B, so not enough info",agree,A12,Same,Medium,A15,Same,High
+allegro/cmd,allegro/cmd,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+almost/*,almost/*,,unresolved_soft,,True,A05,Different,Low,,soft_disagree,A01,Same,Medium,A11,Unclear,Low
+alphafold/*,alphafold/*,,unresolved_soft,,True,A16,Unclear,High,No links in the sofware b,soft_disagree,A01,Unclear,Medium,A11,Same,Low
+alphafold2/*,alphafold2/*,Same,round1_confident,round_1,False,A05,Same,High,alphafold2!,,,,,,,
+amber/*,amber/*,Different,round1_confident,round_1,False,A09,Different,High,different objectives,,,,,,,
+amica/*,amica/*,Different,round2_consensus,round_2,True,A03,Unclear,High,I think they're different.,agree,A04,Different,High,A13,Different,High
+amos/*,amos/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+andi/*,andi/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+anglerfish/*,anglerfish/*,Different,round1_confident,round_1,False,A06,Different,High,Totally different purposes.,,,,,,,
+angsd/*,angsd/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+animalqtldb/*,animalqtldb/*,Same,round1_confident,round_1,False,A01,Same,High,same link,,,,,,,
+anndata/*,anndata/*,Different,round1_confident,round_1,False,A09,Different,High,One is Anndata and the other one Anndata for R,,,,,,,
+antarna/*,antarna/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and author,,,,,,,
+anvil/*,anvil/*,,unresolved_hard,,True,A03,Unclear,High,,hard_disagree,A06,Different,Medium,A14,Same,Medium
+apex/*,apex/*,Different,round1_confident,round_1,False,A03,Different,High,,,,,,,,
+aplcms/*,aplcms/*,Different,round1_confident,round_1,False,A04,Different,Medium,,,,,,,,
+apoc/cmd,apoc/cmd,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+ara/*,ara/*,Different,round1_confident,round_1,False,A01,Different,High,"different repos, different descriptions",,,,,,,
+arboreto/*,arboreto/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+argo/*,argo/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+aroma.affymetrix/*,aroma.affymetrix/*,Same,round1_confident,round_1,False,A02,Same,Medium,"Same label, description and link. IN the B on has a link concatenated to the another one with ,%20",,,,,,,
+art/*,art/*,Same,round1_confident,round_1,False,A06,Same,Medium,Same purpose and webpage,,,,,,,
+artemis/*,artemis/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+asap7260/*,asap7260/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+assemblystats/*,assemblystats/*,Different,round1_confident,round_1,False,A12,Different,High,"different description, different authors",,,,,,,
+aster/*,aster/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+atac/cmd,atac/cmd,Same,round1_confident,round_1,False,A09,Same,High,same links,,,,,,,
+atacseq/*,atacseq/*,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+atlas/*__pair_1,atlas/*,,unresolved_soft,,True,A16,Unclear,Low,,soft_disagree,A02,Different,Medium,A11,Unclear,High
+atlas/*__pair_2,atlas/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+atlas2/*,atlas2/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+atlasdb/*,atlasdb/*,Different,round1_confident,round_1,False,A11,Different,Medium,,,,,,,,
+atomicchargecalculator/*,atomicchargecalculator/*,Same,round1_confident,round_1,False,A09,Same,High,same webpage,,,,,,,
+atsnp/*,atsnp/*,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+audocker/*,audocker/*,Same,round1_confident,round_1,False,A01,Same,High,B manual is on the same page as download in A,,,,,,,
+augur/*,augur/*,Different,round1_confident,round_1,False,A12,Different,High,Authors and descriptions are different,,,,,,,
+automatrix/*,automatrix/*,Different,round2_consensus,round_2,True,A03,Different,Low,"I can't find any similarities between the two, but I can't confirm that they are different.",agree,A08,Different,Medium,A12,Different,High
+autophylo/*,autophylo/*,,unresolved_hard,,True,A05,Different,Low,,hard_disagree,A01,Different,Low,A13,Same,Medium
+axiome/*,axiome/*,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+b2btools/*,b2btools/*,Same,round1_confident,round_1,False,A12,Same,High,"same web, same authors",,,,,,,
+baldr/*,baldr/*,Different,round1_confident,round_1,False,A12,Different,High,"different links, authors and description",,,,,,,
+balrog/*,balrog/*,,unresolved_hard,,True,A15,Unclear,High,One (BalrogCPP) is the reimplementation of balrog using a modern programming language (C++),hard_disagree,A01,Same,High,A05,Different,High
+banner/*,banner/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+bart/*,bart/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+basic/*,basic/*,Different,round1_confident,round_1,False,A10,Different,High,"The software purpose, the name and the authors are different in both softwares.",,,,,,,
+basilisk/*,basilisk/*,Different,round1_confident,round_1,False,A10,Different,High,"Software A has saved the tool name in lower case, but it is actually in upper case, unlike Software B. Software A is used to make R tools accessible in Python environments, whilst Software B is used for protein analysis. Neither the authors’ names nor the versions match.",,,,,,,
+bbmix/*,bbmix/*,Different,round1_confident,round_1,False,A05,Different,Medium,,,,,,,,
+bcbionextgen/*,bcbionextgen/*,Same,round1_confident,round_1,False,A03,Same,High,Both tools have the same readthedocs,,,,,,,
+beacon/*,beacon/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+beat/*,beat/*,Different,round1_confident,round_1,False,A03,Different,Medium,"They are very similar, but one is from the Bio-Ontology Enrichment and Alignment Toolkit and the other from the BS-Seq Epimutation Analysis Toolkit",,,,,,,
+bedgraphtobigwig/cmd,bedgraphtobigwig/cmd,,unresolved_soft,,True,A13,Unclear,Medium,,soft_disagree,A01,Same,Medium,A04,Unclear,Low
+bedops/*,bedops/*,Same,round1_confident,round_1,False,A03,Same,High,They have the same website.,,,,,,,
+bedtools/*,bedtools/*,,unresolved_hard,,True,A14,Unclear,Medium,,hard_disagree,A13,Different,Medium,A15,Same,High
+bellerophon/*,bellerophon/*,Different,round1_confident,round_1,False,A01,Different,High,"different repos, different descriptions",,,,,,,
+best/*,best/*,Different,round1_confident,round_1,False,A03,Different,Medium,"The links of the option A don´t working, but i think this tools are diferente because don´t have nothing in common",,,,,,,
+bibliospec/cmd,bibliospec/cmd,Same,round1_confident,round_1,False,A07,Same,High,Same documentation,,,,,,,
+biobase/*,biobase/*,,unresolved_soft,,True,A03,Unclear,High,,soft_disagree,A13,Different,High,A15,Unclear,High
+bioc/*__pair_1,bioc/*,Same,round1_confident,round_1,False,A12,Same,High,"different authors, web, description",,,,,,,
+bioc/*__pair_2,bioc/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+biocantor/*,biocantor/*,,unresolved_hard,,True,A16,Different,Low,,hard_disagree,A01,Same,High,A07,Different,High
+bioclipse/*,bioclipse/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+biocutils/*,biocutils/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+bioface/*,bioface/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+biokit/*,biokit/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+biolib/*,biolib/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+biomartr/*,biomartr/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+biome/*,biome/*,Different,round2_consensus,round_2,True,A11,Unclear,Low,URLs not working to prove the comparison,agree,A03,Different,Medium,A07,Different,High
+biomenet/*,biomenet/*,Different,round1_confident,round_1,False,A12,Different,Medium,"different description, different authors",,,,,,,
+biomodels/*,biomodels/*,Different,round2_consensus,round_2,True,A07,Different,Low,Similar name but different description and sources,agree,A09,Different,High,A12,Different,High
+biophp/*,biophp/*,Different,round1_confident,round_1,False,A12,Different,Medium,"Information on sourceforge is difficult to analyse, but by the definition, they seem to be different tools",,,,,,,
+bioschemas/*,bioschemas/*,Same,round1_confident,round_1,False,A08,Same,High,Same web,,,,,,,
+biotransformer/*,biotransformer/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+bioutils/*,bioutils/*,Different,round1_confident,round_1,False,A09,Different,Medium,,,,,,,,
+biovizconnect/web,biovizconnect/web,Same,round1_confident,round_1,False,A12,Same,High,"same description, same author",,,,,,,
+bioword/*,bioword/*,Same,round1_confident,round_1,False,A12,Same,Medium,"same author, same institution, same description, but the main links in the first annotation do not work",,,,,,,
+biox/*,biox/*,Different,round1_confident,round_1,False,A12,Different,Medium,different authors and description,,,,,,,
+bmge/cmd__pair_1,bmge/cmd,,unresolved_soft,,True,A05,Unclear,High,No info for Galaxy recipe...,soft_disagree,A07,Same,Low,A16,Unclear,High
+bmge/cmd__pair_2,bmge/cmd,,unresolved_soft,,True,A08,Unclear,Low,Not enough data,soft_disagree,A11,Same,Low,A12,Unclear,High
+bmtagger/cmd__pair_1,bmtagger/cmd,Same,round2_consensus,round_2,True,A16,Unclear,High,,agree,A07,Same,Low,A14,Same,Medium
+bmtagger/cmd__pair_2,bmtagger/cmd,Unclear,round2_consensus,round_2,True,A08,Unclear,High,Not enough data,agree,A09,Unclear,High,A12,Unclear,High
+bolt/*,bolt/*,Different,round1_confident,round_1,False,A10,Different,High,"The A software annotation belongs to a cloud-based search engine, and the B software annotation is a tool for protein analysis.  The authors are different.",,,,,,,
+boss/*,boss/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+bowtie/*,bowtie/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+boxshade/*,boxshade/*,Same,round2_consensus,round_2,True,A05,Unclear,Medium,,agree,A07,Same,Low,A14,Same,High
+braker/*,braker/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, same description",,,,,,,
+brass/*,brass/*,Different,round1_confident,round_1,False,A10,Different,High,"Authors, descriptions and webpages are different.",,,,,,,
+breseq/*,breseq/*,Same,round1_confident,round_1,False,A06,Same,High,A is older metadata. But purpose is worded in exactly the same way in webpages of A and repository of B. The author is the same (barriklab).,,,,,,,
+bridger/cmd,bridger/cmd,Same,round2_consensus,round_2,True,A04,Same,Low,,agree,A12,Same,Low,A14,Same,Medium
+bsseeker2/*,bsseeker2/*,Same,round1_confident,round_1,False,A10,Same,High,"Both software annotation shares name, description, authors and GitHub repository.",,,,,,,
+btrim/*,btrim/*,Different,round1_confident,round_1,False,A10,Different,High,The description of the tool differs across the web links in both annotations. The names of the tools have different minus and mayus compositions. The authors are different too.,,,,,,,
+bumbershoot/*,bumbershoot/*,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+burrito/*,burrito/*,Different,round1_confident,round_1,False,A10,Different,High,"Different descriptions, authors and GitHub repositories.",,,,,,,
+cabog/*,cabog/*,Same,round1_confident,round_1,False,A02,Same,High,Same link in both. Description pretty similar.,,,,,,,
+cai/*,cai/*,Different,round1_confident,round_1,False,A03,Different,High,,,,,,,,
+cancervaccine/*,cancervaccine/*,Different,round1_confident,round_1,False,A03,Different,Medium,This tools I think are different,,,,,,,
+canet/*,canet/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+canopy/*__pair_1,canopy/*,Different,round1_confident,round_1,False,A09,Different,Medium,,,,,,,,
+canopy/*__pair_2,canopy/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+canvas/*,canvas/*,Different,round1_confident,round_1,False,A10,Different,High,"Different Name format, descriptions and webpages.",,,,,,,
+cap3/cmd,cap3/cmd,,unresolved_hard,,True,A03,Unclear,High,"I think this both tools are the same but the option B don`t have enoug information for compare, and also in the description the option A refere to a program and option B refered to a tool.",hard_disagree,A05,Different,Low,A15,Same,High
+cascade/*,cascade/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+cassis/cmd,cassis/cmd,Different,round1_confident,round_1,False,A08,Different,High,Different description,,,,,,,
+cat/*,cat/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+catnet/script,catnet/script,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+cato/*,cato/*,Different,round1_confident,round_1,False,A12,Different,High,"different description, different authors, different links",,,,,,,
+cats/*,cats/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+caviar/*,caviar/*,Different,round1_confident,round_1,False,A09,Different,Medium,"the authors are different and descriptions are different. However, links don't work in A.",,,,,,,
+ccat/*,ccat/*,Different,round1_confident,round_1,False,A03,Different,Medium,,,,,,,,
+ccpn/*,ccpn/*,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+cdi/*,cdi/*,Different,round1_confident,round_1,False,A10,Different,High,"A annotation: Chronic Disease Indicators (CDI) and B annotation: Clustering Deviance Index. Different description, authors and web references.",,,,,,,
+cega/*,cega/*,Different,round2_consensus,round_2,True,A16,Unclear,Low,,agree,A09,Different,High,A11,Different,High
+cellid/*__pair_1,cellid/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+cellid/*__pair_2,cellid/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+cellmap/*,cellmap/*,Different,round1_confident,round_1,False,A07,Different,High,They have different purposes,,,,,,,
+cellml/*,cellml/*,Same,round1_confident,round_1,False,A03,Same,High,This software have the same website.,,,,,,,
+cellpaint/*,cellpaint/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+cellppdmod/*,cellppdmod/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+celltypesanalysis/*,celltypesanalysis/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+centroidfold/*,centroidfold/*,Same,round1_confident,round_1,False,A08,Same,High,"Same utility, same author",,,,,,,
+cgatools/*,cgatools/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+cgv/*,cgv/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purposes, authors and sources",,,,,,,
+chanjo/*,chanjo/*,Same,round1_confident,round_1,False,A12,Same,High,"same authors, same description, same institution",,,,,,,
+chemfp/*,chemfp/*,Same,round1_confident,round_1,False,A03,Same,High,They have the same website,,,,,,,
+chemsearch/*,chemsearch/*,Different,round2_consensus,round_2,True,A15,Unclear,Medium,,agree,A04,Different,Medium,A07,Different,High
+chimerascan/cmd,chimerascan/cmd,,unresolved_soft,,True,A15,Unclear,Medium,,soft_disagree,A01,Same,Medium,A13,Unclear,High
+chipcluster/*,chipcluster/*,Different,round2_consensus,round_2,True,A03,Unclear,Medium,"I'm not quite sure – option B has no links and hardly any information, and the descriptions are quite similar.",agree,A10,Different,Medium,A15,Different,High
+chiprnaseqpro/*,chiprnaseqpro/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+chips/*,chips/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+chipster/*,chipster/*,Same,round1_confident,round_1,False,A10,Same,High,Both annotations have the same authors in webpages (http://chipster.csc.fi/) and SourceForge.,,,,,,,
+chord/*,chord/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+chromhmm/*,chromhmm/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+chromvar/lib,chromvar/lib,Different,round1_confident,round_1,False,A09,Different,Medium,,,,,,,,
+circrna/*,circrna/*,Different,round1_confident,round_1,False,A12,Different,Medium,"different authors, different things",,,,,,,
+cirifull/*,cirifull/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+citeviz/*,citeviz/*,,unresolved_soft,,True,A16,Unclear,Low,It looks the same but the links in software a does not work so I cannot say it for sure,soft_disagree,A03,Same,Medium,A09,Unclear,High
+civicpy/*,civicpy/*,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+clam/*,clam/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+clarity/*,clarity/*,Different,round1_confident,round_1,False,A12,Different,High,"different description, different authors, different institutions",,,,,,,
+cleanifier/*,cleanifier/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+cleaver/*,cleaver/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+clinod/*__pair_1,clinod/*,Same,round2_consensus,round_2,True,A09,Same,Low,same the same but no external links in the second one,agree,A02,Same,Low,A06,Same,Medium
+clinod/*__pair_2,clinod/*,,unresolved_soft,,True,A07,Same,Low,It seems they are different versions of the same tool,soft_disagree,A04,Unclear,Medium,A05,Different,Low
+clipkit/*,clipkit/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+clustalw/*,clustalw/*,Same,round2_consensus,round_2,True,A01,Same,Low,"i cant access the clustal.org links ('Sorry, you have been blocked'), but looks like A is the tool and B the instance in galaxy",agree,A02,Same,High,A11,Same,Medium
+cnv/*,cnv/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+cobra/*,cobra/*,Different,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A02,Different,Medium,A09,Different,High
+coconet/*,coconet/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+cogent/*__pair_1,cogent/*,Different,round1_confident,round_1,False,A10,Different,High,Software A annotation: COmparative GENomics Toolkit and software B annotation: COding GENome reconstruction Tool. Different descriptions and versions.,,,,,,,
+cogent/*__pair_2,cogent/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+cogtriangles/*,cogtriangles/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+cohcap/*,cohcap/*,Same,round1_confident,round_1,False,A13,Same,Medium,,,,,,,,
+colordecontmas/*,colordecontmas/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and sources,,,,,,,
+commet/*,commet/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+compalignp/cmd,compalignp/cmd,Same,round2_consensus,round_2,True,A06,Same,Low,"Website in A is broken, but the purpose is the same, worded in a similar manner.",agree,A11,Same,High,A15,Same,High
+comparems2/*,comparems2/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different links with different description and author,,,,,,,
+conet/*,conet/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, same description, different versions",,,,,,,
+conifer/*__pair_1,conifer/*,Different,round1_confident,round_1,False,A07,Different,Medium,Same name but different authors and sources,,,,,,,
+conifer/*__pair_2,conifer/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+conodictor/*,conodictor/*,Same,round1_confident,round_1,False,A05,Same,Medium,"Same tool, author. The biotools record needs to be updated.",,,,,,,
+consent/*,consent/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+constax/*,constax/*,Different,round1_confident,round_1,False,A05,Different,High,version one was superseded by the version 2,,,,,,,
+contrafold/cmd,contrafold/cmd,Same,round1_confident,round_1,False,A09,Same,High,same web,,,,,,,
+contrav2/web,contrav2/web,Same,round1_confident,round_1,False,A12,Same,High,"same authors, description, links",,,,,,,
+coprarna/*,coprarna/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+copyrighter/cmd,copyrighter/cmd,Same,round2_consensus,round_2,True,A09,Same,Low,seems the same but B doesn't have links,agree,A02,Same,Medium,A14,Same,Medium
+corex/*,corex/*,Different,round1_confident,round_1,False,A07,Different,High,Different purpose and sources,,,,,,,
+corgi/*,corgi/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+corna/*,corna/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+cosap/*,cosap/*,Same,round1_confident,round_1,False,A10,Same,High,Same name and webpage references.,,,,,,,
+covenntree/cmd,covenntree/cmd,Unclear,round2_consensus,round_2,True,A12,Unclear,High,"The second annotation does not have any link, so I cannot verify the source",agree,A04,Unclear,Medium,A08,Unclear,High
+cpc2/*,cpc2/*,Same,round2_consensus,round_2,True,A05,Different,Low,looks like different implementations,agree,A08,Same,Medium,A10,Same,High
+cpdb/*,cpdb/*,Different,round1_confident,round_1,False,A12,Different,High,Completely unreleated tools with same name,,,,,,,
+crass/*,crass/*,Different,round1_confident,round_1,False,A10,Different,High,"Names, descriptions, authors and links differ.",,,,,,,
+crisprcas/*,crisprcas/*,Same,round1_confident,round_1,False,A08,Same,High,"Same web, first one is submenu of the main page.",,,,,,,
+croco/*,croco/*,Different,round1_confident,round_1,False,A07,Different,High,Different purposes,,,,,,,
+crosscontaminationbarcodefilter/*,crosscontaminationbarcodefilter/*,Same,round2_consensus,round_2,True,A08,Unclear,High,Not enought data,agree,A01,Same,Low,A10,Same,High
+crosslink/*,crosslink/*,,unresolved_soft,,True,A14,Unclear,Medium,,soft_disagree,A09,Different,Low,A16,Unclear,High
+cruxtoolkit/*,cruxtoolkit/*,Same,round1_confident,round_1,False,A09,Same,High,same webpage,,,,,,,
+cryfa/*,cryfa/*,Same,round1_confident,round_1,False,A06,Same,High,A is an outdated fork of B by one of the authors.,,,,,,,
+cscape/*,cscape/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+ctatlncrna/cmd,ctatlncrna/cmd,,unresolved_soft,,True,A14,Unclear,Medium,,soft_disagree,A07,Different,High,A10,Unclear,Medium
+ctd/*__pair_1,ctd/*,Different,round1_confident,round_1,False,A12,Different,High,"different authors, different description",,,,,,,
+ctd/*__pair_2,ctd/*,Same,round1_confident,round_1,False,A10,Same,High,"Both share the same name, description and source in sourceforge.",,,,,,,
+ctdpathsim/*,ctdpathsim/*,Same,round1_confident,round_1,False,A08,Same,High,Same description and authors,,,,,,,
+ctdquerier/lib,ctdquerier/lib,Same,round1_confident,round_1,False,A09,Same,High,Carles would now better :D but I think it is the same,,,,,,,
+cudaec/*,cudaec/*,,unresolved_soft,,True,A12,Different,Low,description does not match but i am not sure,soft_disagree,A03,Same,Medium,A16,Unclear,High
+cudasim/*,cudasim/*,,unresolved_soft,,True,A06,Different,Low,"Both do simulations, but A simulates ""dynamical systems"" and B simulates specifically ""biochemical networks"".",soft_disagree,A13,Same,High,A16,Unclear,High
+cushaw3/*,cushaw3/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+cutadapt/*,cutadapt/*,Same,round1_confident,round_1,False,A08,Same,High,Same description and author,,,,,,,
+cutefc/*,cutefc/*,Same,round2_consensus,round_2,True,A16,Unclear,Medium,,agree,A06,Same,High,A14,Same,High
+cvanmf/*,cvanmf/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+cyrface/*,cyrface/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+cytofworkflow/*,cytofworkflow/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+cytopipeline/*,cytopipeline/*,Same,round2_consensus,round_2,True,A10,Unclear,Medium,"Both annotations refer to the same tool, but each one has a different purpose. The software B annotation is the tool itself, but the software A annotation corresponds to code and raw data to reproduce the results in the CytoPipeline and CytoPipelineGUI article.",agree,A03,Same,Low,A05,Same,High
+dagchainer/*,dagchainer/*,Same,round1_confident,round_1,False,A05,Same,High,only minor changes made to compile on macOS,,,,,,,
+dante/*,dante/*,Different,round1_confident,round_1,False,A06,Different,High,Different purposes for different kinds of macromolecules.,,,,,,,
+dapcy/*,dapcy/*,Same,round1_confident,round_1,False,A06,Same,High,Both point to the same source code repository,,,,,,,
+dar/*,dar/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different authors and description. A is a database,,,,,,,
+dasty/*,dasty/*,Same,round1_confident,round_1,False,A02,Same,High,"Share links, name and description.",,,,,,,
+dcats/lib,dcats/lib,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+debreak/*,debreak/*,Same,round1_confident,round_1,False,A02,Same,High,"B is a fork of A. Same author, name and label. Same readme in both repos",,,,,,,
+decgpu/*,decgpu/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+deconseq/*,deconseq/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+deconstructsigs/*,deconstructsigs/*,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+decontaminator/cmd,decontaminator/cmd,Same,round1_confident,round_1,False,A01,Same,Medium,"B looks like the galaxy instance of A, but no links in B",,,,,,,
+deepdr/*,deepdr/*,Different,round1_confident,round_1,False,A06,Different,High,"Different purpose, different repositories with different code, different authors, A also uses MATLAB.",,,,,,,
+deepmicro/*,deepmicro/*,Same,round1_confident,round_1,False,A06,Same,High,"B is a continuation of A, adding bioconda and galaxy wrappers.",,,,,,,
+deeptools/*,deeptools/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+defuse/*__pair_1,defuse/*,,unresolved_soft,,True,A01,Same,Low,"B looks like the galaxy instance of A, but not much info to go by",soft_disagree,A10,Same,Medium,A13,Unclear,High
+defuse/*__pair_2,defuse/*,Same,round1_confident,round_1,False,A15,Same,High,I have to check Galaxy ToolShed metadata to ensure similarity,,,,,,,
+degannotate/*,degannotate/*,,unresolved_soft,,True,A09,Unclear,High,no links inB,soft_disagree,A03,Same,Low,A16,Unclear,High
+delve/*,delve/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+denim/*,denim/*,Different,round1_confident,round_1,False,A10,Different,High,"Names, authors and descriptions of each tool are completely different.",,,,,,,
+denovogear/*,denovogear/*,,unresolved_soft,,True,A07,Same,Low,Not enough information to be more sure,soft_disagree,A03,Unclear,Medium,A08,Same,High
+dense/*,dense/*,Different,round1_confident,round_1,False,A12,Different,High,"different authors, different description, different links",,,,,,,
+depicter/*,depicter/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+dfinder/*,dfinder/*,Different,round1_confident,round_1,False,A10,Different,High,"The name format, description and authors are different. NOTE: The software B annotation is a fork of the original GitHub repository.",,,,,,,
+dice/*,dice/*,Different,round1_confident,round_1,False,A06,Different,High,Different purposes. A does similations of pure liquids and mixed compounds while B does copy number phylogeny from single-cell data.,,,,,,,
+dictybase/*,dictybase/*,Same,round1_confident,round_1,False,A06,Same,Medium,Same purpose and very similar description,,,,,,,
+dimont/cmd,dimont/cmd,Same,round1_confident,round_1,False,A07,Same,High,The little information is the same,,,,,,,
+disco/*,disco/*,Different,round1_confident,round_1,False,A07,Different,Medium,It seems they don't do the same thing,,,,,,,
+discosnp/*,discosnp/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+discovar/cmd,discovar/cmd,Same,round1_confident,round_1,False,A09,Same,High,,,,,,,,
+discovardenovo/cmd,discovardenovo/cmd,Same,round2_consensus,round_2,True,A16,Unclear,High,Links are not working,agree,A02,Same,Medium,A06,Same,High
+diseaseontology/*__pair_1,diseaseontology/*,Same,round1_confident,round_1,False,A03,Same,Medium,The web and the description are the same,,,,,,,
+diseaseontology/*__pair_2,diseaseontology/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+disir/*,disir/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+diting/*,diting/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+diva/*,diva/*,Different,round1_confident,round_1,False,A09,Different,Medium,"very different objectives. However, links in sourceforge don't go to any external source",,,,,,,
+dockq/*,dockq/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+domino/*,domino/*,Different,round1_confident,round_1,False,A06,Different,High,"Different purpose, repository, authors, programming language, etc.",,,,,,,
+dorado/*,dorado/*,Unclear,round2_consensus,round_2,True,A06,Unclear,Low,No data in B,agree,A04,Unclear,High,A16,Unclear,High
+doseresponse/lib,doseresponse/lib,Different,round1_confident,round_1,False,A02,Different,High,Rather the same link domain they have different functionalities between them,,,,,,,
+dove/*,dove/*,Different,round1_confident,round_1,False,A14,Different,High,,,,,,,,
+drawcell/lib,drawcell/lib,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+dream/*,dream/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+dsk/*,dsk/*,Same,round1_confident,round_1,False,A10,Same,Medium,"Although both annotations don't allocate the software in webs which point to the other annotation, the authors both reference to the same paper: in the A case in the web (http://minia.genouest.org/dsk/) and in the B case in the paper linked in bioconda (https://bioconda.github.io/recipes/dsk/README.html )",,,,,,,
+dstruct/*,dstruct/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+duet/*,duet/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+dune/lib,dune/lib,Same,round1_confident,round_1,False,A02,Same,Medium,Same author in bioconductor packages. Different versions. In you can go to bioconductor page as the B.,,,,,,,
+easycluster/*,easycluster/*,Different,round1_confident,round_1,False,A12,Different,Medium,"different description, different authors",,,,,,,
+ebisearch/*,ebisearch/*,Different,round1_confident,round_1,False,A06,Different,High,"A is the EBI search, while B is a library to interact with EBI search",,,,,,,
+echidna/*,echidna/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+edena/cmd,edena/cmd,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+edgepro/cmd,edgepro/cmd,Same,round2_consensus,round_2,True,A06,Same,Low,Same purpose,agree,A01,Same,Medium,A12,Same,Low
+effectivet3/*,effectivet3/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+eggnogmapper/*,eggnogmapper/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+eig/*,eig/*,Same,round1_confident,round_1,False,A10,Same,High,Both annotations share the name and description. The B annotation GitHub is linked inside the A annotation website (https://www.hsph.harvard.edu/alkes-price/software/),,,,,,,
+elasticluster/*,elasticluster/*,Same,round2_consensus,round_2,True,A10,Unclear,Medium,"The software annotation belongs to a fork from a GitHub repository, which is different from the softwar B annotation. However, the github repositories in software B annotation don't exist. I suspect they changed the repo to https://github.com/elasticluster/elasticluster.",agree,A01,Same,High,A13,Same,Medium
+emma2/*,emma2/*,,unresolved_soft,,True,A16,Unclear,Medium,http://emma.cebitec.uni-bielefeld.de/ does not work,soft_disagree,A08,Same,High,A13,Unclear,Medium
+emu/*,emu/*,Different,round1_confident,round_1,False,A01,Different,High,"different repos, different description",,,,,,,
+enigma/*,enigma/*,Different,round1_confident,round_1,False,A12,Different,High,"different authors, different descriptions",,,,,,,
+enrichdo/lib,enrichdo/lib,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+eoulsan/*,eoulsan/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+epidecoder/*,epidecoder/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same name and label. The description is pretty similar. Same authors. A link is 404 but has a similar package as B.,,,,,,,
+epigraph/*,epigraph/*,Different,round2_consensus,round_2,True,A01,Different,Low,"link in A doesn't work, but descriptions are different",agree,A02,Different,Medium,A03,Different,Medium
+escape/*,escape/*,Different,round1_confident,round_1,False,A06,Different,High,"Different purpose, authors and publication",,,,,,,
+escher/*,escher/*,Different,round1_confident,round_1,False,A03,Different,Medium,"This software are differents, the description are differente and the option A was developed with python and the option B are developed with R",,,,,,,
+esco/lib,esco/lib,,unresolved_hard,,True,A07,Same,Low,Not enough information to be more sure,hard_disagree,A01,Same,Medium,A02,Different,Medium
+estscan/*,estscan/*,Same,round2_consensus,round_2,True,A11,Same,Low,,agree,A03,Same,Medium,A15,Same,High
+eupathdb/*,eupathdb/*,Different,round1_confident,round_1,False,A03,Different,High,The websites are diferents and the description can be similar but are diferentes tools,,,,,,,
+evidencemodeler/*__pair_1,evidencemodeler/*,Same,round1_confident,round_1,False,A02,Same,High,B is the following of A. Same author in github,,,,,,,
+evidencemodeler/*__pair_2,evidencemodeler/*,Same,round1_confident,round_1,False,A02,Same,High,The A link redirects to B link. Mos similar description. Almost word by word. Same name and label,,,,,,,
+evoker/*,evoker/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+evosim/*,evosim/*,Different,round1_confident,round_1,False,A04,Different,Medium,,,,,,,,
+excludonfinder/*,excludonfinder/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+exomedepth/*,exomedepth/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+exomiser/*,exomiser/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+exonerate/cmd__pair_1,exonerate/cmd,Same,round2_consensus,round_2,True,A12,Same,Low,"same description, second annotation lacks information or links to fully confirm",agree,A03,Same,Low,A06,Same,Low
+exonerate/cmd__pair_2,exonerate/cmd,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+exparna/*,exparna/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+express/cmd__pair_1,express/cmd,Same,round1_confident,round_1,False,A05,Same,Medium,B is a Galaxy recipe for A,,,,,,,
+express/cmd__pair_2,express/cmd,Same,round1_confident,round_1,False,A10,Same,High,The software B annotation is the galaxy version of software A annotation. The biotool link in Galaxy links to the software A annotation documentation (https://bio.tools/express),,,,,,,
+expressionview/lib,expressionview/lib,Same,round2_consensus,round_2,True,A16,Unclear,High,,agree,A01,Same,Low,A06,Same,Medium
+extractseq/cmd,extractseq/cmd,Unclear,round2_consensus,round_2,True,A15,Unclear,Medium,,agree,A08,Unclear,High,A14,Unclear,Medium
+ezclermont/*,ezclermont/*,Same,round1_confident,round_1,False,A06,Same,High,GitHub repository of B found in A webpage,,,,,,,
+facets/*,facets/*,,unresolved_soft,,True,A13,Unclear,Medium,,soft_disagree,A10,Same,High,A16,Unclear,High
+faers/*,faers/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+falcon/*,falcon/*,Different,round1_confident,round_1,False,A01,Different,High,2 different repos and different tools,,,,,,,
+famseq/*,famseq/*,Same,round1_confident,round_1,False,A16,Same,Medium,http://odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html does not work,,,,,,,
+fast5/*,fast5/*,,unresolved_hard,,True,A01,Different,Low,"A link says the status is abandoned, and the descriptions don't match",hard_disagree,A09,Different,High,A14,Same,Low
+fastlmm/lib,fastlmm/lib,Same,round1_confident,round_1,False,A06,Same,High,Same Microsoft Research project,,,,,,,
+fastme/cmd,fastme/cmd,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+fastphylo/*,fastphylo/*,Same,round1_confident,round_1,False,A09,Same,High,,,,,,,,
+fastqscreen/*,fastqscreen/*,,unresolved_soft,,True,A08,Same,Low,"Looks like same, but link on first software does not work",soft_disagree,A01,Unclear,Medium,A15,Same,High
+fastqsplitter/*,fastqsplitter/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+faststructure/*,faststructure/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+fastuniq/cmd,fastuniq/cmd,Same,round2_consensus,round_2,True,A16,Unclear,High,NO Link in sofware B,agree,A09,Same,Low,A14,Same,Low
+fatotwobit/cmd,fatotwobit/cmd,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+fcs/*,fcs/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+feems/*,feems/*,Same,round1_confident,round_1,False,A02,Same,Medium,"Same authors, same name and description. Cannot check the links in first one (404)",,,,,,,
+ffpphylogeny/*,ffpphylogeny/*,,unresolved_soft,,True,A04,Unclear,High,,soft_disagree,A03,Same,Low,A05,Unclear,Medium
+finder/*,finder/*,Different,round1_confident,round_1,False,A04,Different,Medium,,,,,,,,
+finestructure/cmd,finestructure/cmd,Same,round1_confident,round_1,False,A02,Same,Medium,same name and description. The links are related to the same author. Seems different versions.,,,,,,,
+flams/*,flams/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+flash/cmd,flash/cmd,Same,round2_consensus,round_2,True,A07,Different,Low,Not enough information. It seems they do different things,agree,A03,Same,Low,A12,Same,High
+flexynesis/*,flexynesis/*,Unclear,round2_consensus,round_2,True,A04,Unclear,High,,agree,A01,Unclear,Medium,A02,Unclear,High
+flowcut/lib,flowcut/lib,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+foldcomp/*,foldcomp/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+footprint/cmd,footprint/cmd,,unresolved_soft,,True,A05,Unclear,High,,soft_disagree,A08,Unclear,High,A15,Same,High
+formatmetaphlan2output/*,formatmetaphlan2output/*,Same,round1_confident,round_1,False,A03,Same,Medium,"I think this software are the same but, I am not sure.",,,,,,,
+foundinpd/*,foundinpd/*,Different,round1_confident,round_1,False,A02,Different,High,"Different author, name, description, links",,,,,,,
+fpocket/*__pair_1,fpocket/*,Unclear,round2_consensus,round_2,True,A03,Same,Low,"I think are the same, but the option B don`t have enough information",agree,A04,Unclear,Medium,A06,Unclear,Low
+fpocket/*__pair_2,fpocket/*,Unclear,round2_consensus,round_2,True,A08,Unclear,High,Not enough info,agree,A06,Unclear,Low,A16,Unclear,High
+fqtools/*,fqtools/*,,unresolved_soft,,True,A01,Unclear,Medium,"description looks the same, but link in A doesn't work",soft_disagree,A06,Unclear,Low,A13,Different,Medium
+fqtrim/cmd,fqtrim/cmd,Same,round1_confident,round_1,False,A10,Same,High,Both software annotation refers in the links to the same tool and webpage.,,,,,,,
+freebayes/*__pair_1,freebayes/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+freebayes/*__pair_2,freebayes/*,Different,round1_confident,round_1,False,A11,Different,Medium,forked one from the other,,,,,,,
+freec/*__pair_1,freec/*,Same,round1_confident,round_1,False,A05,Same,High,Same website referenced from github,,,,,,,
+freec/*__pair_2,freec/*,Same,round1_confident,round_1,False,A03,Same,High,The description and the web are the same,,,,,,,
+fseq/cmd__pair_1,fseq/cmd,Same,round1_confident,round_1,False,A02,Same,Medium,Cannot check B has no links. Same description and name,,,,,,,
+fseq/cmd__pair_2,fseq/cmd,Same,round2_consensus,round_2,True,A03,Same,Low,I think are the same but I don´t have enough information,agree,A12,Same,Low,A14,Same,Medium
+funtoonorm/lib,funtoonorm/lib,Same,round1_confident,round_1,False,A07,Same,High,Authors appear in the same paper. The purpose of both tools is the same,,,,,,,
+fur/*,fur/*,Unclear,round2_consensus,round_2,True,A12,Unclear,High,The second annotation does not have information or links to verify the source.,agree,A05,Unclear,High,A13,Unclear,High
+fusioncatcher/*,fusioncatcher/*,Same,round1_confident,round_1,False,A02,Same,Medium,"Same description, name and label. The person that modify the web in the A appears in the B.",,,,,,,
+gaas/*,gaas/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+gambit/*,gambit/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+gapfiller/*,gapfiller/*,Same,round2_consensus,round_2,True,A14,Unclear,High,,agree,A10,Same,Low,A12,Same,Low
+gatk/*,gatk/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+gblocks/cmd,gblocks/cmd,Same,round1_confident,round_1,False,A10,Same,Medium,"They sare same description, name and version format. However, I don't have access to enough information in software B annotation to check if it is correctly the same tool.",,,,,,,
+gcmodeller/*,gcmodeller/*,Same,round1_confident,round_1,False,A07,Same,High,Same author,,,,,,,
+gcta/cmd,gcta/cmd,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+gdr/*,gdr/*,Different,round1_confident,round_1,False,A01,Different,High,"A is a database, B a package",,,,,,,
+gdsctools/*,gdsctools/*,Same,round1_confident,round_1,False,A06,Same,High,Same purpose and same github repository found in the documentation.,,,,,,,
+gedas/*,gedas/*,,unresolved_soft,,True,A06,Same,Low,"Same purpose, both have a friendly interface and are as old.",soft_disagree,A13,Unclear,Medium,A14,Same,Medium
+gedi/*,gedi/*,Different,round1_confident,round_1,False,A06,Different,High,"Different purposes, programming language, authors and repositories.",,,,,,,
+gemi/*,gemi/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+genbank/*,genbank/*,Different,round1_confident,round_1,False,A01,Different,High,A is a website and B a tool,,,,,,,
+gendb/*,gendb/*,Unclear,round2_consensus,round_2,True,A05,Unclear,Medium,,agree,A09,Unclear,High,A13,Unclear,Medium
+genedb/*,genedb/*,,unresolved_soft,,True,A03,Unclear,Medium,"From the description, they seem similar, but I can’t confirm that they’re the same.",soft_disagree,A06,Unclear,Low,A13,Same,Medium
+geneontologybrowser/*,geneontologybrowser/*,,unresolved_soft,,True,A02,Different,Low,The B links are 404 so cannot check well.,soft_disagree,A08,Different,High,A11,Unclear,High
+geneview/*,geneview/*,Different,round1_confident,round_1,False,A01,Different,Medium,"different description, and although web links don't work in either, i can see it refers to different places",,,,,,,
+genex/*,genex/*,Different,round1_confident,round_1,False,A01,Different,High,"different descriptions, different websites, A is free to download, B is not",,,,,,,
+genie3/lib,genie3/lib,Same,round1_confident,round_1,False,A02,Same,Medium,Same author. The github readme in the first one has the same link to bioconductor as the second one but different versions. Same label,,,,,,,
+gennonh/*,gennonh/*,Same,round1_confident,round_1,False,A06,Same,High,Description of A refers to the webpage of B.,,,,,,,
+genocad/*,genocad/*,,unresolved_soft,,True,A14,Unclear,Medium,,soft_disagree,A01,Unclear,Medium,A10,Same,Medium
+genomedata/*,genomedata/*,Same,round1_confident,round_1,False,A01,Same,High,A is v1.3.3 and B 1.7.4,,,,,,,
+genomicsupersignature/*,genomicsupersignature/*,Same,round1_confident,round_1,False,A06,Same,High,"Same puspose, description authors. A has the repo of the paper, B the repo os the package. Both descriptions and metadata refer to the package, not the paper",,,,,,,
+genppi/*,genppi/*,Same,round1_confident,round_1,False,A08,Same,High,Same author.,,,,,,,
+gentle/*,gentle/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, similar description, different versions",,,,,,,
+geoss/*,geoss/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same authors. Reference between them,,,,,,,
+gepard/*,gepard/*,,unresolved_hard,,True,A01,Unclear,Medium,"link in A leads to a general website, and if i try to use the search bar, no results for 'gepard' are found",hard_disagree,A06,Same,Low,A13,Different,High
+getmlst/*,getmlst/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+gffutils/*,gffutils/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+ghmm/*,ghmm/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+gift/*,gift/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+gmdr/*__pair_1,gmdr/*,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+gmdr/*__pair_2,gmdr/*,Unclear,round2_consensus,round_2,True,A10,Same,Low,"The name is the same for both software, and they look to do almost the same tasks. However, the authors are not the same in the surceforge web (https://gmdr.sourceforge.io/) and the software B annotation.  As the links in the software B are not working it is not possible to be sure they are really the same tool.",agree,A11,Unclear,High,A16,Unclear,High
+gmv/*,gmv/*,Different,round1_confident,round_1,False,A09,Different,High,different purposes,,,,,,,
+gmwi2/*,gmwi2/*,Same,round2_consensus,round_2,True,A07,Different,Low,Not enough information to be more sure,agree,A04,Same,High,A09,Same,High
+gnat/*,gnat/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+gnet2/*,gnet2/*,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+godmd/*,godmd/*,Same,round1_confident,round_1,False,A05,Same,High,,,,,,,,
+gotohscan/cmd,gotohscan/cmd,Same,round1_confident,round_1,False,A05,Same,High,,,,,,,,
+gprofiler/*,gprofiler/*,Different,round1_confident,round_1,False,A05,Different,High,very different versions of the same tool one is deprecated,,,,,,,
+gramm/*,gramm/*,Same,round1_confident,round_1,False,A06,Same,High,Both are the R implementation of GRaMM by the same author.,,,,,,,
+grand/*,grand/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+grape/*,grape/*,Different,round1_confident,round_1,False,A05,Different,Medium,most probably different because of different functionality,,,,,,,
+greylag/*,greylag/*,,unresolved_soft,,True,A09,Unclear,High,link in B doesnt work,soft_disagree,A11,Different,High,A12,Unclear,Medium
+grimer/*,grimer/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+groot/*,groot/*,Different,round2_consensus,round_2,True,A03,Different,Low,,agree,A06,Different,High,A10,Different,High
+gsalign/*,gsalign/*,Different,round1_confident,round_1,False,A10,Different,High,"The purpose description in both annotations is different. Moreover, the authors and the real names of the tools on the different websites are different.",,,,,,,
+gsasnp/*,gsasnp/*,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+gsearch/*,gsearch/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purposes, sources and authors",,,,,,,
+gsnap/cmd,gsnap/cmd,,unresolved_soft,,True,A02,Unclear,High,Cannot be sure. B has no clear info.,soft_disagree,A05,Unclear,Low,A12,Same,High
+gtdb/*,gtdb/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+gtftools/*,gtftools/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same contact person. And same readme content.,,,,,,,
+gtools/*,gtools/*,Different,round1_confident,round_1,False,A07,Different,High,"Different description, authors and name",,,,,,,
+guideseq/*,guideseq/*,Different,round1_confident,round_1,False,A09,Different,High,one is the software the other the bioconductor package,,,,,,,
+gxformat2/*,gxformat2/*,Same,round2_consensus,round_2,True,A10,Unclear,Medium,The main GitHub repository of software A annotation forked the galaxy repository in its own.,agree,A09,Same,High,A12,Same,High
+halx/*,halx/*,Different,round1_confident,round_1,False,A12,Different,High,"different authors, different descriptions",,,,,,,
+hap.py/*,hap.py/*,,unresolved_soft,,True,A05,Same,Low,literally same description and comparable versions,soft_disagree,A09,Same,Low,A13,Unclear,Medium
+haphpipe/*,haphpipe/*,Same,round1_confident,round_1,False,A10,Same,High,Both annotations share the same name and paper references in their repositories and documentation.,,,,,,,
+haplogrep/*,haplogrep/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+haploview/*,haploview/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+happy/*,happy/*,Different,round1_confident,round_1,False,A07,Different,High,"Different names, different authors, different sources",,,,,,,
+hat/*,hat/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different descriptions and authors,,,,,,,
+hclust/cmd,hclust/cmd,,unresolved_soft,,True,A01,Unclear,High,"not enough info for B, links in A don't open (at least in my laptop), so i can only say that the description is a bit different",soft_disagree,A05,Unclear,High,A15,Different,High
+heatplus/*,heatplus/*,Different,round1_confident,round_1,False,A09,Different,High,source code vs package,,,,,,,
+heinz/*,heinz/*,Same,round1_confident,round_1,False,A01,Same,High,github is the same for both,,,,,,,
+helixer/cmd,helixer/cmd,Same,round2_consensus,round_2,True,A06,Same,Low,B readme mentions a galaxy installation,agree,A12,Same,High,A15,Same,High
+hemdag/*,hemdag/*,Same,round2_consensus,round_2,True,A07,Same,Low,Not enough information to be more sure,agree,A10,Same,High,A16,Same,High
+hera/*,hera/*,Different,round2_consensus,round_2,True,A01,Different,Low,"A link doesn't work, but descriptions are different",agree,A02,Different,Medium,A04,Different,High
+hermes/*,hermes/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+hgc/lib,hgc/lib,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+hicexplorer/*,hicexplorer/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same author. Same paper citation in both.,,,,,,,
+hicgan/*,hicgan/*,Different,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A10,Different,High,A13,Different,High
+hichipper/*,hichipper/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+hint/*,hint/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+hippo/*,hippo/*,Different,round1_confident,round_1,False,A07,Different,Medium,Different purpose and sources,,,,,,,
+hmcan/*,hmcan/*,Same,round1_confident,round_1,False,A05,Same,Medium,"Same project, authors.. Biotools record needs to be updated,",,,,,,,
+hmmcopy/*,hmmcopy/*,Different,round1_confident,round_1,False,A06,Different,Medium,"Used together, but they are different. This si explicit in the description of A.",,,,,,,
+hmmratac/*,hmmratac/*,,unresolved_hard,,True,A08,Unclear,Low,"Seems like first software was removed from Bioconductor, so it no longer exists",hard_disagree,A03,Same,Low,A05,Different,High
+homer/*,homer/*,Same,round1_confident,round_1,False,A05,Same,High,,,,,,,,
+homsi/*,homsi/*,Same,round2_consensus,round_2,True,A04,Same,Low,,agree,A07,Same,High,A10,Same,High
+hops/*,hops/*,Different,round1_confident,round_1,False,A08,Different,High,Different descriptions,,,,,,,
+hotspot3d/*,hotspot3d/*,Same,round2_consensus,round_2,True,A09,Unclear,High,link in A doesnt work,agree,A07,Same,Medium,A11,Same,High
+hrm/*,hrm/*,Different,round1_confident,round_1,False,A06,Different,Medium,Totally different purposes,,,,,,,
+hsdfinder/*,hsdfinder/*,Same,round1_confident,round_1,False,A08,Same,High,"Same functionality, same author in both",,,,,,,
+htseq/*__pair_1,htseq/*,Same,round1_confident,round_1,False,A15,Same,High,"The individual bio.tools entry for ""release_0.9.1"" is an old version of the other entry. Indeed authors in the old version redirects to the new one.",,,,,,,
+htseq/*__pair_2,htseq/*,Same,round1_confident,round_1,False,A01,Same,High,"A is the old repo, B the new",,,,,,,
+htsinfer/*,htsinfer/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+humann2/*,humann2/*,Same,round1_confident,round_1,False,A12,Same,High,"same tool, different instances (galaxy vs git)",,,,,,,
+hydra/*,hydra/*,Different,round2_consensus,round_2,True,A08,Unclear,Low,Links on first software do not work,agree,A05,Different,Low,A14,Different,Low
+hymet/*,hymet/*,Same,round2_consensus,round_2,True,A15,Unclear,High,"Both entries correspond to the HYMET software. However, the one at bio.tools is an old version of it (up to version 1.0), while the one registered in bioconda is after such a release (e.g. 1.2.0).",agree,A10,Same,High,A16,Same,Medium
+hyphy/*,hyphy/*,Same,round1_confident,round_1,False,A02,Same,Medium,"Same contact person, similar description",,,,,,,
+iadhore/cmd,iadhore/cmd,Unclear,round2_consensus,round_2,True,A06,Same,Low,Very little info,agree,A03,Unclear,High,A11,Unclear,Low
+iassembler/cmd,iassembler/cmd,Same,round1_confident,round_1,False,A07,Same,High,Little information but the same for both tools,,,,,,,
+ibex/*,ibex/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+ica/*__pair_1,ica/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+ica/*__pair_2,ica/*,Different,round1_confident,round_1,False,A10,Different,High,Software A annotation: Insilicos Cloud Army  and software B annotation: Independent Component Analysis for Unraveling the Complexity of Cancer Omics Datasets. Different descriptions and authors.,,,,,,,
+idconvert/cmd,idconvert/cmd,Same,round1_confident,round_1,False,A05,Same,Medium,,,,,,,,
+ideal/*,ideal/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+idr/*,idr/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+imagene/*,imagene/*,Different,round1_confident,round_1,False,A09,Different,High,different repos,,,,,,,
+imap/*,imap/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+imas/*,imas/*,Different,round1_confident,round_1,False,A06,Different,Medium,Different purposes,,,,,,,
+imdev/*,imdev/*,Same,round1_confident,round_1,False,A08,Same,High,Same links,,,,,,,
+immucellaimouse/*,immucellaimouse/*,Same,round1_confident,round_1,False,A08,Same,High,Same description and author,,,,,,,
+imp/*,imp/*,Different,round2_consensus,round_2,True,A03,Different,Low,I think this software are different because the description are diferent but the link in the option A don´t working and i don´t have enough information for confirme,agree,A01,Different,Medium,A12,Different,High
+inforna/*__pair_1,inforna/*,Same,round1_confident,round_1,False,A03,Same,Medium,For the description I think are the same but in the option A the link don´t working and I can´t to confirm,,,,,,,
+inforna/*__pair_2,inforna/*,Same,round1_confident,round_1,False,A09,Same,High,,,,,,,,
+intact/*__pair_1,intact/*,Different,round2_consensus,round_2,True,A16,Different,Low,,agree,A04,Different,High,A14,Different,Medium
+intact/*__pair_2,intact/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes and authors,,,,,,,
+intarna/*,intarna/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+intenz/*,intenz/*,Different,round1_confident,round_1,False,A09,Different,Medium,Links in B dont work,,,,,,,
+interaccircos/lib,interaccircos/lib,Same,round1_confident,round_1,False,A08,Same,High,Author of second software is the owner of the github listed int he first one,,,,,,,
+intervalstats/cmd,intervalstats/cmd,Unclear,round2_consensus,round_2,True,A16,Unclear,High,There are no cliccable links in B,agree,A01,Unclear,Medium,A10,Unclear,Medium
+ipath/*,ipath/*,Different,round1_confident,round_1,False,A08,Different,High,"One tries to find predictor genes based on paths, the other is a pathway visualizator.",,,,,,,
+iqtree/*,iqtree/*,Same,round1_confident,round_1,False,A05,Same,High,Galaxy recipe for the old IQ-TREE versions,,,,,,,
+irfinder/*,irfinder/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+iris/*,iris/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+irma/cmd,irma/cmd,,unresolved_soft,,True,A02,Unclear,High,B has no data,soft_disagree,A08,Unclear,High,A15,Same,High
+iseeu/*,iseeu/*,Different,round1_confident,round_1,False,A10,Different,High,The description and GitHub repositories is complitely different.,,,,,,,
+iso2l/*,iso2l/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same name and links. Similar description,,,,,,,
+isoem/cmd,isoem/cmd,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+ivar/*,ivar/*,Different,round1_confident,round_1,False,A01,Different,High,"different repos, different descriptions",,,,,,,
+jaga/*,jaga/*,,unresolved_hard,,True,A05,Unclear,Medium,Although the functionality seems to be the same no common points found...,hard_disagree,A02,Same,Medium,A11,Different,High
+jamg/*,jamg/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+jamm/*,jamm/*,Same,round1_confident,round_1,False,A05,Same,Medium,,,,,,,,
+jannovar/*,jannovar/*,Same,round1_confident,round_1,False,A02,Same,High,Similar description. Same link found in both.,,,,,,,
+jbrowse/*,jbrowse/*,Same,round1_confident,round_1,False,A12,Same,High,"same description, same project (GMOD)",,,,,,,
+jvarkitwgscoverageplotter/cmd,jvarkitwgscoverageplotter/cmd,Same,round1_confident,round_1,False,A10,Same,Medium,"Both software look almost the same in terms of name and version. Given the type of name, it is unlikely that it is not the same software, but there are not enough references to to be absolutely sure.",,,,,,,
+jvenn/cmd,jvenn/cmd,Unclear,round2_consensus,round_2,True,A16,Unclear,High,There are no links in the software B,agree,A03,Unclear,Medium,A13,Unclear,Medium
+kallisto/*,kallisto/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+kanalyze/*,kanalyze/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+kataegis/*,kataegis/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+kebabs/lib,kebabs/lib,Same,round1_confident,round_1,False,A01,Same,High,"link in web in A says is a legacy version, and redirects you to B repository",,,,,,,
+kggseq/cmd,kggseq/cmd,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and sources,,,,,,,
+king/cmd,king/cmd,,unresolved_soft,,True,A11,Same,Low,No comparison without second site doc,soft_disagree,A14,Same,High,A16,Unclear,High
+kma/cmd,kma/cmd,Same,round1_confident,round_1,False,A05,Same,High,same repository and description,,,,,,,
+kmc/*,kmc/*,Same,round2_consensus,round_2,True,A03,Same,Low,The description is very similar.,agree,A11,Same,High,A12,Same,High
+kmerfinder/cmd,kmerfinder/cmd,Unclear,round2_consensus,round_2,True,A12,Unclear,High,"The second annotation does not have links, so I cannot verify the source",agree,A04,Unclear,High,A13,Unclear,Medium
+knot/*,knot/*,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+konezumiaid/*,konezumiaid/*,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+kraken2tax/*,kraken2tax/*,Same,round1_confident,round_1,False,A01,Same,High,"A is the repo, B is galaxy",,,,,,,
+krakentaxonomyreport/*,krakentaxonomyreport/*,Same,round1_confident,round_1,False,A12,Same,High,"same tool, different instances (galaxy vs git)",,,,,,,
+krakenuniq/*,krakenuniq/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+krocus/*,krocus/*,Same,round1_confident,round_1,False,A06,Same,Medium,"Repositry of A is an old, outdated, fork of repository of B.",,,,,,,
+ksnp/*,ksnp/*,,unresolved_soft,,True,A09,Unclear,High,,soft_disagree,A03,Unclear,Medium,A08,Different,High
+lachesis/*,lachesis/*,Different,round1_confident,round_1,False,A07,Different,High,They do different things,,,,,,,
+lca/*,lca/*,Different,round1_confident,round_1,False,A07,Different,Medium,It seems they do different things,,,,,,,
+lca1/*,lca1/*,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+leapr/lib,leapr/lib,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+leehom/*,leehom/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+libgenome/*,libgenome/*,Same,round1_confident,round_1,False,A06,Same,High,Exact same description,,,,,,,
+lipidsigr/*,lipidsigr/*,Same,round1_confident,round_1,False,A12,Same,High,"same descriptions, same authors",,,,,,,
+lipidwrapper/*,lipidwrapper/*,Different,round2_consensus,round_2,True,A01,Unclear,Medium,majority of links don't work,agree,A04,Different,High,A07,Different,Medium
+lipidxplorer/*,lipidxplorer/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+liquorice/*,liquorice/*,Same,round1_confident,round_1,False,A10,Same,High,Both have the same name format and the same documentation linked. Also they share author.,,,,,,,
+lisica/*,lisica/*,,unresolved_soft,,True,A11,Same,Low,,soft_disagree,A01,Unclear,Medium,A02,Same,Low
+lncrna/*,lncrna/*,Different,round1_confident,round_1,False,A06,Different,Medium,"Both deal with lncRNA, but do not perform the same things. A is a portal for annotation based on Hi-C data while B is an R package to analyse lncRNA. No common links or authors.",,,,,,,
+locarna/*,locarna/*,Same,round1_confident,round_1,False,A16,Same,Medium,http://www.bioinf.uni-freiburg.de/Software/LocARNA/ does not work,,,,,,,
+locater/*,locater/*,Different,round1_confident,round_1,False,A01,Different,High,different description and repos,,,,,,,
+locuszoomr/*,locuszoomr/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+logomaker/lib,logomaker/lib,Same,round1_confident,round_1,False,A03,Same,Medium,they have the same readthedocs,,,,,,,
+lookseq/*,lookseq/*,Same,round1_confident,round_1,False,A06,Same,High,Repository in B is webpage in A,,,,,,,
+lra/*,lra/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+ltrfinder/*,ltrfinder/*,,unresolved_soft,,True,A03,Same,Low,"I'd say they're the same tool, but the link for option A doesn't work.",soft_disagree,A02,Same,High,A16,Unclear,Medium
+ma/*,ma/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+maaslin2/*,maaslin2/*,Same,round2_consensus,round_2,True,A16,Same,Low,same but different versions,agree,A02,Same,High,A05,Same,High
+mach2/*,mach2/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+macpepdb/*,macpepdb/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and sources,,,,,,,
+mafft/cmd,mafft/cmd,Same,round1_confident,round_1,False,A09,Same,High,same webpage,,,,,,,
+mageck/*__pair_1,mageck/*,Same,round1_confident,round_1,False,A09,Same,High,same links,,,,,,,
+mageck/*__pair_2,mageck/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+magellan/*,magellan/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+magicblast/cmd,magicblast/cmd,Same,round2_consensus,round_2,True,A09,Same,Low,no links in B,agree,A05,Same,Low,A12,Same,High
+magictool/*,magictool/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+magpie/*,magpie/*,Different,round1_confident,round_1,False,A02,Different,High,"Different github repositories, descriptions and dates.",,,,,,,
+maltcms/*,maltcms/*,Same,round1_confident,round_1,False,A08,Same,High,Same description and author,,,,,,,
+mango/*__pair_1,mango/*,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+mango/*__pair_2,mango/*,Same,round1_confident,round_1,False,A02,Same,High,"Same links found in both. Same name, label, license",,,,,,,
+manorm/*,manorm/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+mapper/cmd,mapper/cmd,,unresolved_soft,,True,A01,Unclear,Medium,not enough info in B,soft_disagree,A05,Different,High,A11,Unclear,High
+mapsembler2/cmd,mapsembler2/cmd,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A12,Same,High,A16,Unclear,Low
+mapsplice/*,mapsplice/*,Different,round1_confident,round_1,False,A09,Different,High,objective very different,,,,,,,
+markermag/*,markermag/*,Same,round1_confident,round_1,False,A09,Same,High,same author,,,,,,,
+mars/*,mars/*,Different,round1_confident,round_1,False,A11,Different,Medium,,,,,,,,
+masspix/cmd,masspix/cmd,Same,round1_confident,round_1,False,A12,Same,Medium,"the second annotation does not have links to confirm, but description is exactly the same",,,,,,,
+matchminer/*,matchminer/*,,unresolved_soft,,True,A09,Unclear,High,links in A dont work,soft_disagree,A11,Unclear,Low,A15,Different,High
+matlab/*,matlab/*,Different,round1_confident,round_1,False,A06,Different,High,"A is the general MATLAB, while B is a specific tool to access bioportal from MATLAB.",,,,,,,
+maven/*,maven/*,Different,round1_confident,round_1,False,A06,Different,Medium,Threy have different purposes and were developed by different groups.,,,,,,,
+maxquant/cmd,maxquant/cmd,,unresolved_soft,,True,A14,Unclear,Medium,,soft_disagree,A05,Same,Low,A08,Unclear,High
+mcross/*,mcross/*,Different,round1_confident,round_1,False,A09,Different,High,B repo is obsolete,,,,,,,
+mdr/*,mdr/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+mdust/cmd,mdust/cmd,Different,round1_confident,round_1,False,A15,Different,Medium,,,,,,,,
+mea/cmd__pair_1,mea/cmd,,unresolved_soft,,True,A06,Same,Low,Same purpose and same version,soft_disagree,A05,Unclear,Medium,A10,Same,Medium
+mea/cmd__pair_2,mea/cmd,Unclear,round2_consensus,round_2,True,A05,Different,Low,different functionality and versions.,agree,A08,Unclear,High,A16,Unclear,High
+meat/*,meat/*,Different,round1_confident,round_1,False,A06,Different,Medium,Different purposes and no common authors,,,,,,,
+medlineranker/web,medlineranker/web,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+megapath/*,megapath/*,Different,round1_confident,round_1,False,A13,Different,Medium,,,,,,,,
+memo/*,memo/*,Different,round1_confident,round_1,False,A10,Different,High,"Name format, authors, description and GitHub repository are different.",,,,,,,
+memote/*,memote/*,Same,round1_confident,round_1,False,A07,Same,High,"Same ""ReadTheDocs""",,,,,,,
+mendelscan/*,mendelscan/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+mercat/*,mercat/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+merlinsysbio/*,merlinsysbio/*,Same,round1_confident,round_1,False,A10,Same,High,"Bothe share similar description, authors and same main webpage.",,,,,,,
+metabase/db,metabase/db,Different,round2_consensus,round_2,True,A16,Unclear,High,No working link in software a,agree,A01,Different,Low,A04,Different,High
+metabcombiner/lib,metabcombiner/lib,Same,round1_confident,round_1,False,A02,Same,Medium,Same authors and descriptions. Cannot compare links properly but appear same authors in A github as B,,,,,,,
+metabolabpy/*,metabolabpy/*,Same,round1_confident,round_1,False,A08,Same,High,Same description and author,,,,,,,
+metacluster/cmd,metacluster/cmd,Same,round1_confident,round_1,False,A06,Same,High,"Same purpose, description, and website",,,,,,,
+metaerg/*,metaerg/*,Same,round1_confident,round_1,False,A03,Same,Medium,,,,,,,,
+metageneannotator/cmd,metageneannotator/cmd,,unresolved_soft,,True,A09,Same,Low,seems the same but no links in B,soft_disagree,A13,Unclear,Medium,A15,Same,High
+metamobilepicker/*,metamobilepicker/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+metapath/*,metapath/*,Different,round2_consensus,round_2,True,A03,Unclear,High,There is very little information available on either option to allow for a comparison.,agree,A02,Different,Medium,A04,Different,High
+metapop/*,metapop/*,Different,round1_confident,round_1,False,A12,Different,Medium,"different authors, different descriptions, very similar names",,,,,,,
+metaprism/cmd,metaprism/cmd,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+metavar/*,metavar/*,Different,round2_consensus,round_2,True,A16,Different,Low,I think that are not the same one since the link it goes to a different tool,agree,A13,Different,High,A15,Different,High
+metaxa/cmd,metaxa/cmd,,unresolved_hard,,True,A15,Unclear,High,One version (bio.tools) has been superseded by the version at bioconda according to the author,hard_disagree,A03,Different,Low,A16,Same,Medium
+metfrag/cmd,metfrag/cmd,,unresolved_soft,,True,A04,Unclear,High,,soft_disagree,A12,Same,High,A16,Unclear,High
+methpipe/*,methpipe/*,Same,round1_confident,round_1,False,A07,Same,High,Same documentation,,,,,,,
+methylscaper/*,methylscaper/*,Same,round1_confident,round_1,False,A13,Same,Medium,,,,,,,,
+methylsig/*,methylsig/*,Same,round1_confident,round_1,False,A05,Same,High,same readme,,,,,,,
+metilene/cmd,metilene/cmd,Different,round1_confident,round_1,False,A08,Different,Medium,"I don't know what ""bisulfite sequencing data"" is",,,,,,,
+mgescan/*,mgescan/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+mgfformatter/cmd,mgfformatter/cmd,,unresolved_soft,,True,A02,Unclear,High,Seems same but B has no info to verify it,soft_disagree,A03,Same,Low,A16,Unclear,Low
+mglex/*,mglex/*,Same,round1_confident,round_1,False,A15,Same,High,One is a fork from the other one to fix a bug,,,,,,,
+mia/*__pair_1,mia/*,Different,round1_confident,round_1,False,A06,Different,Medium,Different purpose,,,,,,,
+mia/*__pair_2,mia/*,Different,round1_confident,round_1,False,A12,Different,High,"different description, different authors, different links",,,,,,,
+miamexpress/*,miamexpress/*,Same,round2_consensus,round_2,True,A04,Unclear,Low,,agree,A10,Same,Medium,A12,Same,High
+miga/*,miga/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+mikado/*,mikado/*,Same,round1_confident,round_1,False,A02,Same,High,A is a fork of B. Have the same description in the repo word by word. Same author and name,,,,,,,
+mindthegap/*,mindthegap/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+miner/*,miner/*,Different,round1_confident,round_1,False,A09,Different,High,different purpose,,,,,,,
+minia/*,minia/*,Same,round1_confident,round_1,False,A08,Same,High,Same description an author,,,,,,,
+mintmap/*,mintmap/*,Same,round1_confident,round_1,False,A06,Same,High,Documentation of A is repository of B.,,,,,,,
+mirplant/*,mirplant/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+mirprefer/*,mirprefer/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+mirureader/cmd,mirureader/cmd,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A12,Same,High,A16,Unclear,Medium
+mitohifi/cmd,mitohifi/cmd,Same,round1_confident,round_1,False,A10,Same,High,"Versions of Software A and Software B are out of date compared to the latest version on GitHub. The phrase “assemble mitogenomes from PacBio HiFi reads”, which appears in the description of Software B, is copied verbatim into the README file for Software A. The case of the name is identical. I would not consider the confidence level to be high, as there are no links to confirm that it is the same software, but there are several indications pointing to a high probability.",,,,,,,
+mlst/*,mlst/*,Different,round1_confident,round_1,False,A02,Different,Medium,A has no links available to check. Different description.,,,,,,,
+mmdb/db,mmdb/db,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+mobster/*,mobster/*,Same,round1_confident,round_1,False,A12,Same,High,"similar description, same authors",,,,,,,
+modeltest/*,modeltest/*,Different,round2_consensus,round_2,True,A16,Unclear,High,The link in A does not work;: 404 Error,agree,A05,Different,High,A13,Different,High
+modlamp/lib,modlamp/lib,Same,round1_confident,round_1,False,A10,Same,Medium,The description of the purpose of both software is almost the same. The name of the author of software A annotation appears in the documentation and website of software B annotation. The link to the software A doesn't work to check if really the same tool. NOTE: the author name is Gisbert Schneider and others.,,,,,,,
+mofa/*__pair_1,mofa/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+mofa/*__pair_2,mofa/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+molgenis/*,molgenis/*,Same,round1_confident,round_1,False,A12,Same,High,"same web, same authors, similar description",,,,,,,
+moose/*,moose/*,Same,round1_confident,round_1,False,A06,Same,Medium,"Same purpose, description, name and author",,,,,,,
+morpholibj/*,morpholibj/*,Same,round1_confident,round_1,False,A03,Same,High,They refer to one another.,,,,,,,
+mosclip/*,mosclip/*,Same,round1_confident,round_1,False,A08,Same,High,"First software seems the base for the second, more refined bioconductor tool. Same first Author.",,,,,,,
+moss/*,moss/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+most/*,most/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+motifcounter/*,motifcounter/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+motifscan/*,motifscan/*,Different,round1_confident,round_1,False,A07,Different,Medium,They look to have different purpose,,,,,,,
+mousefm/*,mousefm/*,Same,round1_confident,round_1,False,A01,Same,High,"A is the backend, B the client",,,,,,,
+mpa/*,mpa/*,Different,round2_consensus,round_2,True,A01,Different,Low,"links in A don't work, but name is different and different authors",agree,A10,Different,High,A14,Different,Low
+mpaserver/*,mpaserver/*,Same,round1_confident,round_1,False,A02,Same,High,Same link to the same repo in github.,,,,,,,
+mpralib/*,mpralib/*,Same,round1_confident,round_1,False,A06,Same,High,Same purpose. Github of B found in documentation of A and documentation of A found in repository of B. Same publication.,,,,,,,
+mreps/*,mreps/*,Same,round2_consensus,round_2,True,A16,Unclear,Low,According to the desctiption they should be the same but the links in a don't work so I cannot check,agree,A06,Same,Medium,A12,Same,High
+ms/cmd,ms/cmd,Same,round1_confident,round_1,False,A05,Same,High,,,,,,,,
+msdb/*,msdb/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+msfragger/*,msfragger/*,Different,round1_confident,round_1,False,A09,Different,High,A includes B,,,,,,,
+msi/*,msi/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+msigdb/*,msigdb/*,Different,round1_confident,round_1,False,A04,Different,Medium,,,,,,,,
+msms/cmd,msms/cmd,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+mspc/*,mspc/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+msprep/*,msprep/*,Same,round1_confident,round_1,False,A07,Same,High,Same author and purpose,,,,,,,
+msstats/cmd,msstats/cmd,Unclear,round2_consensus,round_2,True,A14,Same,Low,,agree,A03,Unclear,High,A16,Unclear,High
+mstmap/cmd,mstmap/cmd,Same,round1_confident,round_1,False,A10,Same,High,Both software share the same description in their webpages.,,,,,,,
+mugsy/cmd,mugsy/cmd,,unresolved_soft,,True,A12,Unclear,High,second annotation does not have sources to verify,soft_disagree,A06,Same,Low,A11,Unclear,Low
+mulea/*,mulea/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and author,,,,,,,
+multicrispr/*,multicrispr/*,Same,round1_confident,round_1,False,A01,Same,High,"A is an old repository, B is the newest one",,,,,,,
+multigps/cmd,multigps/cmd,Same,round1_confident,round_1,False,A07,Same,Medium,It looks like the same tool (same version and name) but not enough information,,,,,,,
+multimir/*,multimir/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+multispeciesorthologousmicrosats/*,multispeciesorthologousmicrosats/*,Unclear,round2_consensus,round_2,True,A16,Unclear,High,There are no links in software b,agree,A04,Unclear,High,A09,Unclear,High
+multiwgcna/lib,multiwgcna/lib,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+multovl/*,multovl/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, same description",,,,,,,
+mummergpu/*,mummergpu/*,Same,round1_confident,round_1,False,A07,Same,High,Same author and purpose,,,,,,,
+musket/*,musket/*,Same,round1_confident,round_1,False,A06,Same,High,Same purpose and A webpage found in B,,,,,,,
+mustang/cmd,mustang/cmd,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+mvpa/*,mvpa/*,Different,round1_confident,round_1,False,A12,Different,High,"different authors, different descriptions",,,,,,,
+mykrobeparser/cmd,mykrobeparser/cmd,Unclear,round2_consensus,round_2,True,A10,Same,Low,"Looks like the same as both are for an R library with the same version, but there is not much more information to ensure it.",agree,A11,Unclear,High,A16,Unclear,High
+myrimatch/cmd,myrimatch/cmd,,unresolved_soft,,True,A14,Unclear,Medium,,soft_disagree,A03,Different,Low,A09,Unclear,High
+mzdock/*,mzdock/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, similar description",,,,,,,
+nanonet/cmd,nanonet/cmd,Different,round1_confident,round_1,False,A07,Different,Medium,It seems they don't do the same thing,,,,,,,
+nanor/*,nanor/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, similar description",,,,,,,
+nastiseq/cmd,nastiseq/cmd,,unresolved_soft,,True,A13,Unclear,High,,soft_disagree,A05,Unclear,Medium,A09,Same,Low
+neatgenreads/cmd,neatgenreads/cmd,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+needle/*,needle/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+neuroml/*,neuroml/*,Same,round1_confident,round_1,False,A08,Same,Medium,Same logo although web links go to different pages,,,,,,,
+newickutils/*,newickutils/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+nextalign/cmd,nextalign/cmd,Same,round2_consensus,round_2,True,A04,Unclear,Medium,,agree,A02,Same,Low,A03,Same,Medium
+ngs.plot/cmd,ngs.plot/cmd,Unclear,round2_consensus,round_2,True,A12,Unclear,High,"The second annotation does not have links or information, so I cannot verify the source",agree,A03,Unclear,Medium,A05,Unclear,Medium
+ngsep/*,ngsep/*,Same,round2_consensus,round_2,True,A16,Same,Low,,agree,A10,Same,High,A11,Same,High
+ngsrelate/*,ngsrelate/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+ngsreports/*,ngsreports/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+nucleosomeprediction/cmd,nucleosomeprediction/cmd,Same,round2_consensus,round_2,True,A02,Same,Low,Cannot check in accuracy. 404 links. Same name and label. Same origin in link.,agree,A12,Same,High,A13,Same,Medium
+oases/*,oases/*,Same,round1_confident,round_1,False,A01,Same,High,the bioconda link in A has B github on it,,,,,,,
+obi/*,obi/*,Different,round1_confident,round_1,False,A07,Different,Medium,Not enough information to be more sure,,,,,,,
+obisindicators/cmd,obisindicators/cmd,Same,round1_confident,round_1,False,A07,Same,High,Little information but it seems the are the same,,,,,,,
+obitools/cmd,obitools/cmd,Same,round1_confident,round_1,False,A10,Same,High,"Both software have the same purpose and name. Moreover, it is possible to find the same GitHub repository in all cases.",,,,,,,
+octopus/*,octopus/*,Different,round1_confident,round_1,False,A09,Different,High,different objectives,,,,,,,
+oligoarrayaux/cmd,oligoarrayaux/cmd,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+oligomap/*__pair_1,oligomap/*,Same,round1_confident,round_1,False,A05,Same,Medium,"same author, description. biotools links are broken",,,,,,,
+oligomap/*__pair_2,oligomap/*,Different,round1_confident,round_1,False,A06,Different,Medium,Different purposes,,,,,,,
+olivar/*,olivar/*,Same,round1_confident,round_1,False,A09,Same,Medium,same but one in github and the other in gitlab,,,,,,,
+olsdialog/*,olsdialog/*,Same,round1_confident,round_1,False,A01,Same,High,both A and B end up in the same repo,,,,,,,
+omssa/cmd,omssa/cmd,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+oncocnv/*,oncocnv/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+oncotator/*,oncotator/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+ontocat/*,ontocat/*,,unresolved_soft,,True,A13,Unclear,High,,soft_disagree,A02,Same,Medium,A16,Unclear,High
+ontologizer/*,ontologizer/*,Same,round1_confident,round_1,False,A08,Same,Medium,Same author,,,,,,,
+opal/*,opal/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+openms/*,openms/*,Same,round1_confident,round_1,False,A09,Same,High,,,,,,,,
+openpepxl/cmd,openpepxl/cmd,,unresolved_soft,,True,A09,Same,Low,galaxy link doesnt work,soft_disagree,A07,Different,Low,A14,Unclear,Medium
+opensegspim/*,opensegspim/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+opentargets/*,opentargets/*,Different,round1_confident,round_1,False,A09,Different,High,one is the software the other the client for the REST API,,,,,,,
+oppl/*,oppl/*,,unresolved_soft,,True,A16,Unclear,Medium,,soft_disagree,A06,Unclear,Low,A15,Same,High
+orfer/*,orfer/*,Same,round2_consensus,round_2,True,A01,Same,Low,"same description, but no links working for B",agree,A03,Same,Medium,A16,Same,Low
+orfquant/*,orfquant/*,Different,round2_consensus,round_2,True,A10,Unclear,Medium,"The software B annotation is a fork of the original repository in software A annotation. However, the person who did the fork appears in the team of contributors in the original github repository.",agree,A03,Different,Medium,A09,Different,High
+orientationpy/cmd,orientationpy/cmd,Same,round2_consensus,round_2,True,A10,Same,Low,"IMPORTANT: Looks like the same tool as they share the same name, versión and similar description, but there is not enough information to confirm this. THIS COULD BE OLSO CONSIDERED UNCLEAR.",agree,A05,Same,Low,A12,Same,High
+orthomcl/*,orthomcl/*,,unresolved_hard,,True,A16,Unclear,Medium,,hard_disagree,A03,Different,Low,A15,Same,High
+p3bsseq/*,p3bsseq/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+pairtools/*,pairtools/*,Same,round1_confident,round_1,False,A06,Same,High,"Similar purpose. conda and github are mentioned in the documention, both of which appear in B",,,,,,,
+pals/*,pals/*,Different,round1_confident,round_1,False,A09,Different,High,same name but different objective and different authors,,,,,,,
+panacus/*,panacus/*,Same,round1_confident,round_1,False,A07,Same,High,Same sources,,,,,,,
+panda/*,panda/*,Different,round2_consensus,round_2,True,A16,Different,Low,,agree,A13,Different,High,A14,Different,Medium
+pandora/*,pandora/*,Different,round1_confident,round_1,False,A06,Different,Medium,Different purposes and no common link or author,,,,,,,
+pangolin/*,pangolin/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+panorama/*,panorama/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes at all.,,,,,,,
+pars/*,pars/*,Different,round1_confident,round_1,False,A05,Different,Medium,"different functionality, groups",,,,,,,
+parsec/*,parsec/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+particlestats/*,particlestats/*,Same,round2_consensus,round_2,True,A03,Unclear,High,"The website for option B isn't available; the domain is up for sale, ha ha. I don't have enough information to make a decision",agree,A05,Same,Medium,A12,Same,High
+partition/*,partition/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+pash/cmd,pash/cmd,Unclear,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A04,Unclear,Medium,A11,Unclear,High
+pasha/*,pasha/*,Same,round1_confident,round_1,False,A08,Same,High,"Same description, same links",,,,,,,
+pass/*,pass/*,,unresolved_soft,,True,A05,Different,Low,,soft_disagree,A02,Unclear,Medium,A10,Different,Medium
+past/*,past/*,Different,round2_consensus,round_2,True,A16,Unclear,Medium,No links in a,agree,A05,Different,High,A15,Different,High
+pathema/*,pathema/*,Same,round2_consensus,round_2,True,A12,Unclear,High,"The link in the second annotation does not work; it seems to be the same tool, but I cannot confirm it without checking the source.",agree,A03,Same,Low,A13,Same,Medium
+pathoscope/*,pathoscope/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+pbccs/cmd,pbccs/cmd,,unresolved_soft,,True,A05,Unclear,Low,"Even though it would be the same, the version is very obsolete...",soft_disagree,A02,Unclear,Medium,A07,Different,Medium
+pbgcpp/cmd,pbgcpp/cmd,Unclear,round2_consensus,round_2,True,A16,Unclear,Medium,,agree,A04,Unclear,High,A08,Unclear,High
+pbsim/cmd,pbsim/cmd,Same,round1_confident,round_1,False,A03,Same,High,They are the same,,,,,,,
+pcasuite/*,pcasuite/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+pdbtools/*,pdbtools/*,Different,round1_confident,round_1,False,A06,Different,High,B repository explicitly mentiones there is a different similar set of tools by a different group (A).,,,,,,,
+peakachu/*,peakachu/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+pecora/*,pecora/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and author,,,,,,,
+pegs/*,pegs/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and authors,,,,,,,
+peparml/*,peparml/*,Same,round1_confident,round_1,False,A08,Same,Medium,Second link does not work,,,,,,,
+pepdistiller/*,pepdistiller/*,Same,round1_confident,round_1,False,A10,Same,Medium,"The software annotation refers to a paper about the tool, where all software B annotations appear. The web in A annotation points to the same link in B annotation. Same description in both annotation. I cannot check some links to ensure if the tool is the same.",,,,,,,
+pepnovo/cmd,pepnovo/cmd,Same,round1_confident,round_1,False,A10,Same,Medium,"IMPORTANT: In software A, you need to check the bioconda meta.yaml to find the same GitHub repository which appears in software B. Otherwise, I would have said low confidence as many links do not work or they have been referring to completely different tools.",,,,,,,
+pepquery/*,pepquery/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+pepr/*,pepr/*,Different,round1_confident,round_1,False,A05,Different,Medium,"different group, authors",,,,,,,
+peptide/*,peptide/*,Different,round2_consensus,round_2,True,A08,Same,Low,"Looks like second is older version of first, but links in second don't work.",agree,A04,Different,High,A14,Different,High
+peptideprophet/*,peptideprophet/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+percolator/*__pair_1,percolator/*,Same,round1_confident,round_1,False,A02,Same,High,Have the same repo. With b link you can navigate to A link. Same name and label.,,,,,,,
+percolator/*__pair_2,percolator/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+perseus/*,perseus/*,Same,round1_confident,round_1,False,A09,Same,High,different objectives,,,,,,,
+pgap/cmd,pgap/cmd,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+pgsa/*,pgsa/*,Same,round1_confident,round_1,False,A10,Same,High,"Both tools share the same name format and the same GitHub repository. Any of the authors in the paper linked in the GitHub repository also appears in A annotation, althought does not appear as a repo mantainer.",,,,,,,
+phageterm/cmd,phageterm/cmd,,unresolved_soft,,True,A10,Same,Low,"It looks like the same tool and the version in the web for software A correspond to one of the available versions in software B, but there is not enough information to be sure if both tools are the same.",soft_disagree,A04,Unclear,Medium,A15,Same,High
+phaistos/*,phaistos/*,Same,round2_consensus,round_2,True,A01,Same,Low,"no working links in B, but same description, probably B is an old version",agree,A07,Same,Medium,A11,Same,Low
+phantompeakqualtools/*,phantompeakqualtools/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+phasetank/*,phasetank/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+phemd/*,phemd/*,Same,round1_confident,round_1,False,A01,Same,Medium,A looks like B's old github repository,,,,,,,
+phenix/*,phenix/*,Different,round1_confident,round_1,False,A01,Different,High,different descriptions,,,,,,,
+phewas/*,phewas/*,Same,round1_confident,round_1,False,A05,Same,Medium,,,,,,,,
+phosr/*,phosr/*,Same,round1_confident,round_1,False,A08,Same,High,Same description and author,,,,,,,
+phycas/*,phycas/*,Same,round1_confident,round_1,False,A02,Same,Medium,Pretty similar. B links cannot be checked,,,,,,,
+picard/*,picard/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+picardaddorreplacereadgroups/*,picardaddorreplacereadgroups/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same descriptions. In B has link to same url origin as A,,,,,,,
+picardbedtointervallist/*,picardbedtointervallist/*,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+pilon/*,pilon/*,Same,round1_confident,round_1,False,A16,Same,High,,,,,,,,
+pinet/*,pinet/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+pingpongpro/*,pingpongpro/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+pints/*,pints/*,Different,round1_confident,round_1,False,A01,Different,High,"A is Patterns In Non-homologous Tertiary Structures, B is Peak Identifier for Nascent Transcripts Starts. Different description, people and repos.",,,,,,,
+pipet/*,pipet/*,,unresolved_soft,,True,A05,Unclear,Low,"probably the same tool, but evidence is lacking",soft_disagree,A04,Unclear,High,A07,Different,Low
+piranha/*__pair_1,piranha/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+piranha/*__pair_2,piranha/*,Different,round2_consensus,round_2,True,A01,Different,Low,"link in A doesn't work, but descriptions are different",agree,A13,Different,High,A15,Different,High
+pisces/*,pisces/*,Different,round1_confident,round_1,False,A09,Different,High,different purposes,,,,,,,
+pivot/*,pivot/*,Different,round1_confident,round_1,False,A10,Different,Medium,"Both descriptions look similar, but the web images and authors are very different.",,,,,,,
+plannotate/*,plannotate/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+plantseg/*,plantseg/*,,unresolved_soft,,True,A12,Same,Low,the second iteration does not have links to confirm,soft_disagree,A05,Same,Low,A11,Unclear,Low
+planttribesassemblypostprocessor/cmd,planttribesassemblypostprocessor/cmd,Same,round2_consensus,round_2,True,A01,Same,Low,"B looks like the galaxy instance of A, but not much info to go by",agree,A06,Same,Low,A16,Same,Low
+planttribesgenefamilyaligner/cmd,planttribesgenefamilyaligner/cmd,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+planttribesgenefamilyclassifier/cmd,planttribesgenefamilyclassifier/cmd,Same,round2_consensus,round_2,True,A09,Unclear,High,same the same but B doesnt include any link,agree,A10,Same,Medium,A15,Same,High
+planttribesgenefamilyintegrator/cmd,planttribesgenefamilyintegrator/cmd,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A15,Same,High,A16,Unclear,High
+planttribesgenefamilyphylogenybuilder/cmd,planttribesgenefamilyphylogenybuilder/cmd,,unresolved_soft,,True,A06,Same,Low,Same purpose and same long complex name.,soft_disagree,A11,Unclear,Low,A12,Same,High
+planttribeskaksanalysis/cmd,planttribeskaksanalysis/cmd,,unresolved_soft,,True,A08,Unclear,Low,Not enough data,soft_disagree,A02,Unclear,Medium,A12,Same,High
+plasmidfinder/*__pair_1,plasmidfinder/*,Same,round1_confident,round_1,False,A01,Same,Medium,"name, description and version are the same, although B mentions galaxy, so maybe B is the service in galaxy.",,,,,,,
+plasmidfinder/*__pair_2,plasmidfinder/*,,unresolved_soft,,True,A09,Unclear,High,b doesnt include links,soft_disagree,A10,Same,Medium,A13,Unclear,Medium
+plek/cmd,plek/cmd,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+plink/cmd,plink/cmd,Different,round1_confident,round_1,False,A10,Different,High,"Take care with link which are not exactly what they are looking at: https://www.cog-genomics.org/plink/2.0/.  They are not the same as the first web refer to a lab webpage: ""Quantitative approaches to sleep, genetics, and brain health"". They mention in the text the tool plink that they use, but aparently the link to use it is not working.",,,,,,,
+plink2/*,plink2/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purpose, authors and sources",,,,,,,
+pm4ngs/*,pm4ngs/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+pocketdepth/*,pocketdepth/*,Unclear,round2_consensus,round_2,True,A01,Unclear,Medium,no working links in B,agree,A05,Unclear,High,A06,Unclear,Low
+polystest/*,polystest/*,Same,round1_confident,round_1,False,A08,Same,High,"The first one is the bioconda package, the second is the source code (references the first one in doc)",,,,,,,
+pore/*,pore/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+posa/*,posa/*,Different,round2_consensus,round_2,True,A16,Unclear,High,The links in software b dont work,agree,A01,Different,High,A02,Different,Medium
+powsc/*,powsc/*,Same,round1_confident,round_1,False,A01,Same,High,both cite the same reference paper,,,,,,,
+ppi/*,ppi/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+prada/*,prada/*,Different,round2_consensus,round_2,True,A16,Unclear,High,http://bioconductor.org/packages/release/bioc/html/prada.html removed from here https://bioconductor.org/packages/prada removed from here,agree,A01,Different,Low,A12,Different,High
+praline/*,praline/*,Different,round1_confident,round_1,False,A11,Different,Medium,,,,,,,,
+predictor/*,predictor/*,Unclear,round2_consensus,round_2,True,A08,Unclear,Low,Not enough data,agree,A03,Unclear,High,A09,Unclear,High
+preseq/*,preseq/*,Same,round1_confident,round_1,False,A10,Same,High,The GitHub reference is the same for both softwares.,,,,,,,
+presto/*,presto/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different description. Checking the A link have bioconda link related to a different tool tahn the B in bioconda.,,,,,,,
+primalscheme/*,primalscheme/*,Same,round2_consensus,round_2,True,A06,Different,Low,"A is ""primalscheme"" and the B is ""primalscheme3"". Both exist in pypi as different programs and have different repos. At the same time, the purpose is the same and the citation in the web in A is the ""primalscheme"" preprint (not ""primalscheme3"").",agree,A08,Same,High,A15,Same,High
+primer3/*__pair_1,primer3/*,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+primer3/*__pair_2,primer3/*,Same,round1_confident,round_1,False,A03,Same,Medium,They are the same,,,,,,,
+prinseq/*,prinseq/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+probe/*,probe/*,,unresolved_soft,,True,A07,Different,Low,Not enough information to be more sure,soft_disagree,A08,Unclear,Low,A10,Different,Medium
+progressivemauve/cmd,progressivemauve/cmd,Unclear,round2_consensus,round_2,True,A01,Same,Low,"not much info on B, but looks like the tool in galaxy",agree,A08,Unclear,High,A11,Unclear,Low
+prompt/*,prompt/*,,unresolved_soft,,True,A01,Different,Low,"links in B dont work, but the description is different",soft_disagree,A04,Different,High,A09,Unclear,High
+prooverlap/*,prooverlap/*,Same,round1_confident,round_1,False,A10,Same,High,Both software annotations share the same authors and a responsible nickname in the GitHub repository and Python library. The description looks pretty similar too.,,,,,,,
+prophane/*,prophane/*,Same,round1_confident,round_1,False,A10,Same,Medium,"Although the team and the responsible members in both software annotations look different and they are programmed in different programming languages, Stephan Fuchs is mentioned in the software A annotation description, and he is the owner of the GitLab repo in the software B annotation. The descriptions could fit in both cases.",,,,,,,
+protag/*,protag/*,,unresolved_hard,,True,A03,Same,Low,"The links in option B don't work, so judging by the description, I'd say they're the same.",hard_disagree,A06,Same,Low,A10,Different,Medium
+protege/*,protege/*,,unresolved_soft,,True,A09,Unclear,High,seems the same but I can't access sourceforge links,soft_disagree,A04,Unclear,High,A12,Same,High
+proteincontactmap/*,proteincontactmap/*,Different,round1_confident,round_1,False,A13,Different,Medium,,,,,,,,
+proteomiqonjoinquantpepionswithproteins/cmd,proteomiqonjoinquantpepionswithproteins/cmd,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+proteomiqonlabeledproteinquantification/cmd,proteomiqonlabeledproteinquantification/cmd,Unclear,round2_consensus,round_2,True,A12,Unclear,High,"The second annotation does not have links or information, so I cannot verify the source",agree,A02,Unclear,Medium,A05,Unclear,Medium
+proteomiqonlabelfreeproteinquantification/cmd,proteomiqonlabelfreeproteinquantification/cmd,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A10,Same,Medium,A13,Unclear,Medium
+proteomiqonmzmltomzlite/cmd,proteomiqonmzmltomzlite/cmd,,unresolved_hard,,True,A16,Unclear,High,There are no links available in software B,hard_disagree,A05,Same,Medium,A09,Different,Low
+proteomiqonpeptidedb/cmd,proteomiqonpeptidedb/cmd,,unresolved_hard,,True,A13,Unclear,Medium,,hard_disagree,A06,Same,Low,A07,Different,High
+proteomiqonpeptidespectrummatching/cmd,proteomiqonpeptidespectrummatching/cmd,Same,round1_confident,round_1,False,A06,Same,Medium,Same long name and purpose. Similar description,,,,,,,
+proteomiqonproteininference/cmd,proteomiqonproteininference/cmd,Same,round1_confident,round_1,False,A11,Same,Medium,,,,,,,,
+proteomiqonpsmbasedquantification/cmd,proteomiqonpsmbasedquantification/cmd,,unresolved_soft,,True,A04,Unclear,High,,soft_disagree,A01,Same,Low,A02,Unclear,High
+proteomiqonpsmstatistics/cmd,proteomiqonpsmstatistics/cmd,Same,round1_confident,round_1,False,A07,Same,High,Little information but it is the same,,,,,,,
+proteus/*,proteus/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purpose, author and sources",,,,,,,
+protrac/*,protrac/*,Same,round1_confident,round_1,False,A08,Same,High,Same links,,,,,,,
+provean/*__pair_1,provean/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+provean/*__pair_2,provean/*,Same,round1_confident,round_1,False,A13,Same,Medium,,,,,,,,
+pscan/*__pair_1,pscan/*,Different,round1_confident,round_1,False,A02,Different,Medium,"Different contact persons, links and description, Can't check A links.",,,,,,,
+pscan/*__pair_2,pscan/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+psortb/cmd,psortb/cmd,Same,round1_confident,round_1,False,A09,Same,High,same webpage,,,,,,,
+pssr/*,pssr/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+pulchra/cmd,pulchra/cmd,Unclear,round2_consensus,round_2,True,A11,Same,Low,,agree,A01,Unclear,Medium,A04,Unclear,High
+pxblat/*,pxblat/*,Same,round1_confident,round_1,False,A03,Same,High,Have the same description and the same readthedocs,,,,,,,
+pybda/*,pybda/*,Same,round1_confident,round_1,False,A02,Same,Medium,"Same name, description. In the link of first one appears the author of the second one.",,,,,,,
+pybedtools/*,pybedtools/*,Same,round1_confident,round_1,False,A03,Same,High,Both tools have the same installation.,,,,,,,
+pybel/*,pybel/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+pycogent/*,pycogent/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+pydna/*,pydna/*,Same,round1_confident,round_1,False,A02,Same,High,The B link repo has the same package as the A. Same name. SImilar description,,,,,,,
+pydstool/*,pydstool/*,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+pyloh/*,pyloh/*,Same,round1_confident,round_1,False,A12,Same,Medium,"same author, similar description (one seems the evolution of the other)",,,,,,,
+pyrad/*,pyrad/*,Same,round1_confident,round_1,False,A12,Same,High,"similar description, same author",,,,,,,
+pyrocleaner/cmd,pyrocleaner/cmd,,unresolved_soft,,True,A03,Same,Low,For the description I think are the same but I dont have enough information to confirm that,soft_disagree,A04,Unclear,High,A07,Different,Medium
+pyrx/*,pyrx/*,Same,round1_confident,round_1,False,A09,Same,High,,,,,,,,
+pysces/*,pysces/*,Same,round1_confident,round_1,False,A06,Same,High,Websites show exactly the same content although the URLs are different.,,,,,,,
+pythia/*,pythia/*,Different,round1_confident,round_1,False,A03,Different,Medium,For the description I think are the different and for the information in the links,,,,,,,
+qiime/*,qiime/*,Same,round1_confident,round_1,False,A02,Same,High,Same web  in both.,,,,,,,
+qsar/*,qsar/*,Different,round1_confident,round_1,False,A10,Different,High,"The main purpose of both software is different, and the home pages prove it.",,,,,,,
+qseq2fastq/*__pair_1,qseq2fastq/*,Same,round2_consensus,round_2,True,A05,Same,Low,,agree,A10,Same,Medium,A11,Same,Low
+qseq2fastq/*__pair_2,qseq2fastq/*,,unresolved_hard,,True,A13,Unclear,Medium,,hard_disagree,A07,Different,Low,A14,Same,Low
+qualityfilter/*,qualityfilter/*,Unclear,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A03,Unclear,High,A16,Unclear,High
+quantwiziq/cmd,quantwiziq/cmd,Unclear,round2_consensus,round_2,True,A05,Same,Low,,agree,A06,Unclear,Low,A16,Unclear,High
+quasitools/*,quasitools/*,Same,round1_confident,round_1,False,A01,Same,High,A web has links to B repository,,,,,,,
+quasr/*,quasr/*,Different,round1_confident,round_1,False,A10,Different,Medium,"A software correspond to a python version which has been updated to the web by an user called Simon. This person is not part of the responsible group of the software B. In any place is mentioned a python version of the tool published in R with a referenced paper in the web. The name of both tools looks like the same, but in the second case the R refer to ""R library"".",,,,,,,
+quicksnp/*,quicksnp/*,Different,round1_confident,round_1,False,A05,Different,Medium,different functionality,,,,,,,
+racon/*,racon/*,Same,round1_confident,round_1,False,A01,Same,High,"A repo is the old one, it redirects to B repo",,,,,,,
+ragoo/*,ragoo/*,,unresolved_soft,,True,A08,Unclear,Low,Not enough data,soft_disagree,A06,Unclear,Low,A12,Same,High
+ragout/*,ragout/*,,unresolved_hard,,True,A08,Same,Low,"Fenderglass is listed in the links of both softwares, but links in the first software does no work, so I'm not completely sure.",hard_disagree,A07,Different,Low,A13,Same,Medium
+rapid/*,rapid/*,Different,round1_confident,round_1,False,A01,Different,Medium,"A links to a USA university, B repo mentions a German university",,,,,,,
+rappas/*,rappas/*,Same,round1_confident,round_1,False,A10,Same,High,"Both software annotations belong to the same tool; however, the A software annotation corresponds to a non-maintained GitHub repo.  The software B annotation refers to a GitHub repo which doesn't exist. The name, the description and the authors are shared in the annotation and the old GitHub repository.",,,,,,,
+raresim/*,raresim/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+rave/*,rave/*,Different,round2_consensus,round_2,True,A02,Different,Low,B has few info. Different descripttion,agree,A06,Different,Medium,A09,Different,Low
+ray/*,ray/*,Same,round1_confident,round_1,False,A10,Same,High,A library belongs to conda repository and B library belongs to GitHub version. I know that is the same library as the Main Author/Responsible  of the library is the same and the wiki (https://denovoassembler.sourceforge.net/index.html) from software A is referenced the nickname from the responsible in the software B,,,,,,,
+rbpred/web,rbpred/web,Same,round1_confident,round_1,False,A11,Same,Medium,"First link was not working properly, so based on the description only",,,,,,,
+rcas/*,rcas/*,Same,round1_confident,round_1,False,A16,Same,High,,,,,,,,
+rdeval/*,rdeval/*,Same,round2_consensus,round_2,True,A08,Same,Low,"I'd say the first one is an older versionof the package for biotools, and they only updated the galaxy one",agree,A04,Same,High,A07,Same,High
+rdml/*,rdml/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+rdptools/*,rdptools/*,Same,round1_confident,round_1,False,A10,Same,High,The meta file from Bioconda in Software B annotation (https://bioconda.github.io/recipes/rdptools/README.html ) refers to the GitHub from Software A annotation.,,,,,,,
+readseq/*__pair_1,readseq/*,Different,round1_confident,round_1,False,A01,Different,Medium,different name and different bioconda links,,,,,,,
+readseq/*__pair_2,readseq/*,,unresolved_soft,,True,A09,Different,Low,links in SourceRge doesn't bring you to any external website,soft_disagree,A02,Same,Medium,A03,Unclear,Low
+realphy/*,realphy/*,Same,round1_confident,round_1,False,A12,Same,High,"same description, same author",,,,,,,
+recetoxmsfinder/*,recetoxmsfinder/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+recount/cmd,recount/cmd,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+red/*,red/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+reditools/*,reditools/*,Same,round1_confident,round_1,False,A07,Same,High,"Same purpose, same authors",,,,,,,
+remurna/cmd,remurna/cmd,Same,round1_confident,round_1,False,A09,Same,Medium,galaxy link doesnt work,,,,,,,
+remus/*,remus/*,Different,round2_consensus,round_2,True,A01,Unclear,Medium,no working link in A,agree,A05,Different,High,A10,Different,High
+repeatexplorer2/*,repeatexplorer2/*,,unresolved_soft,,True,A13,Unclear,Medium,,soft_disagree,A02,Unclear,Medium,A07,Different,Low
+repeatfinder/*,repeatfinder/*,,unresolved_soft,,True,A14,Different,Low,,soft_disagree,A07,Different,Medium,A09,Unclear,High
+repeatscout/*,repeatscout/*,Unclear,round2_consensus,round_2,True,A12,Same,Low,"the first annotation's links do not work, but the description is similar enough to assume it is the same tool",agree,A01,Unclear,Medium,A13,Unclear,Medium
+researcher/*,researcher/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+reveal/*,reveal/*,Different,round2_consensus,round_2,True,A02,Unclear,Medium,Cannot check. A link broken,agree,A11,Different,High,A16,Different,Medium
+rfmix/*,rfmix/*,,unresolved_soft,,True,A11,Unclear,High,"URLs not found, so impossible to compare",soft_disagree,A09,Unclear,High,A15,Same,High
+riblast/*,riblast/*,Same,round1_confident,round_1,False,A01,Same,High,"same repository, same authors",,,,,,,
+ribodipa/*,ribodipa/*,Same,round1_confident,round_1,False,A07,Same,High,"Same authors, same name, same purpose",,,,,,,
+ribopicker/*__pair_1,ribopicker/*,,unresolved_soft,,True,A13,Unclear,Medium,,soft_disagree,A02,Unclear,Low,A11,Same,Low
+ribopicker/*__pair_2,ribopicker/*,Unclear,round2_consensus,round_2,True,A13,Unclear,High,,agree,A05,Unclear,Medium,A08,Unclear,High
+ribor/*,ribor/*,Different,round1_confident,round_1,False,A02,Different,Medium,"No same links, even in the A does not have any similar link inside the main web related to B",,,,,,,
+rmap/*__pair_1,rmap/*,Different,round1_confident,round_1,False,A12,Different,High,"different description, different authors",,,,,,,
+rmap/*__pair_2,rmap/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purpose, authors and sources",,,,,,,
+rmir/*,rmir/*,Same,round1_confident,round_1,False,A06,Same,High,"Same purpose, description, name, author, vignettes, programming language",,,,,,,
+rnaagecalc/*,rnaagecalc/*,Same,round1_confident,round_1,False,A09,Same,High,same paper,,,,,,,
+rnacofold/*,rnacofold/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+rnaplex/cmd,rnaplex/cmd,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A02,Unclear,Medium,A05,Different,Medium
+rnasamba/*,rnasamba/*,Same,round1_confident,round_1,False,A07,Same,High,Same purpose and same author,,,,,,,
+rnaseq/*,rnaseq/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+rnaseqc/*,rnaseqc/*,,unresolved_hard,,True,A09,Same,Low,links in A doesnt work,hard_disagree,A05,Different,Medium,A12,Same,High
+rnaseqr/*,rnaseqr/*,Different,round2_consensus,round_2,True,A09,Unclear,High,,agree,A01,Different,High,A14,Different,Medium
+rnashapes/cmd,rnashapes/cmd,Same,round2_consensus,round_2,True,A01,Unclear,Medium,no working links in A,agree,A06,Same,Medium,A07,Same,Medium
+rnasnoop/cmd,rnasnoop/cmd,Unclear,round2_consensus,round_2,True,A02,Same,Low,"Same description aim. Same name, and label. Cannot contrast more. B has few info.",agree,A04,Unclear,High,A08,Unclear,High
+rnasnp/cmd,rnasnp/cmd,Same,round1_confident,round_1,False,A12,Same,Medium,"same description, same tool, different instance (Galaxy vs Git)",,,,,,,
+rnaspace/*,rnaspace/*,Unclear,round2_consensus,round_2,True,A16,Unclear,Medium,Honestly I am not sure what they mean from the description. The first one is described as an enviroment that allows to create web sites and the second one is the public website created that allows for on line annotation,agree,A04,Unclear,Low,A11,Unclear,Low
+rnaz/*,rnaz/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+rnbeads/lib,rnbeads/lib,Same,round1_confident,round_1,False,A12,Same,High,"same authors, same description, different versions",,,,,,,
+rnmr/*,rnmr/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+rodeo/cmd,rodeo/cmd,Same,round2_consensus,round_2,True,A04,Unclear,Low,,agree,A02,Same,Medium,A14,Same,Medium
+rodice/*,rodice/*,Same,round1_confident,round_1,False,A12,Same,Medium,"same author, similar description (one seems the evolution of the other)",,,,,,,
+rp2paths/cmd,rp2paths/cmd,,unresolved_soft,,True,A09,Unclear,High,sames the same but b doesnt include any links,soft_disagree,A04,Unclear,Medium,A07,Different,Low
+rseg/*,rseg/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+rtrm/*,rtrm/*,Same,round1_confident,round_1,False,A07,Same,Medium,Not enough information to be more sure,,,,,,,
+rubioseq/*,rubioseq/*,Same,round1_confident,round_1,False,A10,Same,High,Both software annotations share the same download link on SourceForge.,,,,,,,
+rucs/*,rucs/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, same description",,,,,,,
+rvs/lib,rvs/lib,Different,round1_confident,round_1,False,A05,Different,Medium,different purpose...,,,,,,,
+rvtests/*,rvtests/*,Same,round1_confident,round_1,False,A02,Same,High,A introduction link have same word by word as readme in B. Same author and name.,,,,,,,
+sadic/*,sadic/*,Same,round1_confident,round_1,False,A06,Same,Medium,Same purpose and author,,,,,,,
+sage/*,sage/*,Different,round1_confident,round_1,False,A05,Different,High,"different functionality, authors... everything.",,,,,,,
+saige/*,saige/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+sailfish/cmd,sailfish/cmd,Same,round1_confident,round_1,False,A06,Same,Medium,"Same purpose, author is Rob Petro and there is a link to bio.tools in A. page.",,,,,,,
+samba/*,samba/*,Same,round2_consensus,round_2,True,A03,Same,Low,"For the description I think this software are the same, but the option A the links don´t working and i don´t have enough information to confirm that",agree,A15,Same,High,A16,Same,Low
+sambamba/*,sambamba/*,Same,round1_confident,round_1,False,A09,Same,High,same repo,,,,,,,
+sampler/*,sampler/*,,unresolved_soft,,True,A08,Unclear,Low,Not enough data,soft_disagree,A02,Unclear,Medium,A15,Different,Medium
+samscope/*,samscope/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same name and links. Similar description.,,,,,,,
+sap/*,sap/*,Different,round1_confident,round_1,False,A03,Different,Medium,,,,,,,,
+saspector/*,saspector/*,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+sbetoolbox/*,sbetoolbox/*,Same,round2_consensus,round_2,True,A16,Same,Low,,agree,A08,Same,High,A09,Same,High
+sbgn/*,sbgn/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+sbpipe/*,sbpipe/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+sbw/*,sbw/*,Same,round1_confident,round_1,False,A01,Same,High,A and B web are the same one,,,,,,,
+scampi/*,scampi/*,Different,round1_confident,round_1,False,A01,Different,High,different softwares from different universities,,,,,,,
+scangrow/*,scangrow/*,Same,round2_consensus,round_2,True,A03,Unclear,Medium,I don´t have enough information for compare,agree,A02,Same,Medium,A06,Same,Low
+scar/*,scar/*,Different,round1_confident,round_1,False,A10,Different,High,"The acronym is the same but the real name of both tools is different. In the A software refers to ""SCAR Single-cell and Spatially-resolved CAncer Resources"" and in the B software refers to ""single cell ambient remover"". Moreover, the authors are completely different.",,,,,,,
+scbio/*,scbio/*,Same,round1_confident,round_1,False,A05,Same,High,,,,,,,,
+scclassifr/*,scclassifr/*,Same,round2_consensus,round_2,True,A16,Unclear,High,The links in software a are not working,agree,A01,Same,Medium,A14,Same,High
+scds/*,scds/*,Same,round1_confident,round_1,False,A05,Same,Medium,,,,,,,,
+scicnv/*,scicnv/*,Same,round1_confident,round_1,False,A11,Same,Medium,package in bioconda not existing so can't prove 100%,,,,,,,
+scitrack/*,scitrack/*,Same,round1_confident,round_1,False,A06,Same,High,Repository in A was moved to repository in B.,,,,,,,
+scmerge/*,scmerge/*,Same,round1_confident,round_1,False,A03,Same,Medium,This software have the same website.,,,,,,,
+scone/*,scone/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different authonr and links. The first one cannot enter links (404),,,,,,,
+scoregene/*,scoregene/*,Different,round1_confident,round_1,False,A02,Different,Medium,A links not available. Kind of different the description. Different name and label,,,,,,,
+screpertoire/*,screpertoire/*,Same,round2_consensus,round_2,True,A10,Unclear,Medium,The person responsible for the original GitHub repository for software B annotation forked the repository and made some changes.,agree,A06,Same,High,A11,Same,High
+scrnaseq/*,scrnaseq/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+sctype/*,sctype/*,,unresolved_hard,,True,A02,Unclear,High,Any link to compare. No authors either.,hard_disagree,A05,Different,High,A14,Same,High
+scvis/*,scvis/*,Same,round2_consensus,round_2,True,A16,Same,Low,,agree,A01,Same,High,A13,Same,High
+sdm/*,sdm/*,,unresolved_soft,,True,A08,Unclear,Medium,Links in first software not working,soft_disagree,A04,Unclear,Medium,A10,Different,High
+searchgui/*,searchgui/*,Same,round1_confident,round_1,False,A08,Same,Medium,I think one is the Galaxy implementation fo the others,,,,,,,
+seas/*,seas/*,Different,round2_consensus,round_2,True,A11,Unclear,Medium,"The second URLs are not working, so impossible to define the comparison",agree,A04,Different,High,A06,Different,Medium
+seeker/*,seeker/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+seer/*,seer/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+segemehl/cmd,segemehl/cmd,Same,round1_confident,round_1,False,A06,Same,Medium,Same purpose. Both exact descriptions (A and B) appear in B webpage. Same university (Leipzig) and same author (Hoffman).,,,,,,,
+segtools/*,segtools/*,Same,round1_confident,round_1,False,A08,Same,High,"Web link shows exactly the same information, with reference to the same paper, same version history.",,,,,,,
+selenoprofiles/*,selenoprofiles/*,Same,round2_consensus,round_2,True,A03,Unclear,High,I think are the different but the link of the option B don´t working,agree,A08,Same,High,A10,Same,High
+sem/*,sem/*,Different,round1_confident,round_1,False,A03,Different,High,The Description is diferent and the option A don`t have enough information for verify,,,,,,,
+seq2hla/*,seq2hla/*,Same,round1_confident,round_1,False,A15,Same,High,The link at bio.tools pointing towards a bitbucket repository doesn't exist anymore,,,,,,,
+seqem/cmd,seqem/cmd,,unresolved_soft,,True,A12,Unclear,High,"The second annotation links do not work, so I cannot verify the source",soft_disagree,A04,Unclear,Medium,A07,Different,High
+seqexpress/*,seqexpress/*,Different,round2_consensus,round_2,True,A09,Unclear,High,SourceForge doesn't go to any other webpage. any link goes again to the same SourceForge page,agree,A10,Different,High,A12,Different,Medium
+seqfold/*,seqfold/*,Different,round2_consensus,round_2,True,A13,Unclear,High,,agree,A06,Different,Low,A15,Different,High
+seqminer/*,seqminer/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same link in both. Out of service,,,,,,,
+seqstats/*,seqstats/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+sequoia/*,sequoia/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+sesame/*,sesame/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different links and description in A link is not similar as B,,,,,,,
+seurat/*,seurat/*,Different,round1_confident,round_1,False,A09,Different,Medium,,,,,,,,
+seuratintegrate/*,seuratintegrate/*,Unclear,round2_consensus,round_2,True,A04,Unclear,High,,agree,A10,Unclear,Medium,A13,Unclear,High
+sfold/*,sfold/*,Same,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A08,Same,High,A12,Same,High
+sfscode/*,sfscode/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+shaman/*,shaman/*,Different,round1_confident,round_1,False,A07,Different,High,Different topics: metagenomic analysis one normalization one,,,,,,,
+shapeit/cmd,shapeit/cmd,Different,round1_confident,round_1,False,A03,Different,Medium,,,,,,,,
+shore/*,shore/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+sidr/*,sidr/*,Same,round1_confident,round_1,False,A10,Same,High,The documentation to install the software A (https://sidr.readthedocs.io/en/latest/install.html) refers to the GitHub repository of the software B.,,,,,,,
+sieve/*,sieve/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+signal/*,signal/*,Same,round2_consensus,round_2,True,A16,Different,Low,,agree,A02,Same,Medium,A11,Same,High
+simba/*,simba/*,Different,round1_confident,round_1,False,A07,Different,High,"They have different purpose, sources and authors",,,,,,,
+simupop/*,simupop/*,Same,round1_confident,round_1,False,A08,Same,High,"Same description, same author",,,,,,,
+sincei/*,sincei/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+singlecellsignalr/*,singlecellsignalr/*,Same,round1_confident,round_1,False,A01,Same,High,"A is an old version of B, A being v1 and B v2",,,,,,,
+sip/*,sip/*,Different,round1_confident,round_1,False,A03,Different,Medium,,,,,,,,
+sipros/cmd,sipros/cmd,,unresolved_soft,,True,A05,Unclear,High,first site just unaccessible,soft_disagree,A03,Unclear,High,A07,Different,Low
+sirius/*,sirius/*,Same,round1_confident,round_1,False,A10,Same,High,Both share the same description and GitHub repository accessible in software A annotation through https://github.com/sirius-ms/sirius.  NOTE: Why some annotations have input/ouput notes?,,,,,,,
+siriuscsifingerid/cmd,siriuscsifingerid/cmd,,unresolved_soft,,True,A08,Unclear,Medium,Not enough data.,soft_disagree,A06,Unclear,Low,A14,Same,Low
+slim/*,slim/*,Different,round1_confident,round_1,False,A02,Different,High,Both point to different repositories with different expalnations and demos and authors.,,,,,,,
+slimfastq/*,slimfastq/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+slimscape/*,slimscape/*,Different,round1_confident,round_1,False,A11,Different,Medium,,,,,,,,
+smalt/*__pair_1,smalt/*,,unresolved_soft,,True,A16,Unclear,Medium,,soft_disagree,A01,Same,Low,A13,Unclear,High
+smalt/*__pair_2,smalt/*,,unresolved_soft,,True,A16,Unclear,High,The software B does not have any link so I cannot check,soft_disagree,A05,Same,Low,A08,Unclear,High
+smalt/*__pair_3,smalt/*,,unresolved_soft,,True,A01,Same,Low,"B looks like the galaxy instance of A, but not much info to go by",soft_disagree,A06,Same,Low,A13,Unclear,High
+smapdesign/cmd,smapdesign/cmd,Unclear,round2_consensus,round_2,True,A13,Unclear,Medium,,agree,A06,Unclear,Low,A09,Unclear,High
+smash/*,smash/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+smina/*,smina/*,Same,round2_consensus,round_2,True,A01,Same,Low,"B looks like the galaxy instance of A, but not much info to go by",agree,A05,Same,Low,A12,Same,High
+smtrackr/*,smtrackr/*,Same,round1_confident,round_1,False,A02,Same,Medium,A link has a publication pretty simialr as B. Most similar description,,,,,,,
+snakemake/*,snakemake/*,Same,round1_confident,round_1,False,A16,Same,High,,,,,,,,
+sniploid/*,sniploid/*,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A01,Unclear,Medium,A14,Same,Medium
+snmf/cmd,snmf/cmd,Unclear,round2_consensus,round_2,True,A13,Unclear,High,,agree,A02,Unclear,Medium,A09,Unclear,High
+snooper/*,snooper/*,Same,round2_consensus,round_2,True,A16,Unclear,High,The links in software b don´t work at all so I cannot check,agree,A03,Same,High,A06,Same,Medium
+snostrip/*,snostrip/*,Different,round1_confident,round_1,False,A07,Different,Medium,Not enough information. It seems they have different purposes,,,,,,,
+snpomatic/*,snpomatic/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+snpsandgo/*,snpsandgo/*,Same,round2_consensus,round_2,True,A08,Unclear,Low,"I would say the second is the online version of the first one, but I can't find the author's names anywhere",agree,A03,Same,Medium,A09,Same,High
+snptools/*,snptools/*,Same,round1_confident,round_1,False,A10,Same,Medium,Both annotations share exactly the same description. The authors from software B annotations appear in SourceForge in software A annotations. The HGSC links don't work to ensure that the tool is the same.,,,,,,,
+snvmix/cmd,snvmix/cmd,Same,round1_confident,round_1,False,A07,Same,High,There is little information but it is the same,,,,,,,
+soapaligner/cmd,soapaligner/cmd,Same,round1_confident,round_1,False,A03,Same,Medium,"The links on the websites aren't working, but I'd say they're the same; the description for both is identical.",,,,,,,
+soapdenovo2/*,soapdenovo2/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+soapsplice/cmd,soapsplice/cmd,Same,round1_confident,round_1,False,A02,Same,Medium,"Same name, labels and  links. The A links delays in charge can be fully checked.",,,,,,,
+soapsv/*,soapsv/*,Same,round2_consensus,round_2,True,A04,Unclear,Medium,,agree,A02,Same,Medium,A08,Same,Low
+soda/*,soda/*,Different,round1_confident,round_1,False,A14,Different,Medium,,,,,,,,
+solexatools/*,solexatools/*,Same,round1_confident,round_1,False,A10,Same,High,Software B annotation is the continuation of software A annotation.,,,,,,,
+source/*,source/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+spaniel/lib,spaniel/lib,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+sparc/*,sparc/*,Different,round1_confident,round_1,False,A01,Different,High,"different repos, different description",,,,,,,
+spark/*__pair_1,spark/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+spark/*__pair_2,spark/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+sparql/*,sparql/*,,unresolved_soft,,True,A11,Unclear,Low,,soft_disagree,A14,Unclear,Medium,A15,Different,High
+sparrow/*,sparrow/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+sparse/*,sparse/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+sparsedossa2/*,sparsedossa2/*,Same,round1_confident,round_1,False,A05,Same,Medium,removed from bioconductor,,,,,,,
+spatialcpie/*,spatialcpie/*,Same,round1_confident,round_1,False,A10,Same,High,"In software A annotation, the GitHub repository team includes the author in software B annotation. The GitHub README refers to software A, referring to the main web in software B  (https://bioconductor.org/packages/SpatialCPie)",,,,,,,
+spatialde/*,spatialde/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+spatialproteomics/*,spatialproteomics/*,Different,round1_confident,round_1,False,A16,Different,Medium,,,,,,,,
+speckle/lib,speckle/lib,Same,round1_confident,round_1,False,A10,Same,High,"Both software annotations refer to the same tool, but software A points to an old version of GitHub, which is currently maintained by the author of software A. Moreover, the author from software B belongs to the author members in annotation A. The description and the name of the software are the same according to the repository description.",,,,,,,
+spectacle/*,spectacle/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+spectralhk/cmd,spectralhk/cmd,Same,round1_confident,round_1,False,A07,Same,High,Little information but it seems the are the same,,,,,,,
+spiat/*,spiat/*,Same,round1_confident,round_1,False,A01,Same,High,"B is the deprecated repository (said in the readme), A the actual",,,,,,,
+spike/*,spike/*,Different,round1_confident,round_1,False,A16,Different,Medium,,,,,,,,
+spine/*,spine/*,Different,round1_confident,round_1,False,A10,Different,High,"Different descriptions, authors and GitHub repositories.",,,,,,,
+spliceai/*,spliceai/*,Different,round1_confident,round_1,False,A12,Different,High,"Related tools, but different (one uses the other)",,,,,,,
+splicemap/cmd,splicemap/cmd,Same,round1_confident,round_1,False,A08,Same,High,"Same webpage, same forst author that appears in the first software mentioned in the paper linked in the second software documentation.",,,,,,,
+splitcode/*,splitcode/*,Different,round1_confident,round_1,False,A07,Different,Medium,"They have the same name and they do the same, but they have different authors and sources",,,,,,,
+spollineages/*,spollineages/*,,unresolved_hard,,True,A03,Same,Low,For the description I think are the same but in the option B don´t have much information,hard_disagree,A07,Different,Low,A15,Same,High
+spot/*,spot/*,Different,round1_confident,round_1,False,A08,Different,Medium,Looks different but link on first one is not working,,,,,,,
+spotlight/*,spotlight/*,Different,round2_consensus,round_2,True,A04,Unclear,Medium,,agree,A03,Different,Medium,A10,Different,Medium
+sqtlseeker/*,sqtlseeker/*,Same,round1_confident,round_1,False,A05,Same,High,The same group Roderic Guigó Serra CRG just one is the R code and another in the NEXTFLOW pipeline,,,,,,,
+srf/*,srf/*,Different,round1_confident,round_1,False,A01,Different,High,"different meaning of acronyms, different description",,,,,,,
+srprism/*,srprism/*,,unresolved_soft,,True,A12,Unclear,Medium,same authors (agarwala) but different descriptions information on the second annotation is not clear,soft_disagree,A09,Unclear,High,A14,Different,Medium
+ssake/*,ssake/*,Same,round1_confident,round_1,False,A06,Same,High,"Same purpose, description and github",,,,,,,
+sshmm/cmd,sshmm/cmd,Same,round2_consensus,round_2,True,A12,Unclear,High,"The second annotation does not have links, so I cannot verify the source",agree,A01,Same,Low,A11,Same,Low
+sspace/cmd,sspace/cmd,Different,round1_confident,round_1,False,A05,Different,Medium,,,,,,,,
+star/*,star/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+starfish/*,starfish/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+statalign/*,statalign/*,Same,round1_confident,round_1,False,A10,Same,High,"Both software annotations share authors, description and name format. NOTE: The GitHub link is wrongly scraped in software A annotation.",,,,,,,
+stellar/cmd,stellar/cmd,Same,round1_confident,round_1,False,A02,Same,High,Same link repo in both,,,,,,,
+steps/*,steps/*,Same,round1_confident,round_1,False,A07,Same,High,Same sources,,,,,,,
+stepwisecm/*,stepwisecm/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+strainseeker/*,strainseeker/*,Same,round1_confident,round_1,False,A03,Same,Medium,They are the same tools,,,,,,,
+straw/*,straw/*,Different,round1_confident,round_1,False,A08,Different,High,Different uses at all.,,,,,,,
+stream/*,stream/*,Different,round2_consensus,round_2,True,A03,Unclear,Medium,"The link for option A isn't working; I don't have much material to compare it with. Based on the description, I'd say they're different, partly because the authors aren't the same.",agree,A08,Different,High,A11,Different,Medium
+strelka/*,strelka/*,Same,round1_confident,round_1,False,A08,Same,Medium,Same description and author,,,,,,,
+stringmlst/*,stringmlst/*,Same,round1_confident,round_1,False,A02,Same,High,Link in A found in B github. Same institution. Same name and label.,,,,,,,
+structure/*,structure/*,Different,round1_confident,round_1,False,A08,Different,Medium,"Not a lot of data in the first one, but looks like different purposes",,,,,,,
+stse/*,stse/*,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+subhmm/*,subhmm/*,,unresolved_hard,,True,A05,Unclear,Low,"Probably the same, but since package was remove is NONE",hard_disagree,A08,Different,Medium,A14,Same,High
+suitor/*,suitor/*,Same,round1_confident,round_1,False,A05,Same,High,,,,,,,,
+superhirn/*,superhirn/*,Same,round2_consensus,round_2,True,A03,Unclear,High,"The description is the same, but I don’t have enough information to confirm that it is the same.",agree,A01,Same,High,A12,Same,Medium
+supervisedlearning/*,supervisedlearning/*,Unclear,round2_consensus,round_2,True,A02,Different,Low,Cannot be compared properly. B has no links. But has different descriptions,agree,A09,Unclear,High,A16,Unclear,High
+suppa/*,suppa/*,Same,round1_confident,round_1,False,A06,Same,High,Same purpose and license. Repo in B is listed as documentation in A,,,,,,,
+surf/*,surf/*,,unresolved_soft,,True,A16,Unclear,High,Software a does not have a working link,soft_disagree,A02,Same,Medium,A04,Unclear,Low
+svdetect/*,svdetect/*,Same,round1_confident,round_1,False,A03,Same,High,They are the same,,,,,,,
+svist4get/*,svist4get/*,Same,round1_confident,round_1,False,A08,Same,High,"Same author and description and same fake ""Do what the fuck you want public license""",,,,,,,
+svviz/*,svviz/*,Same,round1_confident,round_1,False,A04,Same,Medium,,,,,,,,
+swalign/*,swalign/*,Same,round1_confident,round_1,False,A01,Same,Medium,A is an old downloadable version of B,,,,,,,
+swarnseq/*,swarnseq/*,Same,round1_confident,round_1,False,A08,Same,High,"Hablado con A06. No es un fork pero el primero parece el base project del segundo, deprecated.",,,,,,,
+swift/*,swift/*,Same,round1_confident,round_1,False,A09,Same,Medium,,,,,,,,
+swissmodel/*,swissmodel/*,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+sylph/*,sylph/*,Same,round2_consensus,round_2,True,A03,Same,Low,Hav the same repo but for the description I am not sure,agree,A05,Same,High,A09,Same,High
+syzygy/*,syzygy/*,Same,round2_consensus,round_2,True,A08,Same,Low,"broadinstitute web used in both, although some links do not work",agree,A04,Same,High,A11,Same,High
+tabix/*,tabix/*,Different,round1_confident,round_1,False,A15,Different,High,One software entry includes both HTSlib and Tabix while the other only includes TABIX.,,,,,,,
+tacs/*,tacs/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+tadbit/*,tadbit/*,Same,round1_confident,round_1,False,A01,Same,High,A web has link to B repository,,,,,,,
+tag/*,tag/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+tagcleaner/*,tagcleaner/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+tagdust/*__pair_1,tagdust/*,Different,round2_consensus,round_2,True,A12,Same,Low,"The link in the first annotation does not work, so I cannot check the source, but the author is the same and the description is similar",agree,A05,Different,Medium,A08,Different,High
+tagdust/*__pair_2,tagdust/*,Same,round1_confident,round_1,False,A08,Same,High,Same author and description,,,,,,,
+tagger/*,tagger/*,Different,round1_confident,round_1,False,A02,Different,Medium,"Different description and links, authors",,,,,,,
+tailor/*,tailor/*,Different,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A04,Different,High,A10,Different,High
+tapas/*,tapas/*,Different,round1_confident,round_1,False,A16,Different,High,,,,,,,,
+tardis/*,tardis/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+taverna/*,taverna/*,Same,round1_confident,round_1,False,A16,Same,High,,,,,,,,
+tax2tree/*,tax2tree/*,Same,round2_consensus,round_2,True,A10,Same,Low,Both software refer to the same documentation. In software B there is a description of the tool and the reference to the web (http://tax2tree.sourceforge.net/),agree,A06,Same,High,A08,Same,High
+taxondna/*,taxondna/*,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+taxor/*,taxor/*,Same,round1_confident,round_1,False,A16,Same,High,,,,,,,,
+tcoffee/*__pair_1,tcoffee/*,Same,round1_confident,round_1,False,A09,Same,High,,,,,,,,
+tcoffee/*__pair_2,tcoffee/*,Same,round1_confident,round_1,False,A07,Same,Medium,same purpose and author,,,,,,,
+tefinder/*__pair_1,tefinder/*,Same,round2_consensus,round_2,True,A02,Unclear,High,B has no data to check. Seems same but not verificable.,agree,A03,Same,Low,A11,Same,Low
+tefinder/*__pair_2,tefinder/*,,unresolved_soft,,True,A12,Same,Low,"same description, second annotation lacks information and links to confirm with sources",soft_disagree,A03,Different,Low,A16,Unclear,High
+telescope/*,telescope/*,Different,round2_consensus,round_2,True,A03,Different,Low,"I think they're different; they have the same name, but I couldn't find any matches in the repositories.",agree,A10,Different,High,A14,Different,Medium
+telogator/cmd,telogator/cmd,Unclear,round2_consensus,round_2,True,A07,Same,Low,Not enough information,agree,A01,Unclear,Medium,A14,Unclear,Medium
+tenet/*,tenet/*,Different,round2_consensus,round_2,True,A01,Different,Low,"no working links in A, but different descriptions",agree,A08,Different,High,A13,Different,High
+tepeaks/*,tepeaks/*,Same,round1_confident,round_1,False,A07,Same,High,Same repository. Just they are different versions of the same tool,,,,,,,
+theta/*,theta/*,Different,round1_confident,round_1,False,A03,Different,High,They are different tools; they take their names from their acronyms but do completely different things.,,,,,,,
+tiara/*,tiara/*,Different,round1_confident,round_1,False,A04,Different,Medium,,,,,,,,
+tips/*,tips/*,Different,round1_confident,round_1,False,A11,Different,Medium,,,,,,,,
+titan/*,titan/*,Different,round1_confident,round_1,False,A14,Different,High,,,,,,,,
+tlex/*,tlex/*,Same,round1_confident,round_1,False,A06,Same,High,Same URL inside the sourceforge documentation,,,,,,,
+tmb/*,tmb/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+tmpred/*,tmpred/*,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+tnmplot/*,tnmplot/*,Same,round1_confident,round_1,False,A02,Same,High,Same description word by word. The link is pretty similar A has a subpage of B link,,,,,,,
+topas/*,topas/*,Different,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A01,Different,High,A08,Different,High
+totem/*,totem/*,,unresolved_soft,,True,A04,Unclear,Medium,,soft_disagree,A07,Different,High,A11,Unclear,Low
+tpp/*,tpp/*,Different,round1_confident,round_1,False,A12,Different,High,"different authors, different institutions, different descriptions",,,,,,,
+trace/*,trace/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+tracer/*,tracer/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+traitar/*,traitar/*,Different,round1_confident,round_1,False,A09,Different,Medium,same but different version,,,,,,,
+transabyss/*,transabyss/*,Same,round1_confident,round_1,False,A10,Same,High,"Although the authors look different in both cases, they both refer to the same GitHub repository. The repo highlights the paper author in software A annotation and its main webpage (http://www.bcgsc.ca/platform/bioinfo/software/trans-abyss) points to the GitHub repository in software B annotation.",,,,,,,
+transgenescan/*,transgenescan/*,Same,round1_confident,round_1,False,A07,Same,High,One is the migration from the other one,,,,,,,
+translig/cmd,translig/cmd,Same,round1_confident,round_1,False,A07,Same,High,Same sources,,,,,,,
+transomics2cytoscape/*,transomics2cytoscape/*,Same,round2_consensus,round_2,True,A16,Same,Low,,agree,A10,Same,High,A11,Same,High
+transtermhp/*__pair_1,transtermhp/*,Same,round1_confident,round_1,False,A08,Same,High,,,,,,,,
+transtermhp/*__pair_2,transtermhp/*,Same,round1_confident,round_1,False,A01,Same,Medium,B is A in galaxy,,,,,,,
+treemix/cmd,treemix/cmd,Same,round1_confident,round_1,False,A13,Same,High,,,,,,,,
+treq/*,treq/*,Same,round1_confident,round_1,False,A11,Same,High,,,,,,,,
+trex/*,trex/*,Different,round1_confident,round_1,False,A11,Different,High,,,,,,,,
+trimal/*,trimal/*,Same,round1_confident,round_1,False,A03,Same,High,,,,,,,,
+trimmomatic/cmd,trimmomatic/cmd,Same,round1_confident,round_1,False,A12,Same,High,"same web, same authors",,,,,,,
+trinity/*,trinity/*,Same,round1_confident,round_1,False,A03,Same,Medium,,,,,,,,
+trnascanse/*,trnascanse/*,Same,round1_confident,round_1,False,A14,Same,Medium,,,,,,,,
+tromer/*,tromer/*,Same,round1_confident,round_1,False,A02,Same,Medium,Same description word by word,,,,,,,
+ts/*,ts/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+tsne/cmd,tsne/cmd,Different,round1_confident,round_1,False,A06,Different,High,"Different implementations. Different authors, publication and R package name.",,,,,,,
+tssv/*,tssv/*,Same,round2_consensus,round_2,True,A13,Unclear,Medium,,agree,A07,Same,Medium,A08,Same,High
+tttrlib/*,tttrlib/*,Same,round1_confident,round_1,False,A08,Same,High,Same author and description,,,,,,,
+twobitinfo/cmd,twobitinfo/cmd,,unresolved_soft,,True,A05,Unclear,Low,probably the same,soft_disagree,A02,Unclear,Low,A10,Same,Medium
+uchime/cmd,uchime/cmd,,unresolved_hard,,True,A04,Unclear,Medium,,hard_disagree,A07,Different,Low,A10,Same,Low
+ucscaxtchain/cmd,ucscaxtchain/cmd,,unresolved_soft,,True,A12,Unclear,High,"The second annotation does not have links, so I cannot verify the source",soft_disagree,A09,Unclear,High,A14,Same,Low
+ucscblat/cmd,ucscblat/cmd,Same,round1_confident,round_1,False,A02,Same,Medium,B has no links to check. Same name and description.,,,,,,,
+ucscchainnet/cmd,ucscchainnet/cmd,,unresolved_soft,,True,A10,Unclear,Medium,There is not enough information to indicate that they are the same software. NOTE: It could also be considered different-low.,soft_disagree,A09,Unclear,High,A14,Same,Low
+ucscgenomebrowser/*,ucscgenomebrowser/*,Same,round1_confident,round_1,False,A15,Same,Medium,,,,,,,,
+ucscmafaddirows/cmd,ucscmafaddirows/cmd,,unresolved_hard,,True,A08,Unclear,Low,Not enough data,hard_disagree,A07,Different,Low,A14,Same,Low
+ucscmaffetch/cmd,ucscmaffetch/cmd,,unresolved_soft,,True,A13,Unclear,High,,soft_disagree,A11,Unclear,Low,A12,Same,High
+ucscmaffilter/cmd,ucscmaffilter/cmd,Unclear,round2_consensus,round_2,True,A06,Unclear,Low,Not enough information in B,agree,A01,Unclear,Medium,A08,Unclear,High
+ucscnetfilter/cmd,ucscnetfilter/cmd,,unresolved_soft,,True,A01,Unclear,Low,B has very little info,soft_disagree,A14,Same,Low,A16,Unclear,High
+ucscnettoaxt/cmd,ucscnettoaxt/cmd,Unclear,round2_consensus,round_2,True,A04,Unclear,High,,agree,A06,Unclear,Low,A09,Unclear,High
+ucscpslpostarget/cmd,ucscpslpostarget/cmd,Same,round1_confident,round_1,False,A06,Same,Medium,Exact same description,,,,,,,
+ularcirc/*,ularcirc/*,Same,round1_confident,round_1,False,A05,Same,High,B is a bioconductor package of the A,,,,,,,
+ulartoto/*,ulartoto/*,Same,round1_confident,round_1,False,A10,Same,Medium,"I assume it is the same tool because both annotations point to the same link, but the Indonesian description makes it difficult to be aware if it's completely the same.",,,,,,,
+ulysses/*,ulysses/*,Different,round1_confident,round_1,False,A06,Different,High,Different purposes and programming languages.,,,,,,,
+unet/*,unet/*,Different,round2_consensus,round_2,True,A16,Unclear,Medium,,agree,A01,Different,Medium,A02,Different,Medium
+unfold/*,unfold/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes/descriptions,,,,,,,
+uniprot/*,uniprot/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+uniprotxmldownloader/*,uniprotxmldownloader/*,Same,round1_confident,round_1,False,A07,Same,Medium,Not enough information to be more sure,,,,,,,
+uniqprimer/*,uniqprimer/*,Unclear,round2_consensus,round_2,True,A11,Unclear,Low,,agree,A13,Unclear,High,A16,Unclear,High
+unitas/cmd,unitas/cmd,Same,round1_confident,round_1,False,A02,Same,Medium,Similar description. In A has  a same web link connection as appears in B. But both not working.,,,,,,,
+universalmer/*,universalmer/*,Same,round1_confident,round_1,False,A06,Same,High,Exact same description,,,,,,,
+unphased/*,unphased/*,,unresolved_hard,,True,A11,Unclear,Low,"Can not test the other links, so can't tell if they are comparable",hard_disagree,A03,Same,Low,A07,Different,Low
+uropa/*,uropa/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+vanesa/*,vanesa/*,Same,round1_confident,round_1,False,A12,Same,Medium,"same authors, same institution, similar description, first annotation links without clear information",,,,,,,
+vanted/*,vanted/*,Different,round1_confident,round_1,False,A08,Different,Medium,"If they're the same, first one is outdated, but I'd say they're different.",,,,,,,
+varcon/*,varcon/*,,unresolved_hard,,True,A16,Unclear,High,I am not sure. The description look the same but the git repo does not have any information,hard_disagree,A02,Same,Low,A04,Different,Medium
+variationhunter/*,variationhunter/*,Same,round1_confident,round_1,False,A12,Same,High,"same tool, same link, same information",,,,,,,
+varlinker/*,varlinker/*,,unresolved_soft,,True,A03,Unclear,Medium,The links in option 1 aren't working. But I'll say they are direfent,soft_disagree,A06,Unclear,Low,A16,Different,Low
+varscan/*,varscan/*,Same,round1_confident,round_1,False,A03,Same,Medium,"On the Option A website, we refer to the repository and documentation available in Option B.",,,,,,,
+vase/*,vase/*,Different,round1_confident,round_1,False,A15,Different,High,,,,,,,,
+vasp/*,vasp/*,Different,round1_confident,round_1,False,A03,Different,Medium,,,,,,,,
+vcake/*,vcake/*,Same,round1_confident,round_1,False,A01,Same,High,both direct to same sourceforge,,,,,,,
+vcell/*,vcell/*,Same,round1_confident,round_1,False,A01,Same,High,"as it says in A description, now the tool is in B repo",,,,,,,
+velvetoptimiser/*,velvetoptimiser/*,Same,round1_confident,round_1,False,A01,Same,Medium,"A is a fork from B, and is actually behind in commits, so an older fork of the same tool",,,,,,,
+vespa/*,vespa/*,Different,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A10,Different,High,A16,Different,Low
+veta/*,veta/*,Different,round1_confident,round_1,False,A07,Different,High,"Different purposes, authors and sources",,,,,,,
+viga/cmd,viga/cmd,,unresolved_soft,,True,A12,Unclear,High,"The second annotation does not have links, so I cannot verify the source",soft_disagree,A05,Different,Low,A16,Unclear,High
+viguno/*,viguno/*,Different,round2_consensus,round_2,True,A04,Unclear,High,,agree,A09,Different,Low,A13,Different,Medium
+viralrecall/*,viralrecall/*,Same,round1_confident,round_1,False,A04,Same,High,,,,,,,,
+virannot/cmd,virannot/cmd,Unclear,round2_consensus,round_2,True,A12,Unclear,High,The second annotation does not have information or links to verify the source.,agree,A04,Unclear,High,A13,Unclear,High
+virgo/*,virgo/*,Different,round2_consensus,round_2,True,A05,Different,Low,,agree,A03,Different,Low,A15,Different,High
+virhunter/cmd,virhunter/cmd,Same,round2_consensus,round_2,True,A13,Unclear,Medium,,agree,A07,Same,Low,A15,Same,High
+virulencefinder/*,virulencefinder/*,Same,round1_confident,round_1,False,A15,Same,High,,,,,,,,
+virulign/*__pair_1,virulign/*,,unresolved_soft,,True,A05,Unclear,High,no any information in galaxy metadata,soft_disagree,A08,Unclear,High,A12,Same,High
+virulign/*__pair_2,virulign/*,Unclear,round2_consensus,round_2,True,A10,Unclear,Medium,There is not enough information to make a decision.,agree,A03,Unclear,High,A14,Unclear,Medium
+vision/*,vision/*,Different,round1_confident,round_1,False,A13,Different,High,,,,,,,,
+visse/*,visse/*,Different,round1_confident,round_1,False,A09,Different,High,different fork of the repo,,,,,,,
+vplg/*,vplg/*,,unresolved_hard,,True,A09,Unclear,High,Links in B doesn't work,hard_disagree,A01,Same,High,A16,Different,Low
+vsolassobag/lib,vsolassobag/lib,Same,round1_confident,round_1,False,A12,Same,High,"similar description, same authors",,,,,,,
+vtools/*,vtools/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+vvv2display/*,vvv2display/*,Same,round2_consensus,round_2,True,A16,Unclear,Medium,,agree,A14,Same,High,A15,Same,High
+wasabi/*,wasabi/*,Different,round1_confident,round_1,False,A16,Different,Medium,,,,,,,,
+wasp/*,wasp/*,Different,round1_confident,round_1,False,A05,Different,High,,,,,,,,
+wattos/*,wattos/*,Same,round1_confident,round_1,False,A03,Same,Medium,I'd say they're the same thing based on the description; the links don't provide much information.,,,,,,,
+weeder/cmd,weeder/cmd,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+wesa/*,wesa/*,Different,round1_confident,round_1,False,A02,Different,Medium,Different names and description. Cannot enter in A links,,,,,,,
+wgaviewer/*,wgaviewer/*,Different,round1_confident,round_1,False,A04,Different,High,,,,,,,,
+wgd/*,wgd/*,Same,round2_consensus,round_2,True,A16,Different,Low,,agree,A01,Same,High,A15,Same,High
+wham/*,wham/*,,unresolved_soft,,True,A01,Unclear,Medium,A links don't work,soft_disagree,A04,Unclear,Medium,A09,Different,High
+whatif/*__pair_1,whatif/*,Different,round2_consensus,round_2,True,A10,Unclear,Medium,The provided links don't work and the information is not enough to discard if the tool is the same or not.,agree,A02,Different,Medium,A09,Different,High
+whatif/*__pair_2,whatif/*,Different,round2_consensus,round_2,True,A16,Unclear,High,The are no links in software b,agree,A09,Different,High,A11,Different,High
+whokaryote/*,whokaryote/*,Same,round1_confident,round_1,False,A05,Same,High,A. directly liks to github https://github.com/LottePronk/whokaryote (B),,,,,,,
+winnow/*,winnow/*,Different,round1_confident,round_1,False,A08,Different,High,Different purposes,,,,,,,
+xenogi/*,xenogi/*,Same,round2_consensus,round_2,True,A14,Unclear,Medium,,agree,A08,Same,Medium,A15,Same,High
+xipp/*,xipp/*,Same,round1_confident,round_1,False,A16,Same,Medium,,,,,,,,
+xmipp/*,xmipp/*,Same,round1_confident,round_1,False,A06,Same,Medium,A seems an older entry of the same program. Both are developed by the I2PC at CNB and have the same purpose,,,,,,,
+xpyder/*,xpyder/*,Same,round1_confident,round_1,False,A02,Same,High,"same description, name and links",,,,,,,
+xs/*,xs/*,Same,round1_confident,round_1,False,A12,Same,High,"same author, same description",,,,,,,
+xtandem/cmd,xtandem/cmd,Same,round1_confident,round_1,False,A14,Same,High,,,,,,,,
+yara/cmd,yara/cmd,Same,round1_confident,round_1,False,A01,Same,Medium,"links in A don't exist anymore. By the description and the name of the repository in B, i think they are the same, A being an older version.",,,,,,,

@@ -1,6 +1,15 @@
+# Task generation
 jinja2
 bson
 pydantic
 python-dotenv
 pymongo
 tenacity
+
+# Analysis and reporting (analysis/*.py)
+pandas
+numpy
+matplotlib
+
+# Slide deck assembly (analysis/build_deck.py)
+python-pptx

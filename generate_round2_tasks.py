@@ -10,10 +10,8 @@ inter-annotator agreement. Constraints:
   * The two annotators for a pair must differ from each other.
   * Workload is balanced across the pool.
 
-The pool is the same 16 people as round 1, except the round-1 placeholder identity
-"AINA JENE" is corrected to "RUBÉN CORDERO" (the same person). Because they are the same
-person, Rubén Cordero is automatically excluded from the pairs "AINA JENE" annotated in
-round 1 (the exclusion applies to the name-fixed round-1 annotator).
+The pool is the same 16 people as round 1, identified by code (A01..A16). One of them, A14,
+was recorded under a placeholder name in round 1; the data now carries the code throughout.
 
 Content (itemA/itemB) comes from the offline enriched-pairs file -- no DB access needed.
 
@@ -38,37 +36,27 @@ from bson import json_util
 from generate_tasks import get_html_for_pair, slugify_name, write_split_task_files
 
 
-# "AINA JENE" (and the misspelled "AINA JENNE" in generate_tasks.py's list) is Rubén Cordero.
-NAME_FIXUP = {
-    "AINA JENE": "RUBÉN CORDERO",
-    "AINA JENNE": "RUBÉN CORDERO",
-}
-
-# Round-2 annotator pool = round-1 pool with the placeholder name corrected.
+# Annotator codes, in the original assignment order (the order affects the seeded assignment).
 ANNOTATORS = [
-    "ARNOLD AMUSENGERI",
-    "AINHOA DE LA TORRE MONTANA",
-    "ANDREA MORALES MATA",
-    "ANI LISETH VALLE BANEGAS",
-    "EVA MARTIN DEL PICO",
-    "JUAN CRISANTOS PEREZ CARRASCO",
-    "LAURA ANTIGA",
-    "LAURA PORTELL SILVA",
-    "MARIA MORALES MARTINEZ",
-    "PAULA IBORRA DE TOLEDO",
-    "PABLO IGNACIO MARTINEZ DIAZ",
-    "SILVIA DI GIORGIO",
-    "RUBÉN CORDERO",
-    "SALVADOR CAPELLA GUTIÉRREZ",
-    "MARIA PAOLA FERRI",
-    "DIMITRY REPCHEVSKY",
+    "A04",
+    "A01",
+    "A02",
+    "A03",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A13",
+    "A12",
+    "A16",
+    "A14",
+    "A15",
+    "A11",
+    "A05",
 ]
 
 ANNOTATORS_PER_PAIR = 2
-
-
-def fix_name(name):
-    return NAME_FIXUP.get(name, name)
 
 
 def load_candidates(path):
@@ -81,7 +69,7 @@ def load_candidates(path):
         pair_uid = r["pair_uid"]
         candidates[pair_uid] = {
             "conflict_id": r["conflict_id"],
-            "round1_annotator": fix_name(r["annotator"]),
+            "round1_annotator": r["annotator"],
             "round1_label": r["label"],
             "round1_confidence": r["confidence"],
             "reason": r["reason"],

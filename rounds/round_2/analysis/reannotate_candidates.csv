@@ -1,0 +1,287 @@
+pair_uid,conflict_id,annotator,label,confidence,reason,notes
+a1slottogelbandartogelonlinesingapore4dterpercaya/*,a1slottogelbandartogelonlinesingapore4dterpercaya/*,A07,Different,Low,low_confidence,Not enough information
+admixture/cmd__pair_1,admixture/cmd,A06,Same,Low,low_confidence,"Same purpose, expressed differently in the description."
+alphafold/*,alphafold/*,A11,Same,Low,low_confidence,
+autophylo/*,autophylo/*,A01,Different,Low,low_confidence,"there's little info on B, but the dates and people of the commits are not the same as in A"
+bmge/cmd__pair_1,bmge/cmd,A07,Same,Low,low_confidence,"Not enough information, but same labels, name and version"
+bmge/cmd__pair_2,bmge/cmd,A11,Same,Low,low_confidence,
+bmtagger/cmd__pair_1,bmtagger/cmd,A07,Same,Low,low_confidence,"Not enough information, but same labels, name and version"
+boxshade/*,boxshade/*,A07,Same,Low,low_confidence,"Not enough information, but they seem to have the same goal"
+bridger/cmd,bridger/cmd,A12,Same,Low,low_confidence,"No data or links on the second instance (B). By the description, it seems it is the same tool. But without links, it is difficult to verify it"
+cap3/cmd,cap3/cmd,A05,Different,Low,low_confidence,"tend to think different (different version scheme) 10.2011-3,  10.2011-2,  10.2011-1,  10.2011-0 vs 1.0, 2.0.1"
+clinod/*__pair_1,clinod/*,A02,Same,Low,low_confidence,Cannot check B links. Seems same by description.
+clinod/*__pair_2,clinod/*,A05,Different,Low,low_confidence,very different versions. even though same tool should be too different
+crosscontaminationbarcodefilter/*,crosscontaminationbarcodefilter/*,A01,Same,Low,low_confidence,little info and no links in B to fully confirm that they are the same
+crosslink/*,crosslink/*,A09,Different,Low,low_confidence,"Looks different as descrption and authors are different. However, links in A don't work"
+cytopipeline/*,cytopipeline/*,A03,Same,Low,low_confidence,"The authors and the description match, but the links do not match"
+degannotate/*,degannotate/*,A03,Same,Low,low_confidence,the description match but the software don`t have enough information
+edgepro/cmd,edgepro/cmd,A12,Same,Low,low_confidence,"No data or links on the second instance (B). By the description, it seems it is the same tool. But without links, it is difficult to verify it"
+exonerate/cmd__pair_1,exonerate/cmd,A03,Same,Low,low_confidence,"Both compare sequences, but there is not enough information"
+exonerate/cmd__pair_1,exonerate/cmd,A06,Same,Low,low_confidence,Same purpose. Only name and description available in B
+expressionview/lib,expressionview/lib,A01,Same,Low,low_confidence,"only going by the fact that the author is the same and similar sounding descriptions, because no link is working"
+fast5/*,fast5/*,A14,Same,Low,low_confidence,
+fastuniq/cmd,fastuniq/cmd,A09,Same,Low,low_confidence,seems the same but no external link in B
+fastuniq/cmd,fastuniq/cmd,A14,Same,Low,low_confidence,
+ffpphylogeny/*,ffpphylogeny/*,A03,Same,Low,low_confidence,"Both make comparisons, but there isn’t enough information"
+flash/cmd,flash/cmd,A03,Same,Low,low_confidence,"The description matches, but there isn’t much information to compare it with"
+fseq/cmd__pair_2,fseq/cmd,A12,Same,Low,low_confidence,"No data or links on the second instance (B). By the description, it seems it is the same tool. But without links, it is difficult to verify it"
+gapfiller/*,gapfiller/*,A10,Same,Low,low_confidence,"Both software annotations share the same name and a similar description. Although software A provides a link, the current webpage doesn't show any mentions of any bioinformatic tool and the author who posted software B on the web is not the same as in software A."
+gapfiller/*,gapfiller/*,A12,Same,Low,low_confidence,"No data or links on the second instance (B). By the description, it seems it is the same tool. But without links, it is difficult to verify it"
+gepard/*,gepard/*,A06,Same,Low,low_confidence,"Same description, same institution and common authors. A link is borken, so limited info is available."
+hap.py/*,hap.py/*,A09,Same,Low,low_confidence,sames the same but not external links in A
+hmmratac/*,hmmratac/*,A03,Same,Low,low_confidence,
+hydra/*,hydra/*,A05,Different,Low,low_confidence,
+hydra/*,hydra/*,A14,Different,Low,low_confidence,
+lisica/*,lisica/*,A02,Same,Low,low_confidence,No links in B to check. Same name and description
+magicblast/cmd,magicblast/cmd,A05,Same,Low,low_confidence,most probably galaxy recipe of first
+maxquant/cmd,maxquant/cmd,A05,Same,Low,low_confidence,there is exactly 1.6.10.43 version in 1.
+metabase/db,metabase/db,A01,Different,Low,low_confidence,"no working link in A, but descriptions are not the same, one is biological databases and the other only genomic"
+metaxa/cmd,metaxa/cmd,A03,Different,Low,low_confidence,I think are the same but the software B its the version 2
+mgfformatter/cmd,mgfformatter/cmd,A03,Same,Low,low_confidence,
+mpa/*,mpa/*,A14,Different,Low,low_confidence,
+mugsy/cmd,mugsy/cmd,A06,Same,Low,low_confidence,"Exact same description and same rare name, unrelated to the purpose or domain. Very limited information."
+myrimatch/cmd,myrimatch/cmd,A03,Different,Low,low_confidence,
+nastiseq/cmd,nastiseq/cmd,A09,Same,Low,low_confidence,no external links in B
+nextalign/cmd,nextalign/cmd,A02,Same,Low,low_confidence,Same name and description. B has few info to check
+openpepxl/cmd,openpepxl/cmd,A07,Different,Low,low_confidence,Not enough information
+orfer/*,orfer/*,A16,Same,Low,low_confidence,
+orientationpy/cmd,orientationpy/cmd,A05,Same,Low,low_confidence,guessing...
+orthomcl/*,orthomcl/*,A03,Different,Low,low_confidence,The description are similar but the link of the web are diferent
+pathema/*,pathema/*,A03,Same,Low,low_confidence,The description are similar
+phaistos/*,phaistos/*,A11,Same,Low,low_confidence,404 error on first page
+pipet/*,pipet/*,A07,Different,Low,low_confidence,They have similar features but information very poor from one of them
+plantseg/*,plantseg/*,A05,Same,Low,low_confidence,same purpose and version...
+planttribesassemblypostprocessor/cmd,planttribesassemblypostprocessor/cmd,A06,Same,Low,low_confidence,Very similar description. Same version. Limited information.
+planttribesassemblypostprocessor/cmd,planttribesassemblypostprocessor/cmd,A16,Same,Low,low_confidence,
+prada/*,prada/*,A01,Different,Low,low_confidence,"no working links in B, but the descriptions are different"
+protag/*,protag/*,A06,Same,Low,low_confidence,Same purpose. Very limited information.
+proteomiqonmzmltomzlite/cmd,proteomiqonmzmltomzlite/cmd,A09,Different,Low,low_confidence,no links in B
+proteomiqonpeptidedb/cmd,proteomiqonpeptidedb/cmd,A06,Same,Low,low_confidence,Same non-generic name and purpose. Limited information.
+proteomiqonpsmbasedquantification/cmd,proteomiqonpsmbasedquantification/cmd,A01,Same,Low,low_confidence,"probably B is A's galaxy's instance, but no links to fully confirm. B's description is a line from A's."
+qseq2fastq/*__pair_1,qseq2fastq/*,A11,Same,Low,low_confidence,
+qseq2fastq/*__pair_2,qseq2fastq/*,A07,Different,Low,low_confidence,"They seem to have the same goal, but not enough information to confirm they are the same"
+qseq2fastq/*__pair_2,qseq2fastq/*,A14,Same,Low,low_confidence,
+ragout/*,ragout/*,A07,Different,Low,low_confidence,"They seem to have the same goal, but not enough information to confirm they are the same tool"
+rave/*,rave/*,A09,Different,Low,low_confidence,no links in B
+repeatexplorer2/*,repeatexplorer2/*,A07,Different,Low,low_confidence,Not enough information to confirm they are exactly the same tool
+ribopicker/*__pair_1,ribopicker/*,A11,Same,Low,low_confidence,
+rp2paths/cmd,rp2paths/cmd,A07,Different,Low,low_confidence,Can't confirm they are exactly the same
+samba/*,samba/*,A16,Same,Low,low_confidence,
+scangrow/*,scangrow/*,A06,Same,Low,low_confidence,Same person authored both records with the same name. Very limited information available.
+seqfold/*,seqfold/*,A06,Different,Low,low_confidence,"A is suppossed to be used with experimental data to reconstruct the secondary structures of the whole transcriptome. B just takes a sequence and can bu used for many different purposes. The name could be the same by coincidence, but there is information is very limited."
+sipros/cmd,sipros/cmd,A07,Different,Low,low_confidence,"Can't confirm they are not the same, not enough information"
+siriuscsifingerid/cmd,siriuscsifingerid/cmd,A14,Same,Low,low_confidence,
+smalt/*__pair_1,smalt/*,A01,Same,Low,low_confidence,"probably B is A's galaxy's instance, but no links to fully confirm."
+smalt/*__pair_2,smalt/*,A05,Same,Low,low_confidence,"same purpose, versions"
+smalt/*__pair_3,smalt/*,A06,Same,Low,low_confidence,Same purpose and non generic name. Very limited information.
+smina/*,smina/*,A05,Same,Low,low_confidence,sounds same
+soapsv/*,soapsv/*,A08,Same,Low,low_confidence,"Not enough info, but nothing to suggest they're different"
+spollineages/*,spollineages/*,A07,Different,Low,low_confidence,They have similar features but more information is needed to confirm
+sshmm/cmd,sshmm/cmd,A01,Same,Low,low_confidence,"probably B is A's galaxy's instance, but no links to fully confirm."
+sshmm/cmd,sshmm/cmd,A11,Same,Low,low_confidence,
+tefinder/*__pair_1,tefinder/*,A03,Same,Low,low_confidence,
+tefinder/*__pair_1,tefinder/*,A11,Same,Low,low_confidence,
+tefinder/*__pair_2,tefinder/*,A03,Different,Low,low_confidence,
+uchime/cmd,uchime/cmd,A07,Different,Low,low_confidence,"They seem to have the same goal, but not enough information to confirm they are the same tool"
+uchime/cmd,uchime/cmd,A10,Same,Low,low_confidence,"Both software annotations share the same name and a similar description. However, as there are no external links to check, we cannot be certain that it is exactly the same software. In this case, the links don't work."
+ucscaxtchain/cmd,ucscaxtchain/cmd,A14,Same,Low,low_confidence,
+ucscchainnet/cmd,ucscchainnet/cmd,A14,Same,Low,low_confidence,
+ucscmafaddirows/cmd,ucscmafaddirows/cmd,A07,Different,Low,low_confidence,Can't confirm they are the same tool
+ucscmafaddirows/cmd,ucscmafaddirows/cmd,A14,Same,Low,low_confidence,
+ucscnetfilter/cmd,ucscnetfilter/cmd,A14,Same,Low,low_confidence,
+unphased/*,unphased/*,A03,Same,Low,low_confidence,
+unphased/*,unphased/*,A07,Different,Low,low_confidence,"They seem to have the same goal, but not enough inforamtion to confirm they are the same tool"
+varcon/*,varcon/*,A02,Same,Low,low_confidence,Seems to be same description but different repo and authors
+varlinker/*,varlinker/*,A16,Different,Low,low_confidence,
+vespa/*,vespa/*,A16,Different,Low,low_confidence,
+viga/cmd,viga/cmd,A05,Different,Low,low_confidence,genome assembler vs annotator
+viguno/*,viguno/*,A09,Different,Low,low_confidence,B seems a fork of A but links to github don't work
+virgo/*,virgo/*,A03,Different,Low,low_confidence,
+virhunter/cmd,virhunter/cmd,A07,Same,Low,low_confidence,"They do the same, have the same version and name. Not clear but they seem to be the same tool"
+vplg/*,vplg/*,A16,Different,Low,low_confidence,they donẗ look the same to me
+aarnetfilesender/*,aarnetfilesender/*,A08,Unclear,High,unclear,Not enough data
+admixture/cmd__pair_1,admixture/cmd,A08,Unclear,High,unclear,Not enough data
+admixture/cmd__pair_2,admixture/cmd,A05,Unclear,Medium,unclear,
+admixture/cmd__pair_2,admixture/cmd,A08,Unclear,High,unclear,This is exactly the same description as the previous one. Nor enough data on the second one
+alevin/cmd,alevin/cmd,A05,Unclear,Medium,unclear,
+alphafold/*,alphafold/*,A01,Unclear,Medium,unclear,not much info in B
+atlas/*__pair_1,atlas/*,A11,Unclear,High,unclear,
+biobase/*,biobase/*,A15,Unclear,High,unclear,
+bmge/cmd__pair_1,bmge/cmd,A16,Unclear,High,unclear,No description in software B
+bmge/cmd__pair_2,bmge/cmd,A12,Unclear,High,unclear,No data or links on the second instance (B). Impossible to check if it is the same tool
+bmtagger/cmd__pair_2,bmtagger/cmd,A09,Unclear,High,unclear,No external links in B
+bmtagger/cmd__pair_2,bmtagger/cmd,A12,Unclear,High,unclear,No data or links on the second instance (B). Impossible to check if it is the same tool
+chimerascan/cmd,chimerascan/cmd,A13,Unclear,High,unclear,
+citeviz/*,citeviz/*,A09,Unclear,High,unclear,A deprecated
+clinod/*__pair_2,clinod/*,A04,Unclear,Medium,unclear,
+covenntree/cmd,covenntree/cmd,A04,Unclear,Medium,unclear,
+covenntree/cmd,covenntree/cmd,A08,Unclear,High,unclear,Not enough data
+crosslink/*,crosslink/*,A16,Unclear,High,unclear,All link in software A don't work
+ctatlncrna/cmd,ctatlncrna/cmd,A10,Unclear,Medium,unclear,"Although both software share almost the same name, we don't have a way to make sure they refer to the same software, as the description from software A is very vague and the GitHub links don't work to look for its purpose of it."
+cudaec/*,cudaec/*,A16,Unclear,High,unclear,THe link in software B are not the one related to the software so I cannot really check if it is the same
+cudasim/*,cudasim/*,A16,Unclear,High,unclear,The link in software B are not working so I cannot check if they are the same software
+defuse/*__pair_1,defuse/*,A13,Unclear,High,unclear,
+degannotate/*,degannotate/*,A16,Unclear,High,unclear,No link in software B
+denovogear/*,denovogear/*,A03,Unclear,Medium,unclear,
+dorado/*,dorado/*,A04,Unclear,High,unclear,
+dorado/*,dorado/*,A16,Unclear,High,unclear,No link and no desciption in software B
+emma2/*,emma2/*,A13,Unclear,Medium,unclear,
+extractseq/cmd,extractseq/cmd,A08,Unclear,High,unclear,Not enough data
+extractseq/cmd,extractseq/cmd,A14,Unclear,Medium,unclear,
+facets/*,facets/*,A16,Unclear,High,unclear,No working link in Software A
+fastqscreen/*,fastqscreen/*,A01,Unclear,Medium,unclear,"the descriptions are similar, but web in B is no longer available"
+ffpphylogeny/*,ffpphylogeny/*,A05,Unclear,Medium,unclear,
+flexynesis/*,flexynesis/*,A01,Unclear,Medium,unclear,not enough info in B
+flexynesis/*,flexynesis/*,A02,Unclear,High,unclear,No data to check in B
+footprint/cmd,footprint/cmd,A08,Unclear,High,unclear,Not enough data
+fpocket/*__pair_1,fpocket/*,A04,Unclear,Medium,unclear,
+fpocket/*__pair_2,fpocket/*,A16,Unclear,High,unclear,No link in Spftware B
+fur/*,fur/*,A05,Unclear,High,unclear,
+fur/*,fur/*,A13,Unclear,High,unclear,
+gedas/*,gedas/*,A13,Unclear,Medium,unclear,
+gendb/*,gendb/*,A09,Unclear,High,unclear,Website deprecated in A and B
+gendb/*,gendb/*,A13,Unclear,Medium,unclear,
+geneontologybrowser/*,geneontologybrowser/*,A11,Unclear,High,unclear,404 error on second option
+genocad/*,genocad/*,A01,Unclear,Medium,unclear,"no functioning links, although the descriptions do sound similar"
+gmdr/*__pair_2,gmdr/*,A11,Unclear,High,unclear,404 error on first option
+gmdr/*__pair_2,gmdr/*,A16,Unclear,High,unclear,Software B does not have working link
+greylag/*,greylag/*,A12,Unclear,Medium,unclear,"Some links do not work, and I cannot access the sources, but by description, it is the same tool"
+hap.py/*,hap.py/*,A13,Unclear,Medium,unclear,
+hclust/cmd,hclust/cmd,A05,Unclear,High,unclear,web doesn't work.  no info could be obtained
+iadhore/cmd,iadhore/cmd,A03,Unclear,High,unclear,The software B don´t have enough information for compare.
+intervalstats/cmd,intervalstats/cmd,A01,Unclear,Medium,unclear,not enough info in B
+intervalstats/cmd,intervalstats/cmd,A10,Unclear,Medium,unclear,"Although both software share the same name, there is not enought information to conclude anything here."
+irma/cmd,irma/cmd,A08,Unclear,High,unclear,Not enough data
+jvenn/cmd,jvenn/cmd,A03,Unclear,Medium,unclear,Galaxy software B has a similar description to software A
+jvenn/cmd,jvenn/cmd,A13,Unclear,Medium,unclear,
+king/cmd,king/cmd,A16,Unclear,High,unclear,No link in dsoftware B
+kmerfinder/cmd,kmerfinder/cmd,A04,Unclear,High,unclear,
+kmerfinder/cmd,kmerfinder/cmd,A13,Unclear,Medium,unclear,
+ksnp/*,ksnp/*,A03,Unclear,Medium,unclear,
+lisica/*,lisica/*,A01,Unclear,Medium,unclear,"although similar description, no enough info of B"
+ltrfinder/*,ltrfinder/*,A16,Unclear,Medium,unclear,no working link in sofwater a
+mapper/cmd,mapper/cmd,A11,Unclear,High,unclear,
+maxquant/cmd,maxquant/cmd,A08,Unclear,High,unclear,Not enough data
+mea/cmd__pair_1,mea/cmd,A05,Unclear,Medium,unclear,"there is a version 0.6.4-1, but no functional description in 1."
+mea/cmd__pair_2,mea/cmd,A08,Unclear,High,unclear,Not enough data
+mea/cmd__pair_2,mea/cmd,A16,Unclear,High,unclear,No link in B
+metageneannotator/cmd,metageneannotator/cmd,A13,Unclear,Medium,unclear,
+metfrag/cmd,metfrag/cmd,A16,Unclear,High,unclear,No link in B
+mirureader/cmd,mirureader/cmd,A16,Unclear,Medium,unclear,No link in B
+msstats/cmd,msstats/cmd,A03,Unclear,High,unclear,
+msstats/cmd,msstats/cmd,A16,Unclear,High,unclear,No link in B
+multispeciesorthologousmicrosats/*,multispeciesorthologousmicrosats/*,A04,Unclear,High,unclear,
+multispeciesorthologousmicrosats/*,multispeciesorthologousmicrosats/*,A09,Unclear,High,unclear,No links in B
+mykrobeparser/cmd,mykrobeparser/cmd,A11,Unclear,High,unclear,
+mykrobeparser/cmd,mykrobeparser/cmd,A16,Unclear,High,unclear,No link in B
+myrimatch/cmd,myrimatch/cmd,A09,Unclear,High,unclear,links in A don't work
+nastiseq/cmd,nastiseq/cmd,A05,Unclear,Medium,unclear,baby baby don't say maybe.
+ngs.plot/cmd,ngs.plot/cmd,A03,Unclear,Medium,unclear,Don`t have enough information of the software B
+ngs.plot/cmd,ngs.plot/cmd,A05,Unclear,Medium,unclear,
+ontocat/*,ontocat/*,A16,Unclear,High,unclear,No working link in B
+openpepxl/cmd,openpepxl/cmd,A14,Unclear,Medium,unclear,
+pash/cmd,pash/cmd,A04,Unclear,Medium,unclear,
+pash/cmd,pash/cmd,A11,Unclear,High,unclear,
+pass/*,pass/*,A02,Unclear,Medium,unclear,A has no links available to check. Different authors
+pbccs/cmd,pbccs/cmd,A02,Unclear,Medium,unclear,Seems same but B has no info to check
+pbgcpp/cmd,pbgcpp/cmd,A04,Unclear,High,unclear,
+pbgcpp/cmd,pbgcpp/cmd,A08,Unclear,High,unclear,Not enough data
+phageterm/cmd,phageterm/cmd,A04,Unclear,Medium,unclear,
+pipet/*,pipet/*,A04,Unclear,High,unclear,
+planttribesgenefamilyintegrator/cmd,planttribesgenefamilyintegrator/cmd,A16,Unclear,High,unclear,
+planttribeskaksanalysis/cmd,planttribeskaksanalysis/cmd,A02,Unclear,Medium,unclear,Seems same but B is not checkable.
+plasmidfinder/*__pair_2,plasmidfinder/*,A13,Unclear,Medium,unclear,
+pocketdepth/*,pocketdepth/*,A05,Unclear,High,unclear,unknown people doing unreachable software...
+predictor/*,predictor/*,A03,Unclear,High,unclear,
+predictor/*,predictor/*,A09,Unclear,High,unclear,no links in B
+progressivemauve/cmd,progressivemauve/cmd,A08,Unclear,High,unclear,Not enough data
+prompt/*,prompt/*,A09,Unclear,High,unclear,links in B don't work
+protege/*,protege/*,A04,Unclear,High,unclear,
+proteomiqonlabeledproteinquantification/cmd,proteomiqonlabeledproteinquantification/cmd,A02,Unclear,Medium,unclear,Seems same but B is not checkable
+proteomiqonlabeledproteinquantification/cmd,proteomiqonlabeledproteinquantification/cmd,A05,Unclear,Medium,unclear,
+proteomiqonlabelfreeproteinquantification/cmd,proteomiqonlabelfreeproteinquantification/cmd,A13,Unclear,Medium,unclear,
+proteomiqonpsmbasedquantification/cmd,proteomiqonpsmbasedquantification/cmd,A02,Unclear,High,unclear,No B data.
+pulchra/cmd,pulchra/cmd,A01,Unclear,Medium,unclear,not enough info in B
+pulchra/cmd,pulchra/cmd,A04,Unclear,High,unclear,
+pyrocleaner/cmd,pyrocleaner/cmd,A04,Unclear,High,unclear,
+qualityfilter/*,qualityfilter/*,A03,Unclear,High,unclear,"The description is similar and both are related to Galaxy, but I'm not sure they're the same software."
+qualityfilter/*,qualityfilter/*,A16,Unclear,High,unclear,
+quantwiziq/cmd,quantwiziq/cmd,A16,Unclear,High,unclear,
+repeatexplorer2/*,repeatexplorer2/*,A02,Unclear,Medium,unclear,No B info to contrast
+repeatfinder/*,repeatfinder/*,A09,Unclear,High,unclear,no external links in sourceforge
+repeatscout/*,repeatscout/*,A01,Unclear,Medium,unclear,not enough info in A and a non working link also
+repeatscout/*,repeatscout/*,A13,Unclear,Medium,unclear,
+rfmix/*,rfmix/*,A09,Unclear,High,unclear,links in A don't work
+ribopicker/*__pair_2,ribopicker/*,A05,Unclear,Medium,unclear,can't make reasonable guess...
+ribopicker/*__pair_2,ribopicker/*,A08,Unclear,High,unclear,Not enough data
+rnaplex/cmd,rnaplex/cmd,A02,Unclear,Medium,unclear,Seems same but B has no info to check
+rnasnoop/cmd,rnasnoop/cmd,A04,Unclear,High,unclear,
+rnasnoop/cmd,rnasnoop/cmd,A08,Unclear,High,unclear,Not enough data
+rp2paths/cmd,rp2paths/cmd,A04,Unclear,Medium,unclear,
+sampler/*,sampler/*,A02,Unclear,Medium,unclear,No B data to check
+sdm/*,sdm/*,A04,Unclear,Medium,unclear,
+seqem/cmd,seqem/cmd,A04,Unclear,Medium,unclear,
+seuratintegrate/*,seuratintegrate/*,A10,Unclear,Medium,unclear,There is not enough information to give a conclusion.
+seuratintegrate/*,seuratintegrate/*,A13,Unclear,High,unclear,
+sipros/cmd,sipros/cmd,A03,Unclear,High,unclear,
+smalt/*__pair_1,smalt/*,A13,Unclear,High,unclear,
+smalt/*__pair_2,smalt/*,A08,Unclear,High,unclear,Not enough data
+smalt/*__pair_3,smalt/*,A13,Unclear,High,unclear,
+smapdesign/cmd,smapdesign/cmd,A09,Unclear,High,unclear,
+sniploid/*,sniploid/*,A01,Unclear,Medium,unclear,not enough info of B
+snmf/cmd,snmf/cmd,A02,Unclear,Medium,unclear,Seem same description cannot be checked
+snmf/cmd,snmf/cmd,A09,Unclear,High,unclear,no links in B
+sparql/*,sparql/*,A14,Unclear,Medium,unclear,
+srprism/*,srprism/*,A09,Unclear,High,unclear,
+supervisedlearning/*,supervisedlearning/*,A09,Unclear,High,unclear,no links in B
+supervisedlearning/*,supervisedlearning/*,A16,Unclear,High,unclear,
+tefinder/*__pair_2,tefinder/*,A16,Unclear,High,unclear,
+telogator/cmd,telogator/cmd,A01,Unclear,Medium,unclear,not enough info of B
+telogator/cmd,telogator/cmd,A14,Unclear,Medium,unclear,
+ucscaxtchain/cmd,ucscaxtchain/cmd,A09,Unclear,High,unclear,no links in B
+ucscchainnet/cmd,ucscchainnet/cmd,A09,Unclear,High,unclear,no links in B
+ucscmaffilter/cmd,ucscmaffilter/cmd,A01,Unclear,Medium,unclear,not enough info of B
+ucscmaffilter/cmd,ucscmaffilter/cmd,A08,Unclear,High,unclear,Not enough data
+ucscnetfilter/cmd,ucscnetfilter/cmd,A16,Unclear,High,unclear,
+ucscnettoaxt/cmd,ucscnettoaxt/cmd,A09,Unclear,High,unclear,no links in B
+uniqprimer/*,uniqprimer/*,A13,Unclear,High,unclear,
+uniqprimer/*,uniqprimer/*,A16,Unclear,High,unclear,
+viga/cmd,viga/cmd,A16,Unclear,High,unclear,No link in B
+virannot/cmd,virannot/cmd,A04,Unclear,High,unclear,
+virannot/cmd,virannot/cmd,A13,Unclear,High,unclear,
+virulign/*__pair_1,virulign/*,A08,Unclear,High,unclear,Not enough data
+virulign/*__pair_2,virulign/*,A03,Unclear,High,unclear,
+virulign/*__pair_2,virulign/*,A14,Unclear,Medium,unclear,
+wham/*,wham/*,A04,Unclear,Medium,unclear,
+almost/*,almost/*,A11,Unclear,Low,unclear;low_confidence,
+bedgraphtobigwig/cmd,bedgraphtobigwig/cmd,A04,Unclear,Low,unclear;low_confidence,
+fpocket/*__pair_1,fpocket/*,A06,Unclear,Low,unclear;low_confidence,"Not enough data. Similar purpose, but the same name could be a coincidence."
+fpocket/*__pair_2,fpocket/*,A06,Unclear,Low,unclear;low_confidence,"Not enough data, the same name could be a coincidence"
+fqtools/*,fqtools/*,A06,Unclear,Low,unclear;low_confidence,"The description is similar, but the name is too generic. No common authors ot institutions. Link in A is broken, so there is not enough information to make a decision"
+genedb/*,genedb/*,A06,Unclear,Low,unclear;low_confidence,"Not enough information. A makes no reference of Sanger, so it could be an independent database."
+gsnap/cmd,gsnap/cmd,A05,Unclear,Low,unclear;low_confidence,"probably same, but 10 years between the last version 2021 and galaxy recipe 2012"
+iadhore/cmd,iadhore/cmd,A11,Unclear,Low,unclear;low_confidence,
+mapsembler2/cmd,mapsembler2/cmd,A16,Unclear,Low,unclear;low_confidence,It looks the same but no link in software B
+matchminer/*,matchminer/*,A11,Unclear,Low,unclear;low_confidence,404 error on first page
+mgfformatter/cmd,mgfformatter/cmd,A16,Unclear,Low,unclear;low_confidence,Same description but no link in B
+mugsy/cmd,mugsy/cmd,A11,Unclear,Low,unclear;low_confidence,
+oppl/*,oppl/*,A06,Unclear,Low,unclear;low_confidence,Only descriptions available. No way to tell whether they are the same tool
+plantseg/*,plantseg/*,A11,Unclear,Low,unclear;low_confidence,
+planttribesgenefamilyphylogenybuilder/cmd,planttribesgenefamilyphylogenybuilder/cmd,A11,Unclear,Low,unclear;low_confidence,
+pocketdepth/*,pocketdepth/*,A06,Unclear,Low,unclear;low_confidence,Generic name. Not enough info
+probe/*,probe/*,A08,Unclear,Low,unclear;low_confidence,Might be the same but links in first software don't work.
+progressivemauve/cmd,progressivemauve/cmd,A11,Unclear,Low,unclear;low_confidence,
+quantwiziq/cmd,quantwiziq/cmd,A06,Unclear,Low,unclear;low_confidence,"Same domain, but it is not clear they do the same thing. Limited information"
+ragoo/*,ragoo/*,A06,Unclear,Low,unclear;low_confidence,"Same non generic name, but not clear they do the same thing. Very short description in B. Not enough information"
+readseq/*__pair_2,readseq/*,A03,Unclear,Low,unclear;low_confidence,
+ribopicker/*__pair_1,ribopicker/*,A02,Unclear,Low,unclear;low_confidence,Same but cannot be checked properly
+rnaspace/*,rnaspace/*,A04,Unclear,Low,unclear;low_confidence,
+rnaspace/*,rnaspace/*,A11,Unclear,Low,unclear;low_confidence,error 403 on second page
+siriuscsifingerid/cmd,siriuscsifingerid/cmd,A06,Unclear,Low,unclear;low_confidence,"Definately relatedm, but B could be a specfication of the Finger Id instead the software to do analysis. Not enough information."
+smapdesign/cmd,smapdesign/cmd,A06,Unclear,Low,unclear;low_confidence,Not enough information
+surf/*,surf/*,A04,Unclear,Low,unclear;low_confidence,
+totem/*,totem/*,A11,Unclear,Low,unclear;low_confidence,404 error on the first
+twobitinfo/cmd,twobitinfo/cmd,A02,Unclear,Low,unclear;low_confidence,Same description but B cannot be checked
+ucscmaffetch/cmd,ucscmaffetch/cmd,A11,Unclear,Low,unclear;low_confidence,
+ucscnettoaxt/cmd,ucscnettoaxt/cmd,A06,Unclear,Low,unclear;low_confidence,Not enough information
+varlinker/*,varlinker/*,A06,Unclear,Low,unclear;low_confidence,Not enough information. Descriptions are too short and repository links do not work.

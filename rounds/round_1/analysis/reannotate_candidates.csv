@@ -1,300 +1,295 @@
 pair_uid,conflict_id,annotator,label,confidence,reason,notes
-aarnetfilesender/*,aarnetfilesender/*,DIMITRY REPCHEVSKY,Same,Low,low_confidence,
-adapterremoval/*,adapterremoval/*,EVA MARTIN DEL PICO,Different,Low,low_confidence,"A website does not work, but the author is different from the authors of B."
-alevin/cmd,alevin/cmd,ANDREA MORALES MATA,Same,Low,low_confidence,Same name and label. Seem same aim in description. Cannot check more. B has few info.
-almost/*,almost/*,DIMITRY REPCHEVSKY,Different,Low,low_confidence,
-automatrix/*,automatrix/*,ANI LISETH VALLE BANEGAS,Different,Low,low_confidence,"I can't find any similarities between the two, but I can't confirm that they are different."
-autophylo/*,autophylo/*,DIMITRY REPCHEVSKY,Different,Low,low_confidence,
-biocantor/*,biocantor/*,SILVIA DI GIORGIO,Different,Low,low_confidence,
-biomodels/*,biomodels/*,JUAN CRISANTOS PEREZ CARRASCO,Different,Low,low_confidence,Similar name but different description and sources
-bridger/cmd,bridger/cmd,ARNOLD AMUSENGERI,Same,Low,low_confidence,
-chipseq/*__pair_2,chipseq/*,JUAN CRISANTOS PEREZ CARRASCO,Different,Low,low_confidence,Not enough information to be more sure
-clinod/*__pair_1,clinod/*,LAURA PORTELL SILVA,Same,Low,low_confidence,same the same but no external links in the second one
-clinod/*__pair_2,clinod/*,JUAN CRISANTOS PEREZ CARRASCO,Same,Low,low_confidence,It seems they are different versions of the same tool
-clustalw/*,clustalw/*,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"i cant access the clustal.org links ('Sorry, you have been blocked'), but looks like A is the tool and B the instance in galaxy"
-compalignp/cmd,compalignp/cmd,EVA MARTIN DEL PICO,Same,Low,low_confidence,"Website in A is broken, but the purpose is the same, worded in a similar manner."
-copyrighter/cmd,copyrighter/cmd,LAURA PORTELL SILVA,Same,Low,low_confidence,seems the same but B doesn't have links
-cpc2/*,cpc2/*,DIMITRY REPCHEVSKY,Different,Low,low_confidence,looks like different implementations
-cudaec/*,cudaec/*,PABLO IGNACIO MARTINEZ DIAZ,Different,Low,low_confidence,description does not match but i am not sure
-cudasim/*,cudasim/*,EVA MARTIN DEL PICO,Different,Low,low_confidence,"Both do simulations, but A simulates ""dynamical systems"" and B simulates specifically ""biochemical networks""."
-defuse/*__pair_1,defuse/*,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
-denovogear/*,denovogear/*,JUAN CRISANTOS PEREZ CARRASCO,Same,Low,low_confidence,Not enough information to be more sure
-edgepro/cmd,edgepro/cmd,EVA MARTIN DEL PICO,Same,Low,low_confidence,Same purpose
-epigraph/*,epigraph/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"link in A doesn't work, but descriptions are different"
-esco/lib,esco/lib,JUAN CRISANTOS PEREZ CARRASCO,Same,Low,low_confidence,Not enough information to be more sure
-estscan/*,estscan/*,MARIA PAOLA FERRI,Same,Low,low_confidence,
-exonerate/cmd__pair_1,exonerate/cmd,PABLO IGNACIO MARTINEZ DIAZ,Same,Low,low_confidence,"same description, second annotation lacks information or links to fully confirm"
-fast5/*,fast5/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"A link says the status is abandoned, and the descriptions don't match"
-fastqscreen/*,fastqscreen/*,LAURA ANTIGA,Same,Low,low_confidence,"Looks like same, but link on first software does not work"
-flash/cmd,flash/cmd,JUAN CRISANTOS PEREZ CARRASCO,Different,Low,low_confidence,Not enough information. It seems they do different things
-fpocket/*__pair_1,fpocket/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,"I think are the same, but the option B don`t have enough information"
-fseq/cmd__pair_2,fseq/cmd,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,I think are the same but I don´t have enough information
-gedas/*,gedas/*,EVA MARTIN DEL PICO,Same,Low,low_confidence,"Same purpose, both have a friendly interface and are as old."
-geneontologybrowser/*,geneontologybrowser/*,ANDREA MORALES MATA,Different,Low,low_confidence,The B links are 404 so cannot check well.
-gmdr/*__pair_2,gmdr/*,MARIA MORALES MARTINEZ,Same,Low,low_confidence,"The name is the same for both software, and they look to do almost the same tasks. However, the authors are not the same in the surceforge web (https://gmdr.sourceforge.io/) and the software B annotation.  As the links in the software B are not working it is not possible to be sure they are really the same tool."
-gmwi2/*,gmwi2/*,JUAN CRISANTOS PEREZ CARRASCO,Different,Low,low_confidence,Not enough information to be more sure
-groot/*,groot/*,ANI LISETH VALLE BANEGAS,Different,Low,low_confidence,
-hap.py/*,hap.py/*,DIMITRY REPCHEVSKY,Same,Low,low_confidence,literally same description and comparable versions
-helixer/cmd,helixer/cmd,EVA MARTIN DEL PICO,Same,Low,low_confidence,B readme mentions a galaxy installation
-hemdag/*,hemdag/*,JUAN CRISANTOS PEREZ CARRASCO,Same,Low,low_confidence,Not enough information to be more sure
-hera/*,hera/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"A link doesn't work, but descriptions are different"
-homsi/*,homsi/*,ARNOLD AMUSENGERI,Same,Low,low_confidence,
-iadhore/cmd,iadhore/cmd,EVA MARTIN DEL PICO,Same,Low,low_confidence,Very little info
-imp/*,imp/*,ANI LISETH VALLE BANEGAS,Different,Low,low_confidence,I think this software are different because the description are diferent but the link in the option A don´t working and i don´t have enough information for confirme
-intact/*__pair_1,intact/*,SILVIA DI GIORGIO,Different,Low,low_confidence,
-king/cmd,king/cmd,MARIA PAOLA FERRI,Same,Low,low_confidence,No comparison without second site doc
-kmc/*,kmc/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,The description is very similar.
-lisica/*,lisica/*,MARIA PAOLA FERRI,Same,Low,low_confidence,
-ltrfinder/*,ltrfinder/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,"I'd say they're the same tool, but the link for option A doesn't work."
-maaslin2/*,maaslin2/*,SILVIA DI GIORGIO,Same,Low,low_confidence,same but different versions
-magicblast/cmd,magicblast/cmd,LAURA PORTELL SILVA,Same,Low,low_confidence,no links in B
-mea/cmd__pair_1,mea/cmd,EVA MARTIN DEL PICO,Same,Low,low_confidence,Same purpose and same version
-mea/cmd__pair_2,mea/cmd,DIMITRY REPCHEVSKY,Different,Low,low_confidence,different functionality and versions.
-metageneannotator/cmd,metageneannotator/cmd,LAURA PORTELL SILVA,Same,Low,low_confidence,seems the same but no links in B
-metavar/*,metavar/*,SILVIA DI GIORGIO,Different,Low,low_confidence,I think that are not the same one since the link it goes to a different tool
-mpa/*,mpa/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"links in A don't work, but name is different and different authors"
-msstats/cmd,msstats/cmd,AINA JENE,Same,Low,low_confidence,
-mykrobeparser/cmd,mykrobeparser/cmd,MARIA MORALES MARTINEZ,Same,Low,low_confidence,"Looks like the same as both are for an R library with the same version, but there is not much more information to ensure it."
-ngsep/*,ngsep/*,SILVIA DI GIORGIO,Same,Low,low_confidence,
-nucleosomeprediction/cmd,nucleosomeprediction/cmd,ANDREA MORALES MATA,Same,Low,low_confidence,Cannot check in accuracy. 404 links. Same name and label. Same origin in link.
-openpepxl/cmd,openpepxl/cmd,LAURA PORTELL SILVA,Same,Low,low_confidence,galaxy link doesnt work
-orfer/*,orfer/*,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"same description, but no links working for B"
-orientationpy/cmd,orientationpy/cmd,MARIA MORALES MARTINEZ,Same,Low,low_confidence,"IMPORTANT: Looks like the same tool as they share the same name, versión and similar description, but there is not enough information to confirm this. THIS COULD BE OLSO CONSIDERED UNCLEAR."
-panda/*,panda/*,SILVIA DI GIORGIO,Different,Low,low_confidence,
-pass/*,pass/*,DIMITRY REPCHEVSKY,Different,Low,low_confidence,
-peptide/*,peptide/*,LAURA ANTIGA,Same,Low,low_confidence,"Looks like second is older version of first, but links in second don't work."
-phageterm/cmd,phageterm/cmd,MARIA MORALES MARTINEZ,Same,Low,low_confidence,"It looks like the same tool and the version in the web for software A correspond to one of the available versions in software B, but there is not enough information to be sure if both tools are the same."
-phaistos/*,phaistos/*,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"no working links in B, but same description, probably B is an old version"
-piranha/*__pair_2,piranha/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"link in A doesn't work, but descriptions are different"
-plantseg/*,plantseg/*,PABLO IGNACIO MARTINEZ DIAZ,Same,Low,low_confidence,the second iteration does not have links to confirm
-planttribesassemblypostprocessor/cmd,planttribesassemblypostprocessor/cmd,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
-planttribesgenefamilyphylogenybuilder/cmd,planttribesgenefamilyphylogenybuilder/cmd,EVA MARTIN DEL PICO,Same,Low,low_confidence,Same purpose and same long complex name.
-primalscheme/*,primalscheme/*,EVA MARTIN DEL PICO,Different,Low,low_confidence,"A is ""primalscheme"" and the B is ""primalscheme3"". Both exist in pypi as different programs and have different repos. At the same time, the purpose is the same and the citation in the web in A is the ""primalscheme"" preprint (not ""primalscheme3"")."
-probe/*,probe/*,JUAN CRISANTOS PEREZ CARRASCO,Different,Low,low_confidence,Not enough information to be more sure
-progressivemauve/cmd,progressivemauve/cmd,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"not much info on B, but looks like the tool in galaxy"
-prompt/*,prompt/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"links in B dont work, but the description is different"
-protag/*,protag/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,"The links in option B don't work, so judging by the description, I'd say they're the same."
-pulchra/cmd,pulchra/cmd,MARIA PAOLA FERRI,Same,Low,low_confidence,
-pyrocleaner/cmd,pyrocleaner/cmd,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,For the description I think are the same but I dont have enough information to confirm that
-qseq2fastq/*__pair_1,qseq2fastq/*,DIMITRY REPCHEVSKY,Same,Low,low_confidence,
-quantwiziq/cmd,quantwiziq/cmd,DIMITRY REPCHEVSKY,Same,Low,low_confidence,
-ragout/*,ragout/*,LAURA ANTIGA,Same,Low,low_confidence,"Fenderglass is listed in the links of both softwares, but links in the first software does no work, so I'm not completely sure."
-rave/*,rave/*,ANDREA MORALES MATA,Different,Low,low_confidence,B has few info. Different descripttion
-rdeval/*,rdeval/*,LAURA ANTIGA,Same,Low,low_confidence,"I'd say the first one is an older versionof the package for biotools, and they only updated the galaxy one"
-readseq/*__pair_2,readseq/*,LAURA PORTELL SILVA,Different,Low,low_confidence,links in SourceRge doesn't bring you to any external website
-repeatfinder/*,repeatfinder/*,AINA JENE,Different,Low,low_confidence,
-repeatscout/*,repeatscout/*,PABLO IGNACIO MARTINEZ DIAZ,Same,Low,low_confidence,"the first annotation's links do not work, but the description is similar enough to assume it is the same tool"
-rnaseqc/*,rnaseqc/*,LAURA PORTELL SILVA,Same,Low,low_confidence,links in A doesnt work
-rnasnoop/cmd,rnasnoop/cmd,ANDREA MORALES MATA,Same,Low,low_confidence,"Same description aim. Same name, and label. Cannot contrast more. B has few info."
-samba/*,samba/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,"For the description I think this software are the same, but the option A the links don´t working and i don´t have enough information to confirm that"
-sbetoolbox/*,sbetoolbox/*,SILVIA DI GIORGIO,Same,Low,low_confidence,
-scvis/*,scvis/*,SILVIA DI GIORGIO,Same,Low,low_confidence,
-signal/*,signal/*,SILVIA DI GIORGIO,Different,Low,low_confidence,
-smalt/*__pair_3,smalt/*,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
-smina/*,smina/*,AINHOA DE LA TORRE MONTANA,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
-spollineages/*,spollineages/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,For the description I think are the same but in the option B don´t have much information
-supervisedlearning/*,supervisedlearning/*,ANDREA MORALES MATA,Different,Low,low_confidence,Cannot be compared properly. B has no links. But has different descriptions
-sylph/*,sylph/*,ANI LISETH VALLE BANEGAS,Same,Low,low_confidence,Hav the same repo but for the description I am not sure
-syzygy/*,syzygy/*,LAURA ANTIGA,Same,Low,low_confidence,"broadinstitute web used in both, although some links do not work"
-tagdust/*__pair_1,tagdust/*,PABLO IGNACIO MARTINEZ DIAZ,Same,Low,low_confidence,"The link in the first annotation does not work, so I cannot check the source, but the author is the same and the description is similar"
-tax2tree/*,tax2tree/*,MARIA MORALES MARTINEZ,Same,Low,low_confidence,Both software refer to the same documentation. In software B there is a description of the tool and the reference to the web (http://tax2tree.sourceforge.net/)
-tefinder/*__pair_2,tefinder/*,PABLO IGNACIO MARTINEZ DIAZ,Same,Low,low_confidence,"same description, second annotation lacks information and links to confirm with sources"
-telescope/*,telescope/*,ANI LISETH VALLE BANEGAS,Different,Low,low_confidence,"I think they're different; they have the same name, but I couldn't find any matches in the repositories."
-telogator/cmd,telogator/cmd,JUAN CRISANTOS PEREZ CARRASCO,Same,Low,low_confidence,Not enough information
-tenet/*,tenet/*,AINHOA DE LA TORRE MONTANA,Different,Low,low_confidence,"no working links in A, but different descriptions"
-transomics2cytoscape/*,transomics2cytoscape/*,SILVIA DI GIORGIO,Same,Low,low_confidence,
-virgo/*,virgo/*,DIMITRY REPCHEVSKY,Different,Low,low_confidence,
-wgd/*,wgd/*,SILVIA DI GIORGIO,Different,Low,low_confidence,
-a1slottogelbandartogelonlinesingapore4dterpercaya/*,a1slottogelbandartogelonlinesingapore4dterpercaya/*,SILVIA DI GIORGIO,Unclear,High,unclear,The link in the software a does not work. Anyway looking at the link in software b I don´t think thats a software at all.
-admixture/cmd__pair_1,admixture/cmd,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-admixture/cmd__pair_2,admixture/cmd,AINHOA DE LA TORRE MONTANA,Unclear,High,unclear,"no links in B, only know they both are about SNP genotype datasets."
-alignme/*,alignme/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,"only one link in A works, none in B, so not enough info"
-alphafold/*,alphafold/*,SILVIA DI GIORGIO,Unclear,High,unclear,No links in the sofware b
-amica/*,amica/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,I think they're different.
-anvil/*,anvil/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,
-balrog/*,balrog/*,SALVADOR CAPELLA GUTIÉRREZ,Unclear,High,unclear,One (BalrogCPP) is the reimplementation of balrog using a modern programming language (C++)
-bedgraphtobigwig/cmd,bedgraphtobigwig/cmd,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-bedtools/*,bedtools/*,AINA JENE,Unclear,Medium,unclear,
-biobase/*,biobase/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,
-bmge/cmd__pair_1,bmge/cmd,DIMITRY REPCHEVSKY,Unclear,High,unclear,No info for Galaxy recipe...
-bmtagger/cmd__pair_1,bmtagger/cmd,SILVIA DI GIORGIO,Unclear,High,unclear,
-bmtagger/cmd__pair_2,bmtagger/cmd,LAURA ANTIGA,Unclear,High,unclear,Not enough data
-boxshade/*,boxshade/*,DIMITRY REPCHEVSKY,Unclear,Medium,unclear,
-cap3/cmd,cap3/cmd,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,"I think this both tools are the same but the option B don`t have enoug information for compare, and also in the description the option A refere to a program and option B refered to a tool."
-chemsearch/*,chemsearch/*,SALVADOR CAPELLA GUTIÉRREZ,Unclear,Medium,unclear,
-chimerascan/cmd,chimerascan/cmd,SALVADOR CAPELLA GUTIÉRREZ,Unclear,Medium,unclear,
-chipcluster/*,chipcluster/*,ANI LISETH VALLE BANEGAS,Unclear,Medium,unclear,"I'm not quite sure – option B has no links and hardly any information, and the descriptions are quite similar."
-cobra/*,cobra/*,AINA JENE,Unclear,Medium,unclear,
-covenntree/cmd,covenntree/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have any link, so I cannot verify the source"
-crosscontaminationbarcodefilter/*,crosscontaminationbarcodefilter/*,LAURA ANTIGA,Unclear,High,unclear,Not enought data
-crosslink/*,crosslink/*,AINA JENE,Unclear,Medium,unclear,
-ctatlncrna/cmd,ctatlncrna/cmd,AINA JENE,Unclear,Medium,unclear,
-cutefc/*,cutefc/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-cytopipeline/*,cytopipeline/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,"Both annotations refer to the same tool, but each one has a different purpose. The software B annotation is the tool itself, but the software A annotation corresponds to code and raw data to reproduce the results in the CytoPipeline and CytoPipelineGUI article."
-degannotate/*,degannotate/*,LAURA PORTELL SILVA,Unclear,High,unclear,no links inB
-discovardenovo/cmd,discovardenovo/cmd,SILVIA DI GIORGIO,Unclear,High,unclear,Links are not working
-elasticluster/*,elasticluster/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,"The software annotation belongs to a fork from a GitHub repository, which is different from the softwar B annotation. However, the github repositories in software B annotation don't exist. I suspect they changed the repo to https://github.com/elasticluster/elasticluster."
-emma2/*,emma2/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,http://emma.cebitec.uni-bielefeld.de/ does not work
-expressionview/lib,expressionview/lib,SILVIA DI GIORGIO,Unclear,High,unclear,
-extractseq/cmd,extractseq/cmd,SALVADOR CAPELLA GUTIÉRREZ,Unclear,Medium,unclear,
-facets/*,facets/*,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-fastuniq/cmd,fastuniq/cmd,SILVIA DI GIORGIO,Unclear,High,unclear,NO Link in sofware B
-ffpphylogeny/*,ffpphylogeny/*,ARNOLD AMUSENGERI,Unclear,High,unclear,
-flexynesis/*,flexynesis/*,ARNOLD AMUSENGERI,Unclear,High,unclear,
-footprint/cmd,footprint/cmd,DIMITRY REPCHEVSKY,Unclear,High,unclear,
-fpocket/*__pair_2,fpocket/*,LAURA ANTIGA,Unclear,High,unclear,Not enough info
-fqtools/*,fqtools/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,"description looks the same, but link in A doesn't work"
-fur/*,fur/*,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,The second annotation does not have information or links to verify the source.
-gapfiller/*,gapfiller/*,AINA JENE,Unclear,High,unclear,
-gendb/*,gendb/*,DIMITRY REPCHEVSKY,Unclear,Medium,unclear,
-genedb/*,genedb/*,ANI LISETH VALLE BANEGAS,Unclear,Medium,unclear,"From the description, they seem similar, but I can’t confirm that they’re the same."
-genocad/*,genocad/*,AINA JENE,Unclear,Medium,unclear,
-genometools/*,genometools/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,"I think they're different, but I'm not entirely sure"
-gepard/*,gepard/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,"link in A leads to a general website, and if i try to use the search bar, no results for 'gepard' are found"
-greylag/*,greylag/*,LAURA PORTELL SILVA,Unclear,High,unclear,link in B doesnt work
-gsnap/cmd,gsnap/cmd,ANDREA MORALES MATA,Unclear,High,unclear,Cannot be sure. B has no clear info.
-gxformat2/*,gxformat2/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,The main GitHub repository of software A annotation forked the galaxy repository in its own.
-hclust/cmd,hclust/cmd,AINHOA DE LA TORRE MONTANA,Unclear,High,unclear,"not enough info for B, links in A don't open (at least in my laptop), so i can only say that the description is a bit different"
-hicgan/*,hicgan/*,AINA JENE,Unclear,Medium,unclear,
-hotspot3d/*,hotspot3d/*,LAURA PORTELL SILVA,Unclear,High,unclear,link in A doesnt work
-hymet/*,hymet/*,SALVADOR CAPELLA GUTIÉRREZ,Unclear,High,unclear,"Both entries correspond to the HYMET software. However, the one at bio.tools is an old version of it (up to version 1.0), while the one registered in bioconda is after such a release (e.g. 1.2.0)."
-intervalstats/cmd,intervalstats/cmd,SILVIA DI GIORGIO,Unclear,High,unclear,There are no cliccable links in B
-irma/cmd,irma/cmd,ANDREA MORALES MATA,Unclear,High,unclear,B has no data
-jaga/*,jaga/*,DIMITRY REPCHEVSKY,Unclear,Medium,unclear,Although the functionality seems to be the same no common points found...
-jvenn/cmd,jvenn/cmd,SILVIA DI GIORGIO,Unclear,High,unclear,There are no links in the software B
-kmerfinder/cmd,kmerfinder/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
-ksnp/*,ksnp/*,LAURA PORTELL SILVA,Unclear,High,unclear,
-liftover/*,liftover/*,ARNOLD AMUSENGERI,Unclear,High,unclear,
-lipidwrapper/*,lipidwrapper/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,majority of links don't work
-mapper/cmd,mapper/cmd,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,not enough info in B
-mapsembler2/cmd,mapsembler2/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-matchminer/*,matchminer/*,LAURA PORTELL SILVA,Unclear,High,unclear,links in A dont work
-maxquant/cmd,maxquant/cmd,AINA JENE,Unclear,Medium,unclear,
-metabase/db,metabase/db,SILVIA DI GIORGIO,Unclear,High,unclear,No working link in software a
-metapath/*,metapath/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,There is very little information available on either option to allow for a comparison.
-metaxa/cmd,metaxa/cmd,SALVADOR CAPELLA GUTIÉRREZ,Unclear,High,unclear,One version (bio.tools) has been superseded by the version at bioconda according to the author
-metfrag/cmd,metfrag/cmd,ARNOLD AMUSENGERI,Unclear,High,unclear,
-mgfformatter/cmd,mgfformatter/cmd,ANDREA MORALES MATA,Unclear,High,unclear,Seems same but B has no info to verify it
-mirureader/cmd,mirureader/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-modeltest/*,modeltest/*,SILVIA DI GIORGIO,Unclear,High,unclear,The link in A does not work;: 404 Error
-mugsy/cmd,mugsy/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,second annotation does not have sources to verify
-multispeciesorthologousmicrosats/*,multispeciesorthologousmicrosats/*,SILVIA DI GIORGIO,Unclear,High,unclear,There are no links in software b
-myrimatch/cmd,myrimatch/cmd,AINA JENE,Unclear,Medium,unclear,
-nastiseq/cmd,nastiseq/cmd,PAULA IBORRA DE TOLEDO,Unclear,High,unclear,
-nextalign/cmd,nextalign/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-ngs.plot/cmd,ngs.plot/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have links or information, so I cannot verify the source"
-ontocat/*,ontocat/*,PAULA IBORRA DE TOLEDO,Unclear,High,unclear,
-oppl/*,oppl/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-orfquant/*,orfquant/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,"The software B annotation is a fork of the original repository in software A annotation. However, the person who did the fork appears in the team of contributors in the original github repository."
-orthomcl/*,orthomcl/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-particlestats/*,particlestats/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,"The website for option B isn't available; the domain is up for sale, ha ha. I don't have enough information to make a decision"
-pash/cmd,pash/cmd,AINA JENE,Unclear,Medium,unclear,
-past/*,past/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,No links in a
-pathema/*,pathema/*,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The link in the second annotation does not work; it seems to be the same tool, but I cannot confirm it without checking the source."
-pbgcpp/cmd,pbgcpp/cmd,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-planttribesgenefamilyclassifier/cmd,planttribesgenefamilyclassifier/cmd,LAURA PORTELL SILVA,Unclear,High,unclear,same the same but B doesnt include any link
-planttribesgenefamilyintegrator/cmd,planttribesgenefamilyintegrator/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-plasmidfinder/*__pair_2,plasmidfinder/*,LAURA PORTELL SILVA,Unclear,High,unclear,b doesnt include links
-pocketdepth/*,pocketdepth/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,no working links in B
-posa/*,posa/*,SILVIA DI GIORGIO,Unclear,High,unclear,The links in software b dont work
-prada/*,prada/*,SILVIA DI GIORGIO,Unclear,High,unclear,http://bioconductor.org/packages/release/bioc/html/prada.html removed from here https://bioconductor.org/packages/prada removed from here
-prince/*,prince/*,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-protege/*,protege/*,LAURA PORTELL SILVA,Unclear,High,unclear,seems the same but I can't access sourceforge links
-proteomiqonlabeledproteinquantification/cmd,proteomiqonlabeledproteinquantification/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have links or information, so I cannot verify the source"
-proteomiqonlabelfreeproteinquantification/cmd,proteomiqonlabelfreeproteinquantification/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-proteomiqonmzmltomzlite/cmd,proteomiqonmzmltomzlite/cmd,SILVIA DI GIORGIO,Unclear,High,unclear,There are no links available in software B
-proteomiqonpeptidedb/cmd,proteomiqonpeptidedb/cmd,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-proteomiqonpsmbasedquantification/cmd,proteomiqonpsmbasedquantification/cmd,ARNOLD AMUSENGERI,Unclear,High,unclear,
-qseq2fastq/*__pair_2,qseq2fastq/*,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-qualityfilter/*,qualityfilter/*,AINA JENE,Unclear,Medium,unclear,
-remus/*,remus/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,no working link in A
-repeatexplorer2/*,repeatexplorer2/*,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-reveal/*,reveal/*,ANDREA MORALES MATA,Unclear,Medium,unclear,Cannot check. A link broken
-rfmix/*,rfmix/*,MARIA PAOLA FERRI,Unclear,High,unclear,"URLs not found, so impossible to compare"
-ribopicker/*__pair_1,ribopicker/*,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-ribopicker/*__pair_2,ribopicker/*,PAULA IBORRA DE TOLEDO,Unclear,High,unclear,
-rnaplex/cmd,rnaplex/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-rnaseqr/*,rnaseqr/*,LAURA PORTELL SILVA,Unclear,High,unclear,
-rnashapes/cmd,rnashapes/cmd,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,no working links in A
-rnaspace/*,rnaspace/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,Honestly I am not sure what they mean from the description. The first one is described as an enviroment that allows to create web sites and the second one is the public website created that allows for on line annotation
-rp2paths/cmd,rp2paths/cmd,LAURA PORTELL SILVA,Unclear,High,unclear,sames the same but b doesnt include any links
-scangrow/*,scangrow/*,ANI LISETH VALLE BANEGAS,Unclear,Medium,unclear,I don´t have enough information for compare
-scclassifr/*,scclassifr/*,SILVIA DI GIORGIO,Unclear,High,unclear,The links in software a are not working
-screpertoire/*,screpertoire/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,The person responsible for the original GitHub repository for software B annotation forked the repository and made some changes.
-sctype/*,sctype/*,ANDREA MORALES MATA,Unclear,High,unclear,Any link to compare. No authors either.
-sdm/*,sdm/*,LAURA ANTIGA,Unclear,Medium,unclear,Links in first software not working
-seas/*,seas/*,MARIA PAOLA FERRI,Unclear,Medium,unclear,"The second URLs are not working, so impossible to define the comparison"
-selenoprofiles/*,selenoprofiles/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,I think are the different but the link of the option B don´t working
-seqem/cmd,seqem/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation links do not work, so I cannot verify the source"
-seqexpress/*,seqexpress/*,LAURA PORTELL SILVA,Unclear,High,unclear,SourceForge doesn't go to any other webpage. any link goes again to the same SourceForge page
-seqfold/*,seqfold/*,PAULA IBORRA DE TOLEDO,Unclear,High,unclear,
-seuratintegrate/*,seuratintegrate/*,ARNOLD AMUSENGERI,Unclear,High,unclear,
-sfold/*,sfold/*,AINA JENE,Unclear,Medium,unclear,
-sipros/cmd,sipros/cmd,DIMITRY REPCHEVSKY,Unclear,High,unclear,first site just unaccessible
-siriuscsifingerid/cmd,siriuscsifingerid/cmd,LAURA ANTIGA,Unclear,Medium,unclear,Not enough data.
-smalt/*__pair_1,smalt/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-smalt/*__pair_2,smalt/*,SILVIA DI GIORGIO,Unclear,High,unclear,The software B does not have any link so I cannot check
-smapdesign/cmd,smapdesign/cmd,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-sniploid/*,sniploid/*,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-snmf/cmd,snmf/cmd,PAULA IBORRA DE TOLEDO,Unclear,High,unclear,
-snooper/*,snooper/*,SILVIA DI GIORGIO,Unclear,High,unclear,The links in software b don´t work at all so I cannot check
-soapsv/*,soapsv/*,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-spotlight/*,spotlight/*,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-srprism/*,srprism/*,PABLO IGNACIO MARTINEZ DIAZ,Unclear,Medium,unclear,same authors (agarwala) but different descriptions information on the second annotation is not clear
-sshmm/cmd,sshmm/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
-stream/*,stream/*,ANI LISETH VALLE BANEGAS,Unclear,Medium,unclear,"The link for option A isn't working; I don't have much material to compare it with. Based on the description, I'd say they're different, partly because the authors aren't the same."
-superhirn/*,superhirn/*,ANI LISETH VALLE BANEGAS,Unclear,High,unclear,"The description is the same, but I don’t have enough information to confirm that it is the same."
-surf/*,surf/*,SILVIA DI GIORGIO,Unclear,High,unclear,Software a does not have a working link
-tailor/*,tailor/*,AINA JENE,Unclear,Medium,unclear,
-tefinder/*__pair_1,tefinder/*,ANDREA MORALES MATA,Unclear,High,unclear,B has no data to check. Seems same but not verificable.
-topas/*,topas/*,AINA JENE,Unclear,Medium,unclear,
-totem/*,totem/*,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-tssv/*,tssv/*,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-uchime/cmd,uchime/cmd,ARNOLD AMUSENGERI,Unclear,Medium,unclear,
-ucscaxtchain/cmd,ucscaxtchain/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
-ucscchainnet/cmd,ucscchainnet/cmd,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,There is not enough information to indicate that they are the same software. NOTE: It could also be considered different-low.
-ucscmaffetch/cmd,ucscmaffetch/cmd,PAULA IBORRA DE TOLEDO,Unclear,High,unclear,
-ucscnettoaxt/cmd,ucscnettoaxt/cmd,ARNOLD AMUSENGERI,Unclear,High,unclear,
-unet/*,unet/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-varcon/*,varcon/*,SILVIA DI GIORGIO,Unclear,High,unclear,I am not sure. The description look the same but the git repo does not have any information
-varlinker/*,varlinker/*,ANI LISETH VALLE BANEGAS,Unclear,Medium,unclear,The links in option 1 aren't working. But I'll say they are direfent
-vespa/*,vespa/*,AINA JENE,Unclear,Medium,unclear,
-viga/cmd,viga/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
-viguno/*,viguno/*,ARNOLD AMUSENGERI,Unclear,High,unclear,
-virannot/cmd,virannot/cmd,PABLO IGNACIO MARTINEZ DIAZ,Unclear,High,unclear,The second annotation does not have information or links to verify the source.
-virhunter/cmd,virhunter/cmd,PAULA IBORRA DE TOLEDO,Unclear,Medium,unclear,
-virulign/*__pair_1,virulign/*,DIMITRY REPCHEVSKY,Unclear,High,unclear,no any information in galaxy metadata
-virulign/*__pair_2,virulign/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,There is not enough information to make a decision.
-vplg/*,vplg/*,LAURA PORTELL SILVA,Unclear,High,unclear,Links in B doesn't work
-vvv2display/*,vvv2display/*,SILVIA DI GIORGIO,Unclear,Medium,unclear,
-wham/*,wham/*,AINHOA DE LA TORRE MONTANA,Unclear,Medium,unclear,A links don't work
-whatif/*__pair_1,whatif/*,MARIA MORALES MARTINEZ,Unclear,Medium,unclear,The provided links don't work and the information is not enough to discard if the tool is the same or not.
-whatif/*__pair_2,whatif/*,SILVIA DI GIORGIO,Unclear,High,unclear,The are no links in software b
-xenogi/*,xenogi/*,AINA JENE,Unclear,Medium,unclear,
-atlas/*__pair_1,atlas/*,SILVIA DI GIORGIO,Unclear,Low,unclear;low_confidence,
-biome/*,biome/*,MARIA PAOLA FERRI,Unclear,Low,unclear;low_confidence,URLs not working to prove the comparison
-bmge/cmd__pair_2,bmge/cmd,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Not enough data
-cega/*,cega/*,SILVIA DI GIORGIO,Unclear,Low,unclear;low_confidence,
-citeviz/*,citeviz/*,SILVIA DI GIORGIO,Unclear,Low,unclear;low_confidence,It looks the same but the links in software a does not work so I cannot say it for sure
-dorado/*,dorado/*,EVA MARTIN DEL PICO,Unclear,Low,unclear;low_confidence,No data in B
-hmmratac/*,hmmratac/*,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,"Seems like first software was removed from Bioconductor, so it no longer exists"
-hydra/*,hydra/*,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Links on first software do not work
-miamexpress/*,miamexpress/*,ARNOLD AMUSENGERI,Unclear,Low,unclear;low_confidence,
-mreps/*,mreps/*,SILVIA DI GIORGIO,Unclear,Low,unclear;low_confidence,According to the desctiption they should be the same but the links in a don't work so I cannot check
-pbccs/cmd,pbccs/cmd,DIMITRY REPCHEVSKY,Unclear,Low,unclear;low_confidence,"Even though it would be the same, the version is very obsolete..."
-pipet/*,pipet/*,DIMITRY REPCHEVSKY,Unclear,Low,unclear;low_confidence,"probably the same tool, but evidence is lacking"
-planttribeskaksanalysis/cmd,planttribeskaksanalysis/cmd,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Not enough data
-predictor/*,predictor/*,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Not enough data
-ragoo/*,ragoo/*,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Not enough data
-rodeo/cmd,rodeo/cmd,ARNOLD AMUSENGERI,Unclear,Low,unclear;low_confidence,
-sampler/*,sampler/*,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Not enough data
-snpsandgo/*,snpsandgo/*,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,"I would say the second is the online version of the first one, but I can't find the author's names anywhere"
-sparql/*,sparql/*,MARIA PAOLA FERRI,Unclear,Low,unclear;low_confidence,
-spring/*,spring/*,AINHOA DE LA TORRE MONTANA,Unclear,Low,unclear;low_confidence,"A links don't work, B is 3 different softwares"
-subhmm/*,subhmm/*,DIMITRY REPCHEVSKY,Unclear,Low,unclear;low_confidence,"Probably the same, but since package was remove is NONE"
-twobitinfo/cmd,twobitinfo/cmd,DIMITRY REPCHEVSKY,Unclear,Low,unclear;low_confidence,probably the same
-ucscmafaddirows/cmd,ucscmafaddirows/cmd,LAURA ANTIGA,Unclear,Low,unclear;low_confidence,Not enough data
-ucscmaffilter/cmd,ucscmaffilter/cmd,EVA MARTIN DEL PICO,Unclear,Low,unclear;low_confidence,Not enough information in B
-ucscnetfilter/cmd,ucscnetfilter/cmd,AINHOA DE LA TORRE MONTANA,Unclear,Low,unclear;low_confidence,B has very little info
-uniqprimer/*,uniqprimer/*,MARIA PAOLA FERRI,Unclear,Low,unclear;low_confidence,
-unphased/*,unphased/*,MARIA PAOLA FERRI,Unclear,Low,unclear;low_confidence,"Can not test the other links, so can't tell if they are comparable"
+aarnetfilesender/*,aarnetfilesender/*,A05,Same,Low,low_confidence,
+adapterremoval/*,adapterremoval/*,A06,Different,Low,low_confidence,"A website does not work, but the author is different from the authors of B."
+alevin/cmd,alevin/cmd,A02,Same,Low,low_confidence,Same name and label. Seem same aim in description. Cannot check more. B has few info.
+almost/*,almost/*,A05,Different,Low,low_confidence,
+automatrix/*,automatrix/*,A03,Different,Low,low_confidence,"I can't find any similarities between the two, but I can't confirm that they are different."
+autophylo/*,autophylo/*,A05,Different,Low,low_confidence,
+biocantor/*,biocantor/*,A16,Different,Low,low_confidence,
+biomodels/*,biomodels/*,A07,Different,Low,low_confidence,Similar name but different description and sources
+bridger/cmd,bridger/cmd,A04,Same,Low,low_confidence,
+clinod/*__pair_1,clinod/*,A09,Same,Low,low_confidence,same the same but no external links in the second one
+clinod/*__pair_2,clinod/*,A07,Same,Low,low_confidence,It seems they are different versions of the same tool
+clustalw/*,clustalw/*,A01,Same,Low,low_confidence,"i cant access the clustal.org links ('Sorry, you have been blocked'), but looks like A is the tool and B the instance in galaxy"
+compalignp/cmd,compalignp/cmd,A06,Same,Low,low_confidence,"Website in A is broken, but the purpose is the same, worded in a similar manner."
+copyrighter/cmd,copyrighter/cmd,A09,Same,Low,low_confidence,seems the same but B doesn't have links
+cpc2/*,cpc2/*,A05,Different,Low,low_confidence,looks like different implementations
+cudaec/*,cudaec/*,A12,Different,Low,low_confidence,description does not match but i am not sure
+cudasim/*,cudasim/*,A06,Different,Low,low_confidence,"Both do simulations, but A simulates ""dynamical systems"" and B simulates specifically ""biochemical networks""."
+defuse/*__pair_1,defuse/*,A01,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
+denovogear/*,denovogear/*,A07,Same,Low,low_confidence,Not enough information to be more sure
+edgepro/cmd,edgepro/cmd,A06,Same,Low,low_confidence,Same purpose
+epigraph/*,epigraph/*,A01,Different,Low,low_confidence,"link in A doesn't work, but descriptions are different"
+esco/lib,esco/lib,A07,Same,Low,low_confidence,Not enough information to be more sure
+estscan/*,estscan/*,A11,Same,Low,low_confidence,
+exonerate/cmd__pair_1,exonerate/cmd,A12,Same,Low,low_confidence,"same description, second annotation lacks information or links to fully confirm"
+fast5/*,fast5/*,A01,Different,Low,low_confidence,"A link says the status is abandoned, and the descriptions don't match"
+fastqscreen/*,fastqscreen/*,A08,Same,Low,low_confidence,"Looks like same, but link on first software does not work"
+flash/cmd,flash/cmd,A07,Different,Low,low_confidence,Not enough information. It seems they do different things
+fpocket/*__pair_1,fpocket/*,A03,Same,Low,low_confidence,"I think are the same, but the option B don`t have enough information"
+fseq/cmd__pair_2,fseq/cmd,A03,Same,Low,low_confidence,I think are the same but I don´t have enough information
+gedas/*,gedas/*,A06,Same,Low,low_confidence,"Same purpose, both have a friendly interface and are as old."
+geneontologybrowser/*,geneontologybrowser/*,A02,Different,Low,low_confidence,The B links are 404 so cannot check well.
+gmdr/*__pair_2,gmdr/*,A10,Same,Low,low_confidence,"The name is the same for both software, and they look to do almost the same tasks. However, the authors are not the same in the surceforge web (https://gmdr.sourceforge.io/) and the software B annotation.  As the links in the software B are not working it is not possible to be sure they are really the same tool."
+gmwi2/*,gmwi2/*,A07,Different,Low,low_confidence,Not enough information to be more sure
+groot/*,groot/*,A03,Different,Low,low_confidence,
+hap.py/*,hap.py/*,A05,Same,Low,low_confidence,literally same description and comparable versions
+helixer/cmd,helixer/cmd,A06,Same,Low,low_confidence,B readme mentions a galaxy installation
+hemdag/*,hemdag/*,A07,Same,Low,low_confidence,Not enough information to be more sure
+hera/*,hera/*,A01,Different,Low,low_confidence,"A link doesn't work, but descriptions are different"
+homsi/*,homsi/*,A04,Same,Low,low_confidence,
+iadhore/cmd,iadhore/cmd,A06,Same,Low,low_confidence,Very little info
+imp/*,imp/*,A03,Different,Low,low_confidence,I think this software are different because the description are diferent but the link in the option A don´t working and i don´t have enough information for confirme
+intact/*__pair_1,intact/*,A16,Different,Low,low_confidence,
+king/cmd,king/cmd,A11,Same,Low,low_confidence,No comparison without second site doc
+kmc/*,kmc/*,A03,Same,Low,low_confidence,The description is very similar.
+lisica/*,lisica/*,A11,Same,Low,low_confidence,
+ltrfinder/*,ltrfinder/*,A03,Same,Low,low_confidence,"I'd say they're the same tool, but the link for option A doesn't work."
+maaslin2/*,maaslin2/*,A16,Same,Low,low_confidence,same but different versions
+magicblast/cmd,magicblast/cmd,A09,Same,Low,low_confidence,no links in B
+mea/cmd__pair_1,mea/cmd,A06,Same,Low,low_confidence,Same purpose and same version
+mea/cmd__pair_2,mea/cmd,A05,Different,Low,low_confidence,different functionality and versions.
+metageneannotator/cmd,metageneannotator/cmd,A09,Same,Low,low_confidence,seems the same but no links in B
+metavar/*,metavar/*,A16,Different,Low,low_confidence,I think that are not the same one since the link it goes to a different tool
+mpa/*,mpa/*,A01,Different,Low,low_confidence,"links in A don't work, but name is different and different authors"
+msstats/cmd,msstats/cmd,A14,Same,Low,low_confidence,
+mykrobeparser/cmd,mykrobeparser/cmd,A10,Same,Low,low_confidence,"Looks like the same as both are for an R library with the same version, but there is not much more information to ensure it."
+ngsep/*,ngsep/*,A16,Same,Low,low_confidence,
+nucleosomeprediction/cmd,nucleosomeprediction/cmd,A02,Same,Low,low_confidence,Cannot check in accuracy. 404 links. Same name and label. Same origin in link.
+openpepxl/cmd,openpepxl/cmd,A09,Same,Low,low_confidence,galaxy link doesnt work
+orfer/*,orfer/*,A01,Same,Low,low_confidence,"same description, but no links working for B"
+orientationpy/cmd,orientationpy/cmd,A10,Same,Low,low_confidence,"IMPORTANT: Looks like the same tool as they share the same name, versión and similar description, but there is not enough information to confirm this. THIS COULD BE OLSO CONSIDERED UNCLEAR."
+panda/*,panda/*,A16,Different,Low,low_confidence,
+pass/*,pass/*,A05,Different,Low,low_confidence,
+peptide/*,peptide/*,A08,Same,Low,low_confidence,"Looks like second is older version of first, but links in second don't work."
+phageterm/cmd,phageterm/cmd,A10,Same,Low,low_confidence,"It looks like the same tool and the version in the web for software A correspond to one of the available versions in software B, but there is not enough information to be sure if both tools are the same."
+phaistos/*,phaistos/*,A01,Same,Low,low_confidence,"no working links in B, but same description, probably B is an old version"
+piranha/*__pair_2,piranha/*,A01,Different,Low,low_confidence,"link in A doesn't work, but descriptions are different"
+plantseg/*,plantseg/*,A12,Same,Low,low_confidence,the second iteration does not have links to confirm
+planttribesassemblypostprocessor/cmd,planttribesassemblypostprocessor/cmd,A01,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
+planttribesgenefamilyphylogenybuilder/cmd,planttribesgenefamilyphylogenybuilder/cmd,A06,Same,Low,low_confidence,Same purpose and same long complex name.
+primalscheme/*,primalscheme/*,A06,Different,Low,low_confidence,"A is ""primalscheme"" and the B is ""primalscheme3"". Both exist in pypi as different programs and have different repos. At the same time, the purpose is the same and the citation in the web in A is the ""primalscheme"" preprint (not ""primalscheme3"")."
+probe/*,probe/*,A07,Different,Low,low_confidence,Not enough information to be more sure
+progressivemauve/cmd,progressivemauve/cmd,A01,Same,Low,low_confidence,"not much info on B, but looks like the tool in galaxy"
+prompt/*,prompt/*,A01,Different,Low,low_confidence,"links in B dont work, but the description is different"
+protag/*,protag/*,A03,Same,Low,low_confidence,"The links in option B don't work, so judging by the description, I'd say they're the same."
+pulchra/cmd,pulchra/cmd,A11,Same,Low,low_confidence,
+pyrocleaner/cmd,pyrocleaner/cmd,A03,Same,Low,low_confidence,For the description I think are the same but I dont have enough information to confirm that
+qseq2fastq/*__pair_1,qseq2fastq/*,A05,Same,Low,low_confidence,
+quantwiziq/cmd,quantwiziq/cmd,A05,Same,Low,low_confidence,
+ragout/*,ragout/*,A08,Same,Low,low_confidence,"Fenderglass is listed in the links of both softwares, but links in the first software does no work, so I'm not completely sure."
+rave/*,rave/*,A02,Different,Low,low_confidence,B has few info. Different descripttion
+rdeval/*,rdeval/*,A08,Same,Low,low_confidence,"I'd say the first one is an older versionof the package for biotools, and they only updated the galaxy one"
+readseq/*__pair_2,readseq/*,A09,Different,Low,low_confidence,links in SourceRge doesn't bring you to any external website
+repeatfinder/*,repeatfinder/*,A14,Different,Low,low_confidence,
+repeatscout/*,repeatscout/*,A12,Same,Low,low_confidence,"the first annotation's links do not work, but the description is similar enough to assume it is the same tool"
+rnaseqc/*,rnaseqc/*,A09,Same,Low,low_confidence,links in A doesnt work
+rnasnoop/cmd,rnasnoop/cmd,A02,Same,Low,low_confidence,"Same description aim. Same name, and label. Cannot contrast more. B has few info."
+samba/*,samba/*,A03,Same,Low,low_confidence,"For the description I think this software are the same, but the option A the links don´t working and i don´t have enough information to confirm that"
+sbetoolbox/*,sbetoolbox/*,A16,Same,Low,low_confidence,
+scvis/*,scvis/*,A16,Same,Low,low_confidence,
+signal/*,signal/*,A16,Different,Low,low_confidence,
+smalt/*__pair_3,smalt/*,A01,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
+smina/*,smina/*,A01,Same,Low,low_confidence,"B looks like the galaxy instance of A, but not much info to go by"
+spollineages/*,spollineages/*,A03,Same,Low,low_confidence,For the description I think are the same but in the option B don´t have much information
+supervisedlearning/*,supervisedlearning/*,A02,Different,Low,low_confidence,Cannot be compared properly. B has no links. But has different descriptions
+sylph/*,sylph/*,A03,Same,Low,low_confidence,Hav the same repo but for the description I am not sure
+syzygy/*,syzygy/*,A08,Same,Low,low_confidence,"broadinstitute web used in both, although some links do not work"
+tagdust/*__pair_1,tagdust/*,A12,Same,Low,low_confidence,"The link in the first annotation does not work, so I cannot check the source, but the author is the same and the description is similar"
+tax2tree/*,tax2tree/*,A10,Same,Low,low_confidence,Both software refer to the same documentation. In software B there is a description of the tool and the reference to the web (http://tax2tree.sourceforge.net/)
+tefinder/*__pair_2,tefinder/*,A12,Same,Low,low_confidence,"same description, second annotation lacks information and links to confirm with sources"
+telescope/*,telescope/*,A03,Different,Low,low_confidence,"I think they're different; they have the same name, but I couldn't find any matches in the repositories."
+telogator/cmd,telogator/cmd,A07,Same,Low,low_confidence,Not enough information
+tenet/*,tenet/*,A01,Different,Low,low_confidence,"no working links in A, but different descriptions"
+transomics2cytoscape/*,transomics2cytoscape/*,A16,Same,Low,low_confidence,
+virgo/*,virgo/*,A05,Different,Low,low_confidence,
+wgd/*,wgd/*,A16,Different,Low,low_confidence,
+a1slottogelbandartogelonlinesingapore4dterpercaya/*,a1slottogelbandartogelonlinesingapore4dterpercaya/*,A16,Unclear,High,unclear,The link in the software a does not work. Anyway looking at the link in software b I don´t think thats a software at all.
+admixture/cmd__pair_1,admixture/cmd,A13,Unclear,Medium,unclear,
+admixture/cmd__pair_2,admixture/cmd,A01,Unclear,High,unclear,"no links in B, only know they both are about SNP genotype datasets."
+alignme/*,alignme/*,A01,Unclear,Medium,unclear,"only one link in A works, none in B, so not enough info"
+alphafold/*,alphafold/*,A16,Unclear,High,unclear,No links in the sofware b
+amica/*,amica/*,A03,Unclear,High,unclear,I think they're different.
+anvil/*,anvil/*,A03,Unclear,High,unclear,
+balrog/*,balrog/*,A15,Unclear,High,unclear,One (BalrogCPP) is the reimplementation of balrog using a modern programming language (C++)
+bedgraphtobigwig/cmd,bedgraphtobigwig/cmd,A13,Unclear,Medium,unclear,
+bedtools/*,bedtools/*,A14,Unclear,Medium,unclear,
+biobase/*,biobase/*,A03,Unclear,High,unclear,
+bmge/cmd__pair_1,bmge/cmd,A05,Unclear,High,unclear,No info for Galaxy recipe...
+bmtagger/cmd__pair_1,bmtagger/cmd,A16,Unclear,High,unclear,
+bmtagger/cmd__pair_2,bmtagger/cmd,A08,Unclear,High,unclear,Not enough data
+boxshade/*,boxshade/*,A05,Unclear,Medium,unclear,
+cap3/cmd,cap3/cmd,A03,Unclear,High,unclear,"I think this both tools are the same but the option B don`t have enoug information for compare, and also in the description the option A refere to a program and option B refered to a tool."
+chemsearch/*,chemsearch/*,A15,Unclear,Medium,unclear,
+chimerascan/cmd,chimerascan/cmd,A15,Unclear,Medium,unclear,
+chipcluster/*,chipcluster/*,A03,Unclear,Medium,unclear,"I'm not quite sure – option B has no links and hardly any information, and the descriptions are quite similar."
+cobra/*,cobra/*,A14,Unclear,Medium,unclear,
+covenntree/cmd,covenntree/cmd,A12,Unclear,High,unclear,"The second annotation does not have any link, so I cannot verify the source"
+crosscontaminationbarcodefilter/*,crosscontaminationbarcodefilter/*,A08,Unclear,High,unclear,Not enought data
+crosslink/*,crosslink/*,A14,Unclear,Medium,unclear,
+ctatlncrna/cmd,ctatlncrna/cmd,A14,Unclear,Medium,unclear,
+cutefc/*,cutefc/*,A16,Unclear,Medium,unclear,
+cytopipeline/*,cytopipeline/*,A10,Unclear,Medium,unclear,"Both annotations refer to the same tool, but each one has a different purpose. The software B annotation is the tool itself, but the software A annotation corresponds to code and raw data to reproduce the results in the CytoPipeline and CytoPipelineGUI article."
+degannotate/*,degannotate/*,A09,Unclear,High,unclear,no links inB
+discovardenovo/cmd,discovardenovo/cmd,A16,Unclear,High,unclear,Links are not working
+elasticluster/*,elasticluster/*,A10,Unclear,Medium,unclear,"The software annotation belongs to a fork from a GitHub repository, which is different from the softwar B annotation. However, the github repositories in software B annotation don't exist. I suspect they changed the repo to https://github.com/elasticluster/elasticluster."
+emma2/*,emma2/*,A16,Unclear,Medium,unclear,http://emma.cebitec.uni-bielefeld.de/ does not work
+expressionview/lib,expressionview/lib,A16,Unclear,High,unclear,
+extractseq/cmd,extractseq/cmd,A15,Unclear,Medium,unclear,
+facets/*,facets/*,A13,Unclear,Medium,unclear,
+fastuniq/cmd,fastuniq/cmd,A16,Unclear,High,unclear,NO Link in sofware B
+ffpphylogeny/*,ffpphylogeny/*,A04,Unclear,High,unclear,
+flexynesis/*,flexynesis/*,A04,Unclear,High,unclear,
+footprint/cmd,footprint/cmd,A05,Unclear,High,unclear,
+fpocket/*__pair_2,fpocket/*,A08,Unclear,High,unclear,Not enough info
+fqtools/*,fqtools/*,A01,Unclear,Medium,unclear,"description looks the same, but link in A doesn't work"
+fur/*,fur/*,A12,Unclear,High,unclear,The second annotation does not have information or links to verify the source.
+gapfiller/*,gapfiller/*,A14,Unclear,High,unclear,
+gendb/*,gendb/*,A05,Unclear,Medium,unclear,
+genedb/*,genedb/*,A03,Unclear,Medium,unclear,"From the description, they seem similar, but I can’t confirm that they’re the same."
+genocad/*,genocad/*,A14,Unclear,Medium,unclear,
+gepard/*,gepard/*,A01,Unclear,Medium,unclear,"link in A leads to a general website, and if i try to use the search bar, no results for 'gepard' are found"
+greylag/*,greylag/*,A09,Unclear,High,unclear,link in B doesnt work
+gsnap/cmd,gsnap/cmd,A02,Unclear,High,unclear,Cannot be sure. B has no clear info.
+gxformat2/*,gxformat2/*,A10,Unclear,Medium,unclear,The main GitHub repository of software A annotation forked the galaxy repository in its own.
+hclust/cmd,hclust/cmd,A01,Unclear,High,unclear,"not enough info for B, links in A don't open (at least in my laptop), so i can only say that the description is a bit different"
+hicgan/*,hicgan/*,A14,Unclear,Medium,unclear,
+hotspot3d/*,hotspot3d/*,A09,Unclear,High,unclear,link in A doesnt work
+hymet/*,hymet/*,A15,Unclear,High,unclear,"Both entries correspond to the HYMET software. However, the one at bio.tools is an old version of it (up to version 1.0), while the one registered in bioconda is after such a release (e.g. 1.2.0)."
+intervalstats/cmd,intervalstats/cmd,A16,Unclear,High,unclear,There are no cliccable links in B
+irma/cmd,irma/cmd,A02,Unclear,High,unclear,B has no data
+jaga/*,jaga/*,A05,Unclear,Medium,unclear,Although the functionality seems to be the same no common points found...
+jvenn/cmd,jvenn/cmd,A16,Unclear,High,unclear,There are no links in the software B
+kmerfinder/cmd,kmerfinder/cmd,A12,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
+ksnp/*,ksnp/*,A09,Unclear,High,unclear,
+lipidwrapper/*,lipidwrapper/*,A01,Unclear,Medium,unclear,majority of links don't work
+mapper/cmd,mapper/cmd,A01,Unclear,Medium,unclear,not enough info in B
+mapsembler2/cmd,mapsembler2/cmd,A04,Unclear,Medium,unclear,
+matchminer/*,matchminer/*,A09,Unclear,High,unclear,links in A dont work
+maxquant/cmd,maxquant/cmd,A14,Unclear,Medium,unclear,
+metabase/db,metabase/db,A16,Unclear,High,unclear,No working link in software a
+metapath/*,metapath/*,A03,Unclear,High,unclear,There is very little information available on either option to allow for a comparison.
+metaxa/cmd,metaxa/cmd,A15,Unclear,High,unclear,One version (bio.tools) has been superseded by the version at bioconda according to the author
+metfrag/cmd,metfrag/cmd,A04,Unclear,High,unclear,
+mgfformatter/cmd,mgfformatter/cmd,A02,Unclear,High,unclear,Seems same but B has no info to verify it
+mirureader/cmd,mirureader/cmd,A04,Unclear,Medium,unclear,
+modeltest/*,modeltest/*,A16,Unclear,High,unclear,The link in A does not work;: 404 Error
+mugsy/cmd,mugsy/cmd,A12,Unclear,High,unclear,second annotation does not have sources to verify
+multispeciesorthologousmicrosats/*,multispeciesorthologousmicrosats/*,A16,Unclear,High,unclear,There are no links in software b
+myrimatch/cmd,myrimatch/cmd,A14,Unclear,Medium,unclear,
+nastiseq/cmd,nastiseq/cmd,A13,Unclear,High,unclear,
+nextalign/cmd,nextalign/cmd,A04,Unclear,Medium,unclear,
+ngs.plot/cmd,ngs.plot/cmd,A12,Unclear,High,unclear,"The second annotation does not have links or information, so I cannot verify the source"
+ontocat/*,ontocat/*,A13,Unclear,High,unclear,
+oppl/*,oppl/*,A16,Unclear,Medium,unclear,
+orfquant/*,orfquant/*,A10,Unclear,Medium,unclear,"The software B annotation is a fork of the original repository in software A annotation. However, the person who did the fork appears in the team of contributors in the original github repository."
+orthomcl/*,orthomcl/*,A16,Unclear,Medium,unclear,
+particlestats/*,particlestats/*,A03,Unclear,High,unclear,"The website for option B isn't available; the domain is up for sale, ha ha. I don't have enough information to make a decision"
+pash/cmd,pash/cmd,A14,Unclear,Medium,unclear,
+past/*,past/*,A16,Unclear,Medium,unclear,No links in a
+pathema/*,pathema/*,A12,Unclear,High,unclear,"The link in the second annotation does not work; it seems to be the same tool, but I cannot confirm it without checking the source."
+pbgcpp/cmd,pbgcpp/cmd,A16,Unclear,Medium,unclear,
+planttribesgenefamilyclassifier/cmd,planttribesgenefamilyclassifier/cmd,A09,Unclear,High,unclear,same the same but B doesnt include any link
+planttribesgenefamilyintegrator/cmd,planttribesgenefamilyintegrator/cmd,A04,Unclear,Medium,unclear,
+plasmidfinder/*__pair_2,plasmidfinder/*,A09,Unclear,High,unclear,b doesnt include links
+pocketdepth/*,pocketdepth/*,A01,Unclear,Medium,unclear,no working links in B
+posa/*,posa/*,A16,Unclear,High,unclear,The links in software b dont work
+prada/*,prada/*,A16,Unclear,High,unclear,http://bioconductor.org/packages/release/bioc/html/prada.html removed from here https://bioconductor.org/packages/prada removed from here
+protege/*,protege/*,A09,Unclear,High,unclear,seems the same but I can't access sourceforge links
+proteomiqonlabeledproteinquantification/cmd,proteomiqonlabeledproteinquantification/cmd,A12,Unclear,High,unclear,"The second annotation does not have links or information, so I cannot verify the source"
+proteomiqonlabelfreeproteinquantification/cmd,proteomiqonlabelfreeproteinquantification/cmd,A04,Unclear,Medium,unclear,
+proteomiqonmzmltomzlite/cmd,proteomiqonmzmltomzlite/cmd,A16,Unclear,High,unclear,There are no links available in software B
+proteomiqonpeptidedb/cmd,proteomiqonpeptidedb/cmd,A13,Unclear,Medium,unclear,
+proteomiqonpsmbasedquantification/cmd,proteomiqonpsmbasedquantification/cmd,A04,Unclear,High,unclear,
+qseq2fastq/*__pair_2,qseq2fastq/*,A13,Unclear,Medium,unclear,
+qualityfilter/*,qualityfilter/*,A14,Unclear,Medium,unclear,
+remus/*,remus/*,A01,Unclear,Medium,unclear,no working link in A
+repeatexplorer2/*,repeatexplorer2/*,A13,Unclear,Medium,unclear,
+reveal/*,reveal/*,A02,Unclear,Medium,unclear,Cannot check. A link broken
+rfmix/*,rfmix/*,A11,Unclear,High,unclear,"URLs not found, so impossible to compare"
+ribopicker/*__pair_1,ribopicker/*,A13,Unclear,Medium,unclear,
+ribopicker/*__pair_2,ribopicker/*,A13,Unclear,High,unclear,
+rnaplex/cmd,rnaplex/cmd,A04,Unclear,Medium,unclear,
+rnaseqr/*,rnaseqr/*,A09,Unclear,High,unclear,
+rnashapes/cmd,rnashapes/cmd,A01,Unclear,Medium,unclear,no working links in A
+rnaspace/*,rnaspace/*,A16,Unclear,Medium,unclear,Honestly I am not sure what they mean from the description. The first one is described as an enviroment that allows to create web sites and the second one is the public website created that allows for on line annotation
+rp2paths/cmd,rp2paths/cmd,A09,Unclear,High,unclear,sames the same but b doesnt include any links
+scangrow/*,scangrow/*,A03,Unclear,Medium,unclear,I don´t have enough information for compare
+scclassifr/*,scclassifr/*,A16,Unclear,High,unclear,The links in software a are not working
+screpertoire/*,screpertoire/*,A10,Unclear,Medium,unclear,The person responsible for the original GitHub repository for software B annotation forked the repository and made some changes.
+sctype/*,sctype/*,A02,Unclear,High,unclear,Any link to compare. No authors either.
+sdm/*,sdm/*,A08,Unclear,Medium,unclear,Links in first software not working
+seas/*,seas/*,A11,Unclear,Medium,unclear,"The second URLs are not working, so impossible to define the comparison"
+selenoprofiles/*,selenoprofiles/*,A03,Unclear,High,unclear,I think are the different but the link of the option B don´t working
+seqem/cmd,seqem/cmd,A12,Unclear,High,unclear,"The second annotation links do not work, so I cannot verify the source"
+seqexpress/*,seqexpress/*,A09,Unclear,High,unclear,SourceForge doesn't go to any other webpage. any link goes again to the same SourceForge page
+seqfold/*,seqfold/*,A13,Unclear,High,unclear,
+seuratintegrate/*,seuratintegrate/*,A04,Unclear,High,unclear,
+sfold/*,sfold/*,A14,Unclear,Medium,unclear,
+sipros/cmd,sipros/cmd,A05,Unclear,High,unclear,first site just unaccessible
+siriuscsifingerid/cmd,siriuscsifingerid/cmd,A08,Unclear,Medium,unclear,Not enough data.
+smalt/*__pair_1,smalt/*,A16,Unclear,Medium,unclear,
+smalt/*__pair_2,smalt/*,A16,Unclear,High,unclear,The software B does not have any link so I cannot check
+smapdesign/cmd,smapdesign/cmd,A13,Unclear,Medium,unclear,
+sniploid/*,sniploid/*,A04,Unclear,Medium,unclear,
+snmf/cmd,snmf/cmd,A13,Unclear,High,unclear,
+snooper/*,snooper/*,A16,Unclear,High,unclear,The links in software b don´t work at all so I cannot check
+soapsv/*,soapsv/*,A04,Unclear,Medium,unclear,
+spotlight/*,spotlight/*,A04,Unclear,Medium,unclear,
+srprism/*,srprism/*,A12,Unclear,Medium,unclear,same authors (agarwala) but different descriptions information on the second annotation is not clear
+sshmm/cmd,sshmm/cmd,A12,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
+stream/*,stream/*,A03,Unclear,Medium,unclear,"The link for option A isn't working; I don't have much material to compare it with. Based on the description, I'd say they're different, partly because the authors aren't the same."
+superhirn/*,superhirn/*,A03,Unclear,High,unclear,"The description is the same, but I don’t have enough information to confirm that it is the same."
+surf/*,surf/*,A16,Unclear,High,unclear,Software a does not have a working link
+tailor/*,tailor/*,A14,Unclear,Medium,unclear,
+tefinder/*__pair_1,tefinder/*,A02,Unclear,High,unclear,B has no data to check. Seems same but not verificable.
+topas/*,topas/*,A14,Unclear,Medium,unclear,
+totem/*,totem/*,A04,Unclear,Medium,unclear,
+tssv/*,tssv/*,A13,Unclear,Medium,unclear,
+uchime/cmd,uchime/cmd,A04,Unclear,Medium,unclear,
+ucscaxtchain/cmd,ucscaxtchain/cmd,A12,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
+ucscchainnet/cmd,ucscchainnet/cmd,A10,Unclear,Medium,unclear,There is not enough information to indicate that they are the same software. NOTE: It could also be considered different-low.
+ucscmaffetch/cmd,ucscmaffetch/cmd,A13,Unclear,High,unclear,
+ucscnettoaxt/cmd,ucscnettoaxt/cmd,A04,Unclear,High,unclear,
+unet/*,unet/*,A16,Unclear,Medium,unclear,
+varcon/*,varcon/*,A16,Unclear,High,unclear,I am not sure. The description look the same but the git repo does not have any information
+varlinker/*,varlinker/*,A03,Unclear,Medium,unclear,The links in option 1 aren't working. But I'll say they are direfent
+vespa/*,vespa/*,A14,Unclear,Medium,unclear,
+viga/cmd,viga/cmd,A12,Unclear,High,unclear,"The second annotation does not have links, so I cannot verify the source"
+viguno/*,viguno/*,A04,Unclear,High,unclear,
+virannot/cmd,virannot/cmd,A12,Unclear,High,unclear,The second annotation does not have information or links to verify the source.
+virhunter/cmd,virhunter/cmd,A13,Unclear,Medium,unclear,
+virulign/*__pair_1,virulign/*,A05,Unclear,High,unclear,no any information in galaxy metadata
+virulign/*__pair_2,virulign/*,A10,Unclear,Medium,unclear,There is not enough information to make a decision.
+vplg/*,vplg/*,A09,Unclear,High,unclear,Links in B doesn't work
+vvv2display/*,vvv2display/*,A16,Unclear,Medium,unclear,
+wham/*,wham/*,A01,Unclear,Medium,unclear,A links don't work
+whatif/*__pair_1,whatif/*,A10,Unclear,Medium,unclear,The provided links don't work and the information is not enough to discard if the tool is the same or not.
+whatif/*__pair_2,whatif/*,A16,Unclear,High,unclear,The are no links in software b
+xenogi/*,xenogi/*,A14,Unclear,Medium,unclear,
+atlas/*__pair_1,atlas/*,A16,Unclear,Low,unclear;low_confidence,
+biome/*,biome/*,A11,Unclear,Low,unclear;low_confidence,URLs not working to prove the comparison
+bmge/cmd__pair_2,bmge/cmd,A08,Unclear,Low,unclear;low_confidence,Not enough data
+cega/*,cega/*,A16,Unclear,Low,unclear;low_confidence,
+citeviz/*,citeviz/*,A16,Unclear,Low,unclear;low_confidence,It looks the same but the links in software a does not work so I cannot say it for sure
+dorado/*,dorado/*,A06,Unclear,Low,unclear;low_confidence,No data in B
+hmmratac/*,hmmratac/*,A08,Unclear,Low,unclear;low_confidence,"Seems like first software was removed from Bioconductor, so it no longer exists"
+hydra/*,hydra/*,A08,Unclear,Low,unclear;low_confidence,Links on first software do not work
+miamexpress/*,miamexpress/*,A04,Unclear,Low,unclear;low_confidence,
+mreps/*,mreps/*,A16,Unclear,Low,unclear;low_confidence,According to the desctiption they should be the same but the links in a don't work so I cannot check
+pbccs/cmd,pbccs/cmd,A05,Unclear,Low,unclear;low_confidence,"Even though it would be the same, the version is very obsolete..."
+pipet/*,pipet/*,A05,Unclear,Low,unclear;low_confidence,"probably the same tool, but evidence is lacking"
+planttribeskaksanalysis/cmd,planttribeskaksanalysis/cmd,A08,Unclear,Low,unclear;low_confidence,Not enough data
+predictor/*,predictor/*,A08,Unclear,Low,unclear;low_confidence,Not enough data
+ragoo/*,ragoo/*,A08,Unclear,Low,unclear;low_confidence,Not enough data
+rodeo/cmd,rodeo/cmd,A04,Unclear,Low,unclear;low_confidence,
+sampler/*,sampler/*,A08,Unclear,Low,unclear;low_confidence,Not enough data
+snpsandgo/*,snpsandgo/*,A08,Unclear,Low,unclear;low_confidence,"I would say the second is the online version of the first one, but I can't find the author's names anywhere"
+sparql/*,sparql/*,A11,Unclear,Low,unclear;low_confidence,
+subhmm/*,subhmm/*,A05,Unclear,Low,unclear;low_confidence,"Probably the same, but since package was remove is NONE"
+twobitinfo/cmd,twobitinfo/cmd,A05,Unclear,Low,unclear;low_confidence,probably the same
+ucscmafaddirows/cmd,ucscmafaddirows/cmd,A08,Unclear,Low,unclear;low_confidence,Not enough data
+ucscmaffilter/cmd,ucscmaffilter/cmd,A06,Unclear,Low,unclear;low_confidence,Not enough information in B
+ucscnetfilter/cmd,ucscnetfilter/cmd,A01,Unclear,Low,unclear;low_confidence,B has very little info
+uniqprimer/*,uniqprimer/*,A11,Unclear,Low,unclear;low_confidence,
+unphased/*,unphased/*,A11,Unclear,Low,unclear;low_confidence,"Can not test the other links, so can't tell if they are comparable"
